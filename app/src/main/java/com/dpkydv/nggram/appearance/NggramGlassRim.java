@@ -1,5 +1,5 @@
 /*
- * This file is a part of NGgram, a fork of NGgram and Telegram X
+ * This file is a part of NGgram, a fork of Telegram X
  *
  * This program is free software: you can redistribute it and/or modify
  * it under the terms of the GNU General Public License as published by
