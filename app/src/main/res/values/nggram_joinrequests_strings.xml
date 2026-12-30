@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="NggramJoinRequestId">ID %1$s</string>
+  <string name="NggramJoinRequestNoCommon">No groups in common</string>
+  <string name="NggramJoinRequestOneCommon">1 group in common</string>
+  <string name="NggramJoinRequestCommon">%1$s groups in common</string>
+  <string name="NggramJoinRequestApproveAlways">Approve, and don\'t ask again</string>
+  <string name="NggramJoinRequestConfirm">Confirm before approving join requests</string>
+  <string name="NggramJoinRequestConfirmInfo">Off: the add button on a join request approves it at once.</string>
+</resources>

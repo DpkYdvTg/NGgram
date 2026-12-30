@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- NGgram: the settings in Saved Messages (NggramCloudBackup) -->
+<resources>
+  <item name="btn_nggramCloudBackup" type="id"/>
+  <item name="btn_nggramCloudBackupNow" type="id"/>
+  <item name="btn_nggramCloudRestore" type="id"/>
+  <string name="NggramCloudBackupHeader">In your Telegram cloud</string>
+  <string name="NggramCloudBackup">Back up to Saved Messages</string>
+  <string name="NggramCloudBackupSub">Keeps a copy of your NGgram settings up to date</string>
+  <string name="NggramCloudBackupNow">Back up now</string>
+  <string name="NggramCloudRestoreRow">Restore from Saved Messages</string>
+  <string name="NggramCloudBackupInfo">NGgram keeps one file, \"NGgram settings\", in your Saved Messages and updates it when you leave the app after changing something. When you log in on a new phone, NGgram finds it and offers to restore your settings.</string>
+  <string name="NggramCloudBackupCaption">NGgram settings backup %1$s, from %2$s. NGgram updates this file; keep it to restore your settings on a new phone.</string>
+  <string name="NggramCloudBackupLast">Last backup: %1$s, from %2$s</string>
+  <string name="NggramCloudBackupNever">Not backed up from this phone yet</string>
+  <string name="NggramCloudBackupDone">Settings backed up to Saved Messages</string>
+  <string name="NggramCloudBackupFailed">Couldn\'t back up or restore the settings. Try again.</string>
+  <string name="NggramCloudRestoreInfo">Your NGgram settings are in Saved Messages (backed up %1$s). Restore them on this phone?</string>
+  <string name="NggramCloudRestore">Restore settings</string>
+  <string name="NggramCloudRestoreNotNow">Not now</string>
+  <string name="NggramCloudRestoreNone">No NGgram settings backup in Saved Messages yet.</string>
+</resources>

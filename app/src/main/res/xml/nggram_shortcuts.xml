@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- NGgram: chat shortcuts with this category show as direct share targets (TdlibNotificationUtils.NGGRAM_SHARE_CATEGORY).
+     One share-target per launcher icon: whichever icon is on receives the share. -->
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+  <share-target android:targetClass="org.thunderdog.challegram.NggramIconDefault">
+    <data android:mimeType="*/*" />
+    <category android:name="com.dpkydv.nggram.SHARE_TARGET" />
+  </share-target>
+  <share-target android:targetClass="org.thunderdog.challegram.NggramIconNight">
+    <data android:mimeType="*/*" />
+    <category android:name="com.dpkydv.nggram.SHARE_TARGET" />
+  </share-target>
+  <share-target android:targetClass="org.thunderdog.challegram.NggramIconLight">
+    <data android:mimeType="*/*" />
+    <category android:name="com.dpkydv.nggram.SHARE_TARGET" />
+  </share-target>
+  <share-target android:targetClass="org.thunderdog.challegram.NggramIconAqua">
+    <data android:mimeType="*/*" />
+    <category android:name="com.dpkydv.nggram.SHARE_TARGET" />
+  </share-target>
+  <share-target android:targetClass="org.thunderdog.challegram.NggramIconViolet">
+    <data android:mimeType="*/*" />
+    <category android:name="com.dpkydv.nggram.SHARE_TARGET" />
+  </share-target>
+  <share-target android:targetClass="org.thunderdog.challegram.NggramIconSunset">
+    <data android:mimeType="*/*" />
+    <category android:name="com.dpkydv.nggram.SHARE_TARGET" />
+  </share-target>
+  <share-target android:targetClass="org.thunderdog.challegram.NggramIconEmerald">
+    <data android:mimeType="*/*" />
+    <category android:name="com.dpkydv.nggram.SHARE_TARGET" />
+  </share-target>
+  <share-target android:targetClass="org.thunderdog.challegram.NggramIconGold">
+    <data android:mimeType="*/*" />
+    <category android:name="com.dpkydv.nggram.SHARE_TARGET" />
+  </share-target>
+  <share-target android:targetClass="org.thunderdog.challegram.NggramIconMono">
+    <data android:mimeType="*/*" />
+    <category android:name="com.dpkydv.nggram.SHARE_TARGET" />
+  </share-target>
+  <share-target android:targetClass="org.thunderdog.challegram.NggramIconRose">
+    <data android:mimeType="*/*" />
+    <category android:name="com.dpkydv.nggram.SHARE_TARGET" />
+  </share-target>
+  <share-target android:targetClass="org.thunderdog.challegram.NggramIconNeon">
+    <data android:mimeType="*/*" />
+    <category android:name="com.dpkydv.nggram.SHARE_TARGET" />
+  </share-target>
+  <share-target android:targetClass="org.thunderdog.challegram.NggramIconTurbo">
+    <data android:mimeType="*/*" />
+    <category android:name="com.dpkydv.nggram.SHARE_TARGET" />
+  </share-target>
+  <share-target android:targetClass="org.thunderdog.challegram.NggramIconRetro">
+    <data android:mimeType="*/*" />
+    <category android:name="com.dpkydv.nggram.SHARE_TARGET" />
+  </share-target>
+  <share-target android:targetClass="org.thunderdog.challegram.NggramIconPixel">
+    <data android:mimeType="*/*" />
+    <category android:name="com.dpkydv.nggram.SHARE_TARGET" />
+  </share-target>
+  <share-target android:targetClass="org.thunderdog.challegram.NggramIconOrigami">
+    <data android:mimeType="*/*" />
+    <category android:name="com.dpkydv.nggram.SHARE_TARGET" />
+  </share-target>
+  <share-target android:targetClass="org.thunderdog.challegram.NggramIconStardust">
+    <data android:mimeType="*/*" />
+    <category android:name="com.dpkydv.nggram.SHARE_TARGET" />
+  </share-target>
+  <share-target android:targetClass="org.thunderdog.challegram.NggramIconClassic">
+    <data android:mimeType="*/*" />
+    <category android:name="com.dpkydv.nggram.SHARE_TARGET" />
+  </share-target>
+</shortcuts>

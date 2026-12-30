@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <!-- Privacy > Messages > Charge for Messages: the price and who pays (Telegram X left the price out) -->
+  <item name="btn_nggramPaidPrice" type="id"/>
+  <string name="NggramPaidPriceHeader">Set your price per message</string>
+  <string name="NggramPaidPriceTitle">Price per message</string>
+  <string name="NggramPaidStarsOne">1 Star</string>
+  <string name="NggramPaidStarsMany">%1$s Stars</string>
+  <string name="NggramPaidPriceHint">You get %1$s%% of every fee. Your contacts never pay.</string>
+  <string name="NggramPaidPriceInputHint">Stars, from 1 to %1$s</string>
+  <string name="NggramPaidNotAllowed">Telegram doesn\'t let this account charge for messages yet.</string>
+</resources>

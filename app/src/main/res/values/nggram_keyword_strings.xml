@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <!-- NGgram Keyword alerts: a notification when a message in a muted chat has one of your words (com.dpkydv.nggram.alerts) -->
+
+  <!-- Ids -->
+  <item name="btn_nggramSectionKeywords" type="id" />
+  <item name="btn_nggramKeywordAlerts" type="id" />
+  <item name="btn_nggramKeywordAdd" type="id" />
+  <item name="btn_nggramKeyword" type="id" />
+  <item name="btn_nggramKeywordChannels" type="id" />
+  <item name="btn_nggramKeywordSound" type="id" />
+
+  <!-- Notifications and sounds > Keyword alerts -->
+  <string name="NggramKeywords">Keyword alerts</string>
+  <string name="NggramKeywordsPageSub">Words that notify you in muted chats too</string>
+  <string name="NggramKeywordsUse">Use keyword alerts</string>
+  <string name="NggramKeywordsUseSub">Get a notification when a message in a muted chat has one of your words</string>
+  <string name="NggramKeywordsWords">Words</string>
+  <string name="NggramKeywordsAdd">Add a word</string>
+  <string name="NggramKeywordsHint">Word or phrase</string>
+  <string name="NggramKeywordsRemove">Remove word</string>
+  <string name="NggramKeywordsWordsInfo">Whole words, in capitals or not: “sale” doesn\'t match “wholesale”. Tap a word to remove it.</string>
+  <string name="NggramKeywordsChannels">Channels too</string>
+  <string name="NggramKeywordsChannelsSub">Posts of muted channels, not only groups and people</string>
+  <string name="NggramKeywordsSound">Sound and vibration</string>
+  <string name="NggramKeywordsSoundSub">Opens Android\'s settings for these alerts</string>
+  <string name="NggramKeywordsNeedOn">Needs keyword alerts on</string>
+  <string name="NggramKeywordsInfo">Telegram sends messages of muted chats only while NGgram is running. When it isn\'t, an alert comes once you open NGgram. Chats that aren\'t muted notify you anyway, so they aren\'t repeated. Secret and hidden chats are left out.</string>
+  <string name="NggramSearchKwKeywords">keyword|word|alert|highlight|mention|muted|notify|watch</string>
+
+  <!-- The notification: the word found, then the chat -->
+  <string name="NggramKeywordsNotifTitle">“%1$s” in %2$s</string>
+  <string name="NggramKeywordsNotifHidden">A message has one of your words</string>
+  <string name="NggramKeywordsChannelInfo">Messages in muted chats with one of your words</string>
+</resources>

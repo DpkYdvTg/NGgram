@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <!-- NGgram: Material icons on bot buttons (Appearance > Messages and avatars, Expressive design; NggramSettings.botButtonIcons) -->
+  <item type="id" name="btn_nggramBotButtonIcons" />
+  <item name="btn_nggramPollAddOption" type="id" />
+  <item name="btn_nggramPlayEffect" type="id" />
+  <item name="btn_nggramBoost" type="id" />
+  <item name="btn_nggramStarsBalance" type="id" />
+  <item name="btn_nggramSendGift" type="id" />
+  <item name="btn_nggramShowGifts" type="id" />
+  <item name="btn_nggramStories" type="id" />
+  <item name="btn_nggramShowStories" type="id" />
+  <item name="btn_nggramChatCallButtons" type="id" />
+  <item name="btn_nggramHeaderCall" type="id" />
+  <item name="btn_nggramFullScreenCallsNever" type="id" />
+  <item name="btn_nggramShadowBanAdd" type="id" />
+  <item name="btn_nggramShadowBanEntry" type="id" />
+</resources>

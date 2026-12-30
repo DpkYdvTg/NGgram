@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- NGgram video calls -->
+<resources>
+  <string name="NggramVoiceCall">Voice call</string>
+  <string name="NggramVideoCall">Video call</string>
+  <string name="NggramVideoCallBranding">Telegram video call</string>
+  <string name="NggramVideoIncoming">Incoming video call</string>
+  <string name="NggramVideoFlip">Flip</string>
+  <string name="NggramVideoFlipToRear">Switch to the rear camera</string>
+  <string name="NggramVideoFlipToFront">Switch to the front camera</string>
+  <string name="NggramVideoFrontCamera">Front camera</string>
+  <string name="NggramVideoRearCamera">Rear camera</string>
+  <string name="NggramVideoOn">On</string>
+  <string name="NggramVideoOff">Off</string>
+  <string name="NggramVideoStateDesc">%1$s, %2$s</string>
+  <string name="NggramVideoAnswerWith">Answer with video</string>
+  <string name="NggramVideoAudioOutput">Audio output: %1$s</string>
+  <string name="NggramVideoRoutePhone">Phone</string>
+  <string name="NggramVideoYours">Your video</string>
+  <string name="NggramVideoFrom">Video from %1$s</string>
+  <string name="NggramVideoSwap">Swap videos</string>
+  <string name="NggramVideoMoveTopLeft">Move to top left</string>
+  <string name="NggramVideoMoveTopRight">Move to top right</string>
+  <string name="NggramVideoMoveBottomLeft">Move to bottom left</string>
+  <string name="NggramVideoMoveBottomRight">Move to bottom right</string>
+  <string name="NggramVideoPaused">Video paused</string>
+  <string name="NggramVideoUnsupportedCalling">%1$s can\'t take video calls. Calling with voice.</string>
+  <string name="NggramVideoUnsupportedPeer">%1$s\'s app can\'t do video calls</string>
+  <string name="NggramVideoCameraDenied">Calling without video. Camera access is off.</string>
+  <string name="NggramVideoAnsweredNoCamera">Answered without video. Camera access is off.</string>
+  <string name="NggramVideoAllowCamera">Allow camera access</string>
+  <string name="NggramVideoAllowCameraText">To turn on video, allow NGgram to use the camera in Settings.</string>
+  <string name="NggramVideoCameraFailed">Couldn\'t start the camera</string>
+</resources>

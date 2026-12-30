@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- NGgram: profile music (Telegram) -->
+<resources>
+  <item name="btn_nggramProfileMusic" type="id"/>
+  <item name="btn_nggramProfileMusicAdd" type="id"/>
+  <string name="NggramProfileMusic">Profile music</string>
+  <string name="NggramProfileMusicAddOption">Add to profile</string>
+  <string name="NggramProfileMusicPlayAll">Play all</string>
+  <string name="NggramProfileMusicShuffle">Shuffle</string>
+  <string name="NggramProfileMusicPlay">Play</string>
+  <string name="NggramProfileMusicMore">Options for %1$s</string>
+  <string name="NggramProfileMusicSong">1 song</string>
+  <string name="NggramProfileMusicSongs">%1$d songs</string>
+  <string name="NggramProfileMusicAddHint">Add songs</string>
+  <string name="NggramProfileMusicHowToAdd">Add a song from your phone, or press and hold an audio file in any chat and tap Add to profile.</string>
+  <string name="NggramProfileMusicNone">No songs on this profile.</string>
+  <string name="NggramProfileMusicNoneSelf">No songs on your profile yet. Press and hold an audio file in any chat and tap Add to profile.</string>
+  <string name="NggramProfileMusicAdded">Added to your profile</string>
+  <string name="NggramProfileMusicRemove">Remove from profile</string>
+  <string name="NggramProfileMusicFailed">Something went wrong with profile music. Try again.</string>
+  <string name="NggramProfileMusicAddFromPhone">Add from phone</string>
+  <string name="NggramProfileMusicEmpty">No songs on your profile yet.</string>
+  <string name="NggramProfileMusicUploading">Adding the song to your profile…</string>
+  <string name="NggramProfileMusicUnreadable">Couldn\'t read that audio file.</string>
+  <string name="NggramProfileMusicEdit">Edit song</string>
+  <string name="NggramProfileMusicAddTitle">Add to profile</string>
+  <string name="NggramProfileMusicAddSave">Add</string>
+  <string name="NggramProfileMusicSongName">Song name</string>
+  <string name="NggramProfileMusicArtist">Artist</string>
+  <string name="NggramProfileMusicSaving">Saving the song…</string>
+  <string name="NggramProfileMusicSaved">Song updated</string>
+  <string name="NggramProfileMusicDownload">Save to Music</string>
+  <string name="NggramProfileMusicDownloading">Downloading the song…</string>
+</resources>

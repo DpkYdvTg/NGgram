@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- NGgram: repeating scheduled messages (Telegram Premium) -->
+<resources>
+  <item name="btn_nggramSendScheduledRepeat" type="id"/>
+  <item name="btn_nggramRepeatDaily" type="id"/>
+  <item name="btn_nggramRepeatWeekly" type="id"/>
+  <item name="btn_nggramRepeatBiweekly" type="id"/>
+  <item name="btn_nggramRepeatMonthly" type="id"/>
+  <item name="btn_nggramRepeat3Months" type="id"/>
+  <item name="btn_nggramRepeat6Months" type="id"/>
+  <item name="btn_nggramRepeatYearly" type="id"/>
+  <string name="NggramScheduleRepeating">Schedule repeating…</string>
+  <string name="NggramRemindRepeating">Repeating reminder…</string>
+  <string name="NggramScheduleRepeatingTitle">First send</string>
+  <string name="NggramRemindRepeatingTitle">First reminder</string>
+  <string name="NggramRepeatTitle">Repeat</string>
+  <string name="NggramRepeatDaily">Every day</string>
+  <string name="NggramRepeatWeekly">Every week</string>
+  <string name="NggramRepeatBiweekly">Every 2 weeks</string>
+  <string name="NggramRepeatMonthly">Every month</string>
+  <string name="NggramRepeat3Months">Every 3 months</string>
+  <string name="NggramRepeat6Months">Every 6 months</string>
+  <string name="NggramRepeatYearly">Every year</string>
+  <string name="NggramRepeatEvery">Every %1$s</string>
+  <string name="NggramScheduledRepeats">%1$s · %2$s</string>
+  <string name="NggramDetailsRepeats">Repeats</string>
+</resources>

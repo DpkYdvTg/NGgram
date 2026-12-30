@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <!-- App font (com.dpkydv.nggram.appearance.NggramFonts): Settings > NGgram > Appearance > Font, the Compose sheet and the classic popup. The font names are names: keep them as they are. -->
+  <string name="NggramFont">Font</string>
+  <!-- App size (com.dpkydv.nggram.appearance.NggramAppSize): Appearance > App size -->
+  <string name="NggramAppSize">App size</string>
+  <string name="NggramAppSizeInfo">Makes all of NGgram smaller or bigger: text, icons and rows. Message text has its own size in Chat style. NGgram restarts to apply a new size.</string>
+  <!-- %1$s is a size such as 90% -->
+  <string name="NggramAppSizeRestartText">NGgram restarts at %1$s.</string>
+  <!-- %1$s is 100% -->
+  <string name="NggramAppSizeDefault">%1$s (default)</string>
+  <string name="NggramFontFlex">Google Sans Flex</string>
+  <string name="NggramFontRounded">Google Sans Rounded</string>
+  <string name="NggramFontSystem">System</string>
+  <!-- A preview line drawn in each font: a short sentence with many different letters of your language -->
+  <string name="NggramFontPreview">The quick brown fox jumps over the lazy dog</string>
+  <!-- Appearance > Text and icons (TextIconsPage) -->
+  <string name="NggramTextIcons">Text and icons</string>
+  <string name="NggramTextIconsSub">Font, size, icon pack, loading shapes</string>
+  <string name="NggramTextIconsSubClassic">Font, size, icon pack, emoji, app icon</string>
+  <string name="NggramTextIconsApply">Restart to apply</string>
+  <!-- Under a tile, where the whole name has no room -->
+  <string name="NggramFontTileFlex">Flex</string>
+  <string name="NggramFontTileRounded">Rounded</string>
+  <string name="NggramTextIconsFontInfo">For a font of your own, tap Add a font at the end of the row (TTF, OTF or ZIP). Message text has its own size in Chat style.</string>
+  <string name="NggramTextIconsSizeInfo">Message text has its own size in Chat style.</string>
+  <string name="NggramTextIconsLeave">Keep what you picked?</string>
+  <string name="NggramTextIconsLeaveText">A new font, size or icon pack shows once NGgram has restarted.</string>
+  <string name="NggramTextIconsDiscard">Discard</string>
+  <string name="NggramTextIconsPhone">On your phone</string>
+  <string name="NggramTextIconsPreview">Preview</string>
+  <string name="NggramTextIconsName1">Emma</string>
+  <string name="NggramTextIconsText1">Dinner at eight? I booked a table</string>
+  <string name="NggramTextIconsName2">Weekend plans</string>
+  <string name="NggramTextIconsText2">Leo: The lake it is, then</string>
+  <!-- Fonts of your own (NggramOwnFonts) -->
+  <string name="NggramFontRemove">Remove %1$s</string>
+  <string name="NggramFontAdd">Add a font</string>
+  <string name="NggramFontAddSub">TTF or OTF files, or a ZIP of them</string>
+  <string name="NggramFontRemoveOne">Remove a font</string>
+  <string name="NggramFontRemoveInfo">Its files are deleted from NGgram. You can add them again any time.</string>
+  <string name="NggramFontAdded">Added %1$s</string>
+  <string name="NggramFontAddNone">No font in there that NGgram can use. TTF and OTF files work, also inside a ZIP.</string>
+  <string name="NggramFontAddNoPicker">Your phone has no app to pick files with</string>
+  <string name="NggramFontInfo">NGgram restarts to apply a new font. Letters Google Sans doesn\'t have, such as Cyrillic, Greek or Arabic, use the system font.</string>
+  <!-- Confirmation after picking a font; %1$s is the font's name -->
+  <string name="NggramFontRestartText">NGgram restarts to use %1$s.</string>
+  <!-- Settings search: more words the Font row is found by, separated by | -->
+  <string name="NggramSearchKwAppFont">google sans|flex|rounded|roboto|typeface</string>
+</resources>

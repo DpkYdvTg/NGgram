@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <!-- NGgram: the send menus' view-once items, see com.dpkydv.nggram.chats.NggramViewOnce -->
+  <item type="id" name="btn_nggramSendViewOnce" />
+  <item type="id" name="btn_nggramSendSelfDestruct" />
+</resources>

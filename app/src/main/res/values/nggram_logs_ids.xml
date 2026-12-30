@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <!-- NGgram logs (com.dpkydv.nggram.NggramLogs) -->
+  <item type="id" name="btn_nggramLogsShare" />
+  <item type="id" name="btn_nggramLogsDetailed" />
+</resources>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- NGgram: view-once and self-destruct timers in the gallery's and the photo editor's send menus, see com.dpkydv.nggram.chats.NggramViewOnce -->
+<resources>
+  <string name="NggramViewOnceSend">Send as view once</string>
+  <string name="NggramViewOnceSendX">Send %1$s as view once</string>
+  <string name="NggramViewOnceTimer">Self-destruct timer…</string>
+  <string name="NggramViewOnceSeparate">Each as its own message</string>
+  <!-- The photo editor's stopwatch badge (its 56dp button has no room for "View once" in the badge) -->
+  <string name="NggramViewOnceShort">Once</string>
+  <!-- Chat list and reply previews -->
+  <string name="NggramViewOncePhoto">View-once photo</string>
+  <string name="NggramViewOnceVideo">View-once video</string>
+</resources>

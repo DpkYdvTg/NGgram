@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <!-- NGgram round 7: Reactions in channels (Messages, NggramSettings.channelReactions) -->
+  <string name="NggramR7ChReactTitle">Reactions in channels</string>
+  <string name="NggramR7ChReactSub">Show reactions under channel posts</string>
+  <string name="NggramR7ChReactInfo">When off, channel posts show no reactions, and you can\'t react to them with a swipe or from the message menu. Groups and private chats keep theirs.</string>
+</resources>

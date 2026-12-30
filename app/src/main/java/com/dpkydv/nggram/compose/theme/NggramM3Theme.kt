@@ -1,0 +1,182 @@
+/*
+ * This file is a part of NGgram, a fork of Telegram X
+ *
+ * This program is free software: you can redistribute it and/or modify
+ * it under the terms of the GNU General Public License as published by
+ * the Free Software Foundation, either version 3 of the License, or
+ * (at your option) any later version.
+ *
+ * You should have received a copy of the GNU General Public License
+ * along with this program. If not, see <https://www.gnu.org/licenses/>.
+ */
+@file:OptIn(ExperimentalMaterial3ExpressiveApi::class, ExperimentalMaterial3Api::class)
+
+package com.dpkydv.nggram.compose.theme
+
+import android.os.Build
+import android.view.View
+import androidx.compose.material3.ColorScheme
+import androidx.compose.material3.ExperimentalMaterial3Api
+import androidx.compose.material3.ExperimentalMaterial3ExpressiveApi
+import androidx.compose.material3.MaterialExpressiveTheme
+import androidx.compose.material3.MotionScheme
+import androidx.compose.material3.Shapes
+import androidx.compose.material3.darkColorScheme
+import androidx.compose.material3.dynamicDarkColorScheme
+import androidx.compose.material3.dynamicLightColorScheme
+import androidx.compose.material3.lightColorScheme
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.CompositionLocalProvider
+import androidx.compose.runtime.DisposableEffect
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableIntStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.setValue
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.toArgb
+import androidx.compose.ui.hapticfeedback.HapticFeedback
+import androidx.compose.ui.hapticfeedback.HapticFeedbackType
+import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.platform.LocalDensity
+import androidx.compose.ui.platform.LocalHapticFeedback
+import androidx.compose.ui.platform.LocalView
+import androidx.compose.ui.unit.Density
+import com.dpkydv.nggram.NggramHaptics
+import com.dpkydv.nggram.appearance.NggramAmoled
+import com.dpkydv.nggram.appearance.NggramColorSource
+import com.dpkydv.nggram.appearance.NggramExpressive
+import org.thunderdog.challegram.core.Lang
+import org.thunderdog.challegram.unsorted.Settings
+
+/**
+ * Material 3 Expressive theme of NGgram's Compose pages: the wallpaper (dynamic) colors, dark or light as Telegram X's
+ * theme is (Theme.isDark: auto night mode and the user's choice, not the system setting), expressive motion, the
+ * default type scale in the app font ([NggramFontFamilies]) and the default shapes. [themeVersion] changes after a
+ * wallpaper or palette change, so the colors are read again.
+ * With Pure black on ([NggramAmoled]) the dark scheme's surfaces are black and near-black, as on the rest of the app.
+ */
+@Composable
+fun NggramM3Theme(dark: Boolean, themeVersion: Int, content: @Composable () -> Unit) {
+  val context = LocalContext.current
+  // Read on every composition (cached, cheap); toggling it bumps themeVersion as well.
+  val pureBlack = dark && NggramAmoled.isEnabled()
+  // Colours > Custom: the picked colour and style (a change bumps themeVersion as well); null with the wallpaper's
+  val custom = if (NggramColorSource.isCustom()) NggramColorSource.key() else null
+  val scheme = remember(dark, themeVersion, pureBlack, custom) {
+    val base = if (custom != null) {
+      // The scheme material-color-utilities makes from the picked colour, as the views draw with (NggramColorSource)
+      nggramSeedColorScheme(NggramColorSource.currentComposeColors(dark))
+    } else if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.S) {
+      // The dynamic schemes keep Compose's own default error colors; the views use the system's: two reds for the same thing
+      fun role(index: Int) = Color(NggramExpressive.color(index))
+      (if (dark) dynamicDarkColorScheme(context) else dynamicLightColorScheme(context)).copy(
+        error = role(NggramExpressive.ERROR), onError = role(NggramExpressive.ON_ERROR),
+        errorContainer = role(NggramExpressive.ERROR_CONTAINER), onErrorContainer = role(NggramExpressive.ON_ERROR_CONTAINER)
+      )
+    } else {
+      if (dark) darkColorScheme() else lightColorScheme()
+    }
+    if (pureBlack) pureBlackScheme(base) else base
+  }
+  // Reduce motion: the standard springs, as the views' (NggramMotion.token)
+  val still = com.dpkydv.nggram.appearance.NggramMotion.reduce()
+  val motion = remember(still) { if (still) MotionScheme.standard() else MotionScheme.expressive() }
+  // The default type scale in the app font (NggramFonts, read once per process: a change restarts the app)
+  val mixed = Settings.instance().languagePackInfo.isRtl && !Lang.rtl()
+  val typography = remember(mixed) { NggramFontFamilies.typography(mixed) }
+  val shapes = remember { Shapes() }
+  // Compose's own haptics (text selection handles, Material components) follow Haptic feedback too
+  val platformHaptics = LocalHapticFeedback.current
+  val haptics = remember(platformHaptics) { NggramGatedHapticFeedback(platformHaptics) }
+  CompositionLocalProvider(LocalHapticFeedback provides haptics, LocalDensity provides densityAfterReturn()) {
+    MaterialExpressiveTheme(
+      colorScheme = scheme,
+      motionScheme = motion,
+      shapes = shapes,
+      typography = typography,
+      content = content
+    )
+  }
+}
+
+/** How long a page takes to come to rest after it is on the screen again: the page is composed once more then, not on its way in. */
+private const val RETURN_MS = 450L
+
+/**
+ * The density, the same but not equal to the one before each time this view has been out of the window and is back. A page
+ * under another one is out of the window and keeps its composition. Compose forgets then which state its layers read
+ * (OwnerSnapshotObserver.stopObserving), and on the way back measures and draws the page again but doesn't ask the layers:
+ * everything in a graphicsLayer { } block stood still from then on (squeezes, fading titles, the icons of the guide). A layer
+ * is asked again when its density changes (NodeCoordinator.updateLayerBlock), Compose 1.14.
+ */
+@Composable
+private fun densityAfterReturn(): Density {
+  val base = LocalDensity.current
+  val view = LocalView.current
+  var returns by remember { mutableIntStateOf(0) }
+  DisposableEffect(view) {
+    var wasAway = false
+    val settled = Runnable { returns++ }
+    val listener = object : View.OnAttachStateChangeListener {
+      override fun onViewAttachedToWindow(v: View) {
+        if (wasAway) {
+          wasAway = false
+          v.postDelayed(settled, RETURN_MS)
+        }
+      }
+
+      override fun onViewDetachedFromWindow(v: View) {
+        wasAway = true
+        v.removeCallbacks(settled)
+      }
+    }
+    view.addOnAttachStateChangeListener(listener)
+    onDispose {
+      view.removeOnAttachStateChangeListener(listener)
+      view.removeCallbacks(settled)
+    }
+  }
+  return remember(base, returns) { if (returns == 0) base else ReturnedDensity(base, returns) }
+}
+
+/** [base] in everything it does (font scaling too), but only equal to itself. */
+private class ReturnedDensity(private val base: Density, private val count: Int) : Density by base {
+  override fun equals(other: Any?): Boolean = other is ReturnedDensity && other.count == count && other.base == base
+
+  override fun hashCode(): Int = base.hashCode() * 31 + count
+}
+
+/** The platform's haptics when Appearance › Haptic feedback is on ([NggramHaptics.enabled]); nothing when it's off. */
+private class NggramGatedHapticFeedback(private val base: HapticFeedback) : HapticFeedback {
+  override fun performHapticFeedback(hapticFeedbackType: HapticFeedbackType) {
+    if (NggramHaptics.enabled()) {
+      base.performHapticFeedback(hapticFeedbackType)
+    }
+  }
+}
+
+/**
+ * The dark scheme with Pure black, the same levels as the views ([NggramAmoled.pureBlack]): the page roles black
+ * (background, surface, dim, lowest, low: sheets, and surfaceContainer: SettingsPage and its app bar, the navigation
+ * bar), surfaceBright and surfaceContainerHigh the card step (settings rows, dialogs, the search bar) and
+ * surfaceContainerHighest the chip step (switch tracks), tinted very slightly with their own Material You hue.
+ * Content colors, outlines and the accent containers stay as they are. The surface tint is black too, so a component
+ * with tonal elevation on a black container (black equals surface here) stays black instead of turning primary-grey.
+ */
+private fun pureBlackScheme(s: ColorScheme): ColorScheme {
+  fun step(role: Int, c: Color) = Color(NggramAmoled.pureBlack(role, c.toArgb()))
+  return s.copy(
+    background = step(NggramExpressive.SURFACE, s.background),
+    surface = step(NggramExpressive.SURFACE, s.surface),
+    surfaceDim = step(NggramExpressive.SURFACE_DIM, s.surfaceDim),
+    // For the views lowest is the chip step (a recessed chip in a bubble, see NggramAmoled); Compose has no such use,
+    // and its components read lowest as the darkest page level: black.
+    surfaceContainerLowest = step(NggramExpressive.SURFACE, s.surfaceContainerLowest),
+    surfaceContainerLow = step(NggramExpressive.SURFACE_CONTAINER_LOW, s.surfaceContainerLow),
+    surfaceContainer = step(NggramExpressive.SURFACE_CONTAINER, s.surfaceContainer),
+    surfaceContainerHigh = step(NggramExpressive.SURFACE_CONTAINER_HIGH, s.surfaceContainerHigh),
+    surfaceContainerHighest = step(NggramExpressive.SURFACE_CONTAINER_HIGHEST, s.surfaceContainerHighest),
+    surfaceBright = step(NggramExpressive.SURFACE_BRIGHT, s.surfaceBright),
+    surfaceTint = step(NggramExpressive.SURFACE, s.surface) // black, or Night blue's page
+  )
+}

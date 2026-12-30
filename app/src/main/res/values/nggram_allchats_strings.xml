@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <!-- NGgram: Hide All chats (Chat folders › Folder tabs, the All chats tab's menu) -->
+  <string name="NggramHideAllChats">Hide All chats</string>
+  <string name="NggramShowAllChats">Show All chats</string>
+  <string name="NggramHideAllChatsSub">The first folder opens instead</string>
+  <string name="NggramHideAllChatsNoFolder">Needs another folder tab</string>
+  <string name="NggramHideAllChatsNeedFolder">Show another folder tab first</string>
+  <string name="NggramHideAllChatsInfo">To show All chats again, hold a folder tab</string>
+  <string name="NggramAllChatsLabelHidden">All chats is hidden</string>
+  <!-- NGgram: Chat folders page, the header above Start folder and Badge counter -->
+  <string name="NggramHeaderFolderBehaviour">Behavior</string>
+</resources>

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <!-- NGgram M3E round 5: appearance pages, passcode and login (NggramR5Security) -->
+  <string name="NggramR5SecurityTurnOffExpressive">Turn off Expressive design</string>
+  <string name="NggramR5SecurityEnterPasscode">Enter passcode</string>
+  <string name="NggramR5SecurityUnlock">Unlock</string>
+  <string name="NggramR5SecurityBackspace">Delete</string>
+  <string name="NggramR5SecurityBiometrics">Unlock with biometrics</string>
+  <string name="NggramR5SecurityShowPassword">Show password</string>
+  <string name="NggramR5SecurityHidePassword">Hide password</string>
+  <string name="NggramR5SecuritySetPasscode">Set passcode</string>
+  <string name="NggramR5SecurityUseIconPack">Use %1$s?</string>
+  <!-- Sentence case of Telegram X's title case strings, used while the language is Telegram X's English -->
+  <string name="NggramR5SecurityInvalidPassword">Invalid password</string>
+  <string name="NggramR5SecurityInvalidPattern">Invalid pattern</string>
+  <string name="NggramR5SecurityInvalidGesture">Invalid gesture</string>
+  <string name="NggramR5SecurityChangePassword">Change password</string>
+  <string name="NggramR5SecurityYourPassword">Your password</string>
+  <string name="NggramR5SecurityYourEmail">Your email</string>
+  <string name="NggramR5SecurityEnterPassword">Enter password</string>
+  <string name="NggramR5SecurityTransferOwnership">Transfer ownership</string>
+  <string name="NggramR5SecurityTwoStepVerification">Two-step verification</string>
+  <string name="NggramR5SecurityPasswordRecovery">Password recovery</string>
+  <string name="NggramR5SecurityConfirmationCode">Confirmation code</string>
+  <string name="NggramR5SecurityCancelAccountReset">Cancel account reset</string>
+  <string name="NggramR5SecurityChangeRecoveryEmail">Change recovery email</string>
+  <string name="NggramR5SecurityLoginEmail">Login email</string>
+</resources>

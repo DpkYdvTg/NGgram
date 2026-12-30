@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <!-- NGgram: the photo editor's drawing tools (the brush section), see com.dpkydv.nggram.editor.NggramPaintTools -->
+
+  <!-- The tools row (TalkBack, and the name shown on a long press) -->
+  <string name="NggramEditorPen">Pen</string>
+  <string name="NggramEditorMarker">Marker</string>
+  <string name="NggramEditorNeon">Neon</string>
+  <string name="NggramEditorArrow">Arrow</string>
+  <string name="NggramEditorShapes">Shapes</string>
+  <string name="NggramEditorBlur">Blur</string>
+  <string name="NggramEditorPixelate">Pixelate</string>
+  <string name="NggramEditorEraser">Eraser</string>
+
+  <!-- The Shapes choice above the tools row -->
+  <string name="NggramEditorRectangle">Rectangle</string>
+  <string name="NggramEditorEllipse">Ellipse</string>
+  <string name="NggramEditorRectangleFilled">Filled rectangle</string>
+  <string name="NggramEditorEllipseFilled">Filled ellipse</string>
+
+  <!-- Next to Undo -->
+  <string name="NggramEditorRedo">Redo</string>
+  <!-- The size slider over the photo's edge (TalkBack) -->
+  <string name="NggramEditorSize">Brush size</string>
+
+  <!-- In the colour row's place while a tool without a colour is picked -->
+  <string name="NggramEditorBlurHint">Paint over what you want to blur</string>
+  <string name="NggramEditorPixelateHint">Paint over what you want to pixelate</string>
+  <string name="NggramEditorEraserHint">Touch a drawing to erase it</string>
+
+  <!-- NGgram: the Cut out tool (removes the photo's background, no AI), see com.dpkydv.nggram.editor.NggramCutoutEditor -->
+  <string name="NggramEditorCutout">Cut out</string>
+  <!-- Its row above the tools row (TalkBack, and the name shown on a long press) -->
+  <string name="NggramEditorCutoutWand">Magic wand</string>
+  <string name="NggramEditorCutoutBackgroundEraser">Background eraser</string>
+  <string name="NggramEditorCutoutErase">Erase</string>
+  <string name="NggramEditorCutoutRestore">Restore</string>
+  <string name="NggramEditorCutoutGlobal">Global (whole photo)</string>
+  <string name="NggramEditorCutoutSoft">Soft edges</string>
+  <string name="NggramEditorCutoutInvert">Invert</string>
+  <!-- The slider in the color row's place for the magic wand and the background eraser -->
+  <string name="NggramEditorCutoutTolerance">Tolerance</string>
+  <!-- Shown as a mode is picked (Erase and Restore: also in the color row's place) -->
+  <string name="NggramEditorCutoutWandHint">Tap the background to remove it</string>
+  <string name="NggramEditorCutoutWandGlobalHint">Tap a color to remove it everywhere</string>
+  <string name="NggramEditorCutoutBackgroundEraserHint">Keep the brush\'s center on the background</string>
+  <string name="NggramEditorCutoutEraseHint">Paint over what to remove</string>
+  <string name="NggramEditorCutoutRestoreHint">Paint over what to bring back</string>
+  <!-- As Global or Soft edges is turned on or off -->
+  <string name="NggramEditorCutoutGlobalOn">The wand removes the color everywhere</string>
+  <string name="NggramEditorCutoutGlobalOff">The wand removes only the area you tap</string>
+  <string name="NggramEditorCutoutSoftOn">Soft edges on</string>
+  <string name="NggramEditorCutoutSoftOff">Soft edges off</string>
+  <!-- Long press on Undo ("Clear drawing?") when the cut-out removed some of the photo -->
+  <string name="NggramConfirmClearDrawingCutoutText">Everything you drew will be removed and the cut-out background comes back.</string>
+  <!-- Send on a photo with a cut-out shows these choices (see com.dpkydv.nggram.editor.NggramCutoutExport) -->
+  <string name="NggramCutoutInfo">The cut-out has a transparent background, which a photo can\'t keep</string>
+  <!-- As a profile photo or in place of a message's photo -->
+  <string name="NggramCutoutInfoNoTransparency">A transparent background can\'t be used here, so the cut-out goes on white</string>
+  <string name="NggramCutoutSendSticker">Send as sticker</string>
+  <!-- A sticker can't have a caption -->
+  <string name="NggramCutoutSendStickerNoCaption">Send as sticker, without the caption</string>
+  <string name="NggramCutoutSendFile">Send as PNG file</string>
+  <string name="NggramCutoutSendFiles">Send as PNG files</string>
+  <string name="NggramCutoutSendPhoto">Send as photo on white</string>
+  <string name="NggramCutoutUsePhoto">Use on a white background</string>
+  <string name="NggramCutoutSave">Save PNG to gallery</string>
+  <string name="NggramCutoutSaveAll">Save PNGs to gallery</string>
+  <!-- Shown when making the cut-out's file takes a moment -->
+  <string name="NggramCutoutPreparing">Making the cut-out…</string>
+  <string name="NggramCutoutSaved">Saved to gallery as PNG</string>
+  <string name="NggramCutoutFailed">Couldn\'t make the cut-out</string>
+  <string name="NggramCutoutNothingLeft">Nothing is left of the photo: all of it is cut out</string>
+
+  <!-- NGgram: the layers over the drawing (text, emoji, stickers), see com.dpkydv.nggram.editor.NggramLayer -->
+
+  <!-- The bottom row's buttons in the brush section (TalkBack): Crop and Adjust turn into them -->
+  <string name="NggramEditorAddSticker">Add a sticker or emoji</string>
+  <string name="NggramEditorAddText">Add text</string>
+  <!-- Where a layer dragged to the bottom is let go to delete it (TalkBack) -->
+  <string name="NggramEditorTrash">Drag here to delete</string>
+  <string name="NggramEditorStickerFailed">Couldn\'t load this sticker</string>
+  <!-- A photo with a GIF or an animated sticker on it is sent as a GIF; where it can't be (a profile photo, a self-destruct timer, old Android versions), the first one added says this -->
+  <string name="NggramEditorAnimatedAsStill">GIFs and animated stickers are added as a still image here</string>
+  <!-- Sent as a file or with a self-destruct timer, or replacing a message's photo: it went as a photo -->
+  <string name="NggramEditorSentAsStill">Sent as a photo: GIFs and animated stickers stay still</string>
+  <!-- The GIF couldn't be made: the photo went in its place -->
+  <string name="NggramEditorGifFailed">Couldn\'t make the GIF, so it was sent as a photo</string>
+
+  <!-- The text editor -->
+  <string name="NggramEditorTextHint">Type something</string>
+  <string name="NggramEditorTextColor">Text color</string>
+  <!-- TalkBack: the style button, %1$s is Plain, Outline or Background -->
+  <string name="NggramEditorTextStyle">Text style: %1$s</string>
+  <string name="NggramEditorStylePlain">Plain</string>
+  <string name="NggramEditorStyleOutline">Outline</string>
+  <string name="NggramEditorStyleBubble">Background</string>
+  <!-- TalkBack: the alignment button, %1$s is Left, Center or Right -->
+  <string name="NggramEditorTextAlign">Alignment: %1$s</string>
+  <string name="NggramEditorAlignLeft">Left</string>
+  <string name="NggramEditorAlignCenter">Center</string>
+  <string name="NggramEditorAlignRight">Right</string>
+  <!-- The font chips, each in its own font; TalkBack reads the full names (Google Sans Flex and Rounded are NggramFontFlex and NggramFontRounded) -->
+  <string name="NggramEditorFontSans">Sans</string>
+  <string name="NggramEditorFontRounded">Rounded</string>
+  <string name="NggramEditorFontSerif">Serif</string>
+  <string name="NggramEditorFontMono">Mono</string>
+  <string name="NggramEditorFontMonoFull">Monospace</string>
+  <!-- TalkBack, as the text editor opens on a text already on the photo (a new one says NggramEditorAddText) -->
+  <string name="NggramEditorEditText">Edit text</string>
+
+  <!-- The editor's own controls (NggramEditorPanel, Expressive design) -->
+  <string name="NggramEditorCrop">Crop</string>
+  <string name="NggramEditorAdjust">Adjust</string>
+  <string name="NggramEditorDraw">Draw</string>
+  <string name="NggramEditorText">Text</string>
+  <string name="NggramEditorSticker">Sticker</string>
+  <string name="NggramEditorQuality">Quality</string>
+  <string name="NggramEditorUndo">Undo</string>
+  <string name="NggramEditorRotate">Rotate</string>
+  <string name="NggramEditorMirror">Mirror</string>
+  <string name="NggramEditorStraighten">Straighten</string>
+  <string name="NggramEditorOwnColor">Your own color</string>
+  <string name="NggramEditorHue">Color</string>
+  <string name="NggramEditorStrength">Strength</string>
+  <string name="NggramEditorBrightness">Brightness</string>
+  <string name="NggramEditorDiscard">Leave without saving what you changed here?</string>
+</resources>

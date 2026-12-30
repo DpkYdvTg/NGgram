@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <!-- NGgram M3E round 6, batch 4: media viewer and editor, view-once media, music player, web pages (com.dpkydv.nggram.appearance.NggramR6B4Media) -->
+  <string name="NggramR6B4RemoveFromSelection">Remove from selection</string>
+  <string name="NggramR6B4PlaysOnce">Plays once</string>
+  <string name="NggramR6B4WebErrorTitle">Can\'t open this page</string>
+  <string name="NggramR6B4WebErrorText">Check your connection and try again.</string>
+  <string name="NggramR6B4Retry">Retry</string>
+  <string name="NggramR6B4Shuffle">Shuffle</string>
+  <string name="NggramR6B4Previous">Previous</string>
+  <string name="NggramR6B4Play">Play</string>
+  <string name="NggramR6B4Pause">Pause</string>
+  <string name="NggramR6B4Next">Next</string>
+  <string name="NggramR6B4Repeat">Repeat</string>
+</resources>

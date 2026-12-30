@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Swipe a chat left (Settings, Chat list): com.dpkydv.nggram.chats.NggramChatSwipe -->
+<resources>
+  <item type="id" name="btn_nggramChatSwipe" />
+
+  <string name="NggramChatSwipe">Swipe a chat left</string>
+  <string name="NggramChatSwipeInfo">With an action, swiping a chat left no longer goes to the next folder or tab: tap it instead. Swiping right still goes back.</string>
+  <string name="NggramChatSwipeFolders">Go to the next folder</string>
+  <string name="NggramChatSwipeArchive">Archive</string>
+  <string name="NggramChatSwipeRead">Mark as read or unread</string>
+  <string name="NggramChatSwipePin">Pin or unpin</string>
+  <string name="NggramChatSwipeMute">Mute or unmute</string>
+  <string name="NggramChatSwipeDelete">Delete</string>
+  <string name="NggramChatSwipeArchived">Chat archived</string>
+  <string name="NggramChatSwipeUnarchived">Chat back in your chats</string>
+  <string name="NggramSearchKwChatSwipe">swipe|gestures|archive|mark as read|pin|mute|delete</string>
+</resources>

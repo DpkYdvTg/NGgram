@@ -1,0 +1,255 @@
+/*
+ * This file is a part of NGgram, a fork of Telegram X
+ *
+ * This program is free software: you can redistribute it and/or modify
+ * it under the terms of the GNU General Public License as published by
+ * the Free Software Foundation, either version 3 of the License, or
+ * (at your option) any later version.
+ *
+ * You should have received a copy of the GNU General Public License
+ * along with this program. If not, see <https://www.gnu.org/licenses/>.
+ */
+package com.dpkydv.nggram.chats;
+
+import org.drinkless.tdlib.TdApi;
+import org.thunderdog.challegram.R;
+import org.thunderdog.challegram.core.Lang;
+import org.thunderdog.challegram.navigation.ViewController;
+import org.thunderdog.challegram.telegram.Tdlib;
+import org.thunderdog.challegram.tool.Strings;
+import org.thunderdog.challegram.tool.UI;
+
+import java.util.ArrayList;
+import java.util.concurrent.TimeUnit;
+
+import tgx.td.ChatId;
+import tgx.td.TdConstants;
+
+/**
+ * NGgram: Telegram gifts, like official Telegram: Send a gift (pick one of the gifts for sale with its Star price, an
+ * optional message, confirm, and it is bought with your Stars) and the gifts someone has received.
+ */
+public final class NggramGifts {
+  private NggramGifts () { }
+
+  private static final int MAX_LISTED = 40;
+
+  private static String emojiOf (TdApi.Gift gift) {
+    return gift != null && gift.sticker != null && gift.sticker.emoji != null && !gift.sticker.emoji.isEmpty() ? gift.sticker.emoji : "🎁";
+  }
+
+  public static void send (ViewController<?> c, TdApi.MessageSender owner, String ownerName) {
+    c.tdlib().send(new TdApi.GetAvailableGifts(), (gifts, error) -> c.runOnUiThreadOptional(() -> {
+      if (error != null) {
+        UI.showError(error);
+        return;
+      }
+      final ArrayList<TdApi.AvailableGift> forSale = new ArrayList<>();
+      for (TdApi.AvailableGift available : gifts.gifts) {
+        if (available.gift != null && available.gift.starCount > 0 && forSale.size() < MAX_LISTED) {
+          forSale.add(available);
+        }
+      }
+      if (forSale.isEmpty()) {
+        UI.showToast(R.string.NggramGiftsNone, android.widget.Toast.LENGTH_SHORT);
+        return;
+      }
+      final int[] ids = new int[forSale.size() + 1];
+      final String[] titles = new String[forSale.size() + 1];
+      final int[] icons = new int[forSale.size() + 1];
+      for (int i = 0; i < forSale.size(); i++) {
+        TdApi.AvailableGift available = forSale.get(i);
+        ids[i] = i + 1;
+        String name = available.title != null && !available.title.isEmpty() ? available.title + " " : "";
+        titles[i] = emojiOf(available.gift) + "  " + name + "· " + Strings.buildCounter(available.gift.starCount) + " ⭐" +
+          (available.gift.isNew ? "  · " + Lang.getString(R.string.NggramGiftNew) : ""); // NGgram: Telegram's "new" tag
+        icons[i] = R.drawable.baseline_gift_outline_24;
+      }
+      ids[forSale.size()] = R.id.btn_cancel;
+      titles[forSale.size()] = Lang.getString(R.string.Cancel);
+      icons[forSale.size()] = R.drawable.baseline_cancel_24;
+      c.showOptions(Lang.getString(R.string.NggramGiftsPick, ownerName), ids, titles, null, icons, (itemView, id) -> {
+        if (id >= 1 && id <= forSale.size()) {
+          askMessage(c, owner, forSale.get(id - 1).gift);
+        }
+        return true;
+      });
+    }));
+  }
+
+  private static void askMessage (ViewController<?> c, TdApi.MessageSender owner, TdApi.Gift gift) {
+    c.openInputAlert(Lang.getString(R.string.NggramGiftsMessage), Lang.getString(R.string.NggramGiftsMessageHint), R.string.NggramGiftsSendButton, R.string.Cancel, null, (inputView, result) -> {
+      final String text = result != null ? result.trim() : "";
+      c.tdlib().send(new TdApi.SendGift(gift.id, owner, new TdApi.FormattedText(text, new TdApi.TextEntity[0]), false, false), (ok, error) -> {
+        if (error != null) {
+          if (error.message != null && error.message.contains("BALANCE_TOO_LOW")) {
+            UI.showToast(R.string.NggramPaidNoStars, android.widget.Toast.LENGTH_LONG);
+          } else {
+            UI.showError(error);
+          }
+        } else {
+          UI.showToast(R.string.NggramGiftsSent, android.widget.Toast.LENGTH_SHORT);
+        }
+      });
+      return true;
+    }, true);
+  }
+
+  public static void showReceived (ViewController<?> c, TdApi.MessageSender owner, String ownerName) {
+    c.tdlib().send(new TdApi.GetReceivedGifts("", owner, 0, false, false, false, false, false, false, false, false, false, "", MAX_LISTED), (received, error) -> c.runOnUiThreadOptional(() -> {
+      if (error != null) {
+        UI.showError(error);
+        return;
+      }
+      if (received.gifts.length == 0) {
+        UI.showToast(Lang.getString(R.string.NggramGiftsNoneReceived, ownerName), android.widget.Toast.LENGTH_SHORT);
+        return;
+      }
+      final int[] ids = new int[received.gifts.length + 1];
+      final String[] titles = new String[received.gifts.length + 1];
+      final int[] icons = new int[received.gifts.length + 1];
+      for (int i = 0; i < received.gifts.length; i++) {
+        TdApi.ReceivedGift gift = received.gifts[i];
+        StringBuilder b = new StringBuilder();
+        if (gift.gift instanceof TdApi.SentGiftUpgraded) {
+          TdApi.UpgradedGift upgraded = ((TdApi.SentGiftUpgraded) gift.gift).gift;
+          b.append("✨ ").append(upgraded.title).append(upgraded.number > 0 ? " #" + upgraded.number : "");
+        } else if (gift.gift instanceof TdApi.SentGiftRegular) {
+          TdApi.Gift regular = ((TdApi.SentGiftRegular) gift.gift).gift;
+          b.append(emojiOf(regular)).append("  ").append(Strings.buildCounter(regular.starCount)).append(" ⭐");
+        }
+        if (gift.senderId != null && !gift.isPrivate) {
+          b.append(" · ").append(c.tdlib().senderName(gift.senderId, true));
+        }
+        ids[i] = i + 1;
+        titles[i] = b.toString();
+        icons[i] = R.drawable.baseline_gift_outline_24;
+      }
+      ids[received.gifts.length] = R.id.btn_cancel;
+      titles[received.gifts.length] = Lang.getString(R.string.Cancel);
+      icons[received.gifts.length] = R.drawable.baseline_close_24;
+      final boolean mine = c.tdlib().isSelfSender(owner);
+      c.showOptions(Lang.getString(R.string.NggramGiftsReceived, ownerName, received.totalCount), ids, titles, null, icons, (itemView, id) -> {
+        if (mine && id >= 1 && id <= received.gifts.length) {
+          manage(c, received.gifts[id - 1], () -> showReceived(c, owner, ownerName));
+        }
+        return true;
+      });
+    }));
+  }
+
+  // NGgram: your own gifts: show or hide on the profile, convert to Stars, upgrade, transfer
+
+  private static final int MANAGE_SAVE = 1, MANAGE_SELL = 2, MANAGE_UPGRADE = 3, MANAGE_TRANSFER = 4;
+
+  private static void manage (ViewController<?> c, TdApi.ReceivedGift gift, Runnable reopen) {
+    final me.vkryl.core.collection.IntList ids = new me.vkryl.core.collection.IntList(4);
+    final java.util.ArrayList<String> titles = new java.util.ArrayList<>();
+    final me.vkryl.core.collection.IntList icons = new me.vkryl.core.collection.IntList(4);
+    ids.append(MANAGE_SAVE);
+    titles.add(Lang.getString(gift.isSaved ? R.string.NggramGiftHide : R.string.NggramGiftShow));
+    icons.append(gift.isSaved ? R.drawable.baseline_eye_off_24 : R.drawable.baseline_visibility_24);
+    final TdApi.Gift regular = gift.gift instanceof TdApi.SentGiftRegular ? ((TdApi.SentGiftRegular) gift.gift).gift : null;
+    if (regular != null && gift.sellStarCount > 0 && !gift.wasRefunded) {
+      ids.append(MANAGE_SELL);
+      titles.add(Lang.getString(R.string.NggramGiftSell, gift.sellStarCount));
+      icons.append(R.drawable.baseline_premium_star_24);
+    }
+    final long upgradeCost = gift.prepaidUpgradeStarCount > 0 ? 0 : (regular != null ? regular.upgradeStarCount : 0);
+    final String upgradeTitle = upgradeCost > 0 ? Lang.getString(R.string.NggramGiftUpgrade, upgradeCost) : Lang.getString(R.string.NggramGiftUpgradeFree);
+    if (gift.canBeUpgraded) {
+      ids.append(MANAGE_UPGRADE);
+      titles.add(upgradeTitle);
+      icons.append(R.drawable.baseline_auto_awesome_24);
+    }
+    if (gift.canBeTransferred) {
+      ids.append(MANAGE_TRANSFER);
+      titles.add(gift.transferStarCount > 0 ? Lang.getString(R.string.NggramGiftTransferPaid, gift.transferStarCount) : Lang.getString(R.string.NggramGiftTransfer));
+      icons.append(R.drawable.baseline_forward_24);
+    }
+    final String id = gift.receivedGiftId;
+    c.showOptions(null, ids.get(), titles.toArray(new String[0]), null, icons.get(), (v, which) -> {
+      if (which == MANAGE_SAVE) {
+        c.tdlib().send(new TdApi.ToggleGiftIsSaved(id, !gift.isSaved), (ok, error) -> done(c, error, gift.isSaved ? R.string.NggramGiftHidden : R.string.NggramGiftShown, reopen));
+      } else if (which == MANAGE_SELL) {
+        c.showConfirm(Lang.getString(R.string.NggramGiftSellConfirm, gift.sellStarCount), Lang.getString(R.string.NggramGiftSell, gift.sellStarCount), () ->
+          c.tdlib().send(new TdApi.SellGift("", id), (ok, error) -> done(c, error, R.string.NggramGiftSold, reopen)));
+      } else if (which == MANAGE_UPGRADE) {
+        c.showConfirm(Lang.getString(R.string.NggramGiftUpgradeConfirm), upgradeTitle, () ->
+          c.tdlib().send(new TdApi.UpgradeGift("", id, true, upgradeCost), (result, error) -> done(c, error, R.string.NggramGiftUpgraded, reopen)));
+      } else if (which == MANAGE_TRANSFER) {
+        c.openInputAlert(Lang.getString(R.string.NggramGiftTransfer), Lang.getString(R.string.NggramGiftTransferHint), R.string.Continue, R.string.Cancel, null, (inputView, result) -> {
+          String username = result.trim();
+          while (username.startsWith("@")) {
+            username = username.substring(1);
+          }
+          if (username.isEmpty()) {
+            return false;
+          }
+          c.tdlib().send(new TdApi.SearchPublicChat(username), (chat, error) -> UI.post(() -> {
+            if (error != null) {
+              UI.showError(error);
+              return;
+            }
+            TdApi.MessageSender to = c.tdlib().isUserChat(chat) ? new TdApi.MessageSenderUser(c.tdlib().chatUserId(chat.id)) : new TdApi.MessageSenderChat(chat.id);
+            c.showConfirm(Lang.getString(R.string.NggramGiftTransferConfirm, chat.title), Lang.getString(R.string.NggramGiftTransfer), () ->
+              c.tdlib().send(new TdApi.TransferGift("", id, to, gift.transferStarCount), (ok, transferError) -> done(c, transferError, R.string.NggramGiftTransferred, null)));
+          }));
+          return true;
+        }, true);
+      }
+      return true;
+    });
+  }
+
+  // NGgram: an offer in TON for one of your upgraded gifts (a message from Telegram)
+
+  /** Whether {@code message} is an offer you received that still waits for an answer (Telegram's own chat has them). */
+  public static boolean canDeclineOffer (Tdlib tdlib, TdApi.Message message) {
+    if (!(message.content instanceof TdApi.MessageUpgradedGiftOnChainPurchaseOffer) || message.chatId != ChatId.fromUserId(TdConstants.TELEGRAM_ACCOUNT_ID)) {
+      return false;
+    }
+    final TdApi.MessageUpgradedGiftOnChainPurchaseOffer offer = (TdApi.MessageUpgradedGiftOnChainPurchaseOffer) message.content;
+    return !offer.isBuyer && offer.state instanceof TdApi.GiftOnChainPurchaseOfferStatePending &&
+      (offer.expirationDate == 0 || offer.expirationDate > tdlib.currentTime(TimeUnit.SECONDS));
+  }
+
+  /** The offer was tapped: decline it, or leave it. The message changes by itself once Telegram has the answer. */
+  public static void answerOffer (ViewController<?> c, TdApi.Message message, String gift, String amount) {
+    final Tdlib tdlib = c.tdlib();
+    if (!canDeclineOffer(tdlib, message)) {
+      return;
+    }
+    final TdApi.MessageUpgradedGiftOnChainPurchaseOffer offer = (TdApi.MessageUpgradedGiftOnChainPurchaseOffer) message.content;
+    final String title = Lang.getString(R.string.NggramTonOfferTitle, gift);
+    String info = Lang.getString(R.string.NggramTonOfferInfo, amount);
+    if (offer.expirationDate > 0) {
+      info = Lang.getString(R.string.NggramTonOfferUntil, Lang.dateYearShortTime(offer.expirationDate, TimeUnit.SECONDS)) + "\n\n" + info;
+    }
+    c.nggramShowConfirm(title + "\n\n" + info, title, info,
+      new int[] {R.id.btn_nggramTonOfferDecline, R.id.btn_cancel},
+      new String[] {Lang.getString(R.string.NggramTonOfferDecline), Lang.getString(R.string.Cancel)},
+      new int[] {ViewController.OptionColor.RED, ViewController.OptionColor.NORMAL},
+      new int[] {R.drawable.baseline_block_24, R.drawable.baseline_cancel_24},
+      (itemView, id) -> {
+        if (id == R.id.btn_nggramTonOfferDecline) {
+          tdlib.send(new TdApi.DeclineGiftOnChainPurchaseOffer(message.id), (ok, error) -> done(c, error, R.string.NggramTonOfferDeclined, null));
+        }
+        return true;
+      }
+    );
+  }
+
+  private static void done (ViewController<?> c, @androidx.annotation.Nullable TdApi.Error error, int okText, @androidx.annotation.Nullable Runnable reopen) {
+    UI.post(() -> {
+      if (error != null) {
+        UI.showError(error);
+        return;
+      }
+      UI.showToast(okText, android.widget.Toast.LENGTH_SHORT);
+      if (reopen != null && !c.isDestroyed()) {
+        reopen.run();
+      }
+    });
+  }
+}

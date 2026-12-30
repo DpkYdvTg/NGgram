@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- NGgram M3E: headlines and supporting text of the confirm sheets Telegram X shows with no text (Expressive design only) -->
+<resources>
+  <!-- Delete messages -->
+  <string name="NggramConfirmDeleteMessage">Delete message?</string>
+  <string name="NggramConfirmDeleteScheduled">Delete scheduled message?</string>
+  <string name="NggramConfirmDeleteXScheduled">Delete %1$s scheduled messages?</string>
+  <string name="NggramConfirmDeleteReminder">Delete reminder?</string>
+  <string name="NggramConfirmDeleteXReminders">Delete %1$s reminders?</string>
+  <string name="NggramConfirmDeleteForEveryoneOne">It will be deleted for everyone in this chat.</string>
+  <string name="NggramConfirmDeleteForEveryoneMany">They will be deleted for everyone in this chat.</string>
+  <string name="NggramConfirmDeleteForMeAndXOne">It will be deleted for you and %1$s.</string>
+  <string name="NggramConfirmDeleteForMeAndXMany">They will be deleted for you and %1$s.</string>
+  <string name="NggramConfirmDeleteForMeOne">It will be deleted only for you.</string>
+  <string name="NggramConfirmDeleteForMeMany">They will be deleted only for you.</string>
+  <string name="NggramConfirmDeleteScheduledOne">It will not be sent.</string>
+  <string name="NggramConfirmDeleteScheduledMany">They will not be sent.</string>
+  <string name="NggramConfirmDeleteReminderText">You will not be reminded.</string>
+
+  <!-- Other confirmations -->
+  <string name="NggramConfirmLeaveGroup">Leave group?</string>
+  <string name="NggramConfirmLeaveChannel">Leave channel?</string>
+  <string name="NggramConfirmUnpinMessage">Unpin message?</string>
+  <string name="NggramConfirmUnpinMessageText">It will be removed from the pinned messages.</string>
+  <string name="NggramConfirmResendMessage">Resend message?</string>
+  <string name="NggramConfirmResendXMessages">Resend %1$s messages?</string>
+  <string name="NggramConfirmResendOne">It will be sent again.</string>
+  <string name="NggramConfirmResendMany">They will be sent again.</string>
+  <string name="NggramConfirmClearDrawing">Clear drawing?</string>
+  <string name="NggramConfirmClearDrawingText">Everything you drew will be removed.</string>
+  <string name="NggramConfirmRemoveMember">Remove %1$s?</string>
+  <string name="NggramConfirmRemoveMemberText">They will not be added to the new group.</string>
+  <string name="NggramConfirmDismissAdmin">Dismiss %1$s as admin?</string>
+  <string name="NggramConfirmDismissAdminText">They will lose all their admin rights in this chat.</string>
+  <string name="NggramConfirmTerminateSession">Terminate this session?</string>
+  <string name="NggramConfirmTerminateSessionText">That device will be logged out of your account.</string>
+  <string name="NggramConfirmTerminateLoginAttempt">Terminate this login attempt?</string>
+  <string name="NggramConfirmTerminateLoginAttemptText">That device will not be able to log in.</string>
+  <string name="NggramConfirmClearRecentReactions">Clear recent reactions?</string>
+  <string name="NggramConfirmClearRecentStickers">Clear recent stickers?</string>
+  <string name="NggramConfirmClearRecentStatuses">Clear recent statuses?</string>
+  <string name="NggramConfirmClearRecentEmoji">Clear recent emoji?</string>
+  <string name="NggramConfirmClearRecentText">They will be removed from the Recent section.</string>
+  <string name="NggramConfirmDeleteChat">Delete chat?</string>
+  <string name="NggramConfirmDeleteXChats">Delete %1$s chats?</string>
+  <string name="NggramConfirmClearHistory">Clear history?</string>
+  <string name="NggramConfirmClearXHistories">Clear history in %1$s chats?</string>
+  <string name="NggramConfirmClearCallHistory">Clear call history?</string>
+  <string name="NggramConfirmBlockUser">Block %1$s?</string>
+  <string name="NggramConfirmLogOut">Log out?</string>
+  <string name="NggramConfirmRevokeLink">Revoke link?</string>
+  <string name="NggramConfirmReportSpam">Report spam?</string>
+  <string name="NggramConfirmUnpinMessagesText">They will be removed from the pinned messages.</string>
+</resources>

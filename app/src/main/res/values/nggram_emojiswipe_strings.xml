@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- NGgram: Swipe between emoji categories (Messages > Gestures, NggramSettings.emojiCategorySwipe; com.dpkydv.nggram.chats.NggramEmojiCategorySwipe) -->
+<resources>
+  <string name="NggramEmojiCategorySwipe">Swipe between emoji categories</string>
+  <string name="NggramEmojiCategorySwipeSub">Swipe left or right on the emoji panel for the next or previous category</string>
+  <string name="NggramSearchKwEmojiSwipe">emoji|emoji category|emoji categories|emoji panel|emoji keyboard|swipe|smileys|flags</string>
+</resources>

@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  NGgram: the universal settings search (com.dpkydv.nggram.search).
+  Each NggramSearchKw* string lists extra words a setting is found by, one phrase between each '|'. Translate every
+  phrase and keep the '|' separators; English queries keep working in any language.
+-->
+<resources>
+  <!-- The switch on the Night mode result, read by screen readers -->
+  <string name="NggramSearchNightModeToggle">Night mode on or off</string>
+
+  <string name="NggramSearchKwDark">dark|night|black|dim|theme|amoled|oled|dark mode</string>
+  <string name="NggramSearchKwStorage">storage|cache|space|clear|clean|memory|disk|free up|files</string>
+  <string name="NggramSearchKwLastSeen">last seen|online|offline|status|seen|read receipt|ghost</string>
+  <string name="NggramSearchKwPhone">phone|number|mobile|sim</string>
+  <string name="NggramSearchKwLanguage">language|locale|interface language|app language</string>
+  <string name="NggramSearchKwTranslate">translate|translation|translator</string>
+  <string name="NggramSearchKwNotify">notifications|alerts|sound|ringtone|vibration|vibrate|mute|silent|badge|led|light</string>
+  <string name="NggramSearchKwDownload">download|auto-download|autodownload|auto download|mobile data|wifi|wi-fi|roaming</string>
+  <string name="NggramSearchKwDataUsage">data|traffic|usage|statistics|data saver</string>
+  <string name="NggramSearchKwProxy">proxy|socks|mtproto|vpn|censorship|connection</string>
+  <string name="NggramSearchKwSecurity">security|lock|pin|password|fingerprint|biometric|face unlock</string>
+  <string name="NggramSearchKwPasscode">passcode|pin|app lock|lock code|fingerprint|biometrics|screenshot|screen capture</string>
+  <string name="NggramSearchKw2fa">2fa|two-step|two step|two factor|cloud password|password|recovery email</string>
+  <string name="NggramSearchKwSessions">sessions|devices|logged in|active|terminate|log out other|qr|desktop|web</string>
+  <string name="NggramSearchKwBlocked">blocked|block|ban|blacklist</string>
+  <string name="NggramSearchKwAccount">account|delete account|log out|logout|sign out|add account</string>
+  <string name="NggramSearchKwAccounts">accounts|multiple accounts|switch account</string>
+  <string name="NggramSearchKwStickers">stickers|sticker packs|gif|animated</string>
+  <string name="NggramSearchKwEmoji">emoji|emoji packs|emoji set|custom emoji</string>
+  <string name="NggramSearchKwReactions">reactions|quick reaction|heart|like</string>
+  <string name="NggramSearchKwChat">chat|chats|bubbles|messages|appearance</string>
+  <string name="NggramSearchKwWallpaper">wallpaper|background</string>
+  <string name="NggramSearchKwOwnFont">add a font|own font|custom font|import font|ttf|otf|zip</string>
+  <string name="NggramSearchKwFont">font|text size|font size|bigger text|typeface</string>
+  <string name="NggramSearchKwFolders">folders|tabs|filters|chat list</string>
+  <string name="NggramSearchKwArchive">archive|archived</string>
+  <string name="NggramSearchKwCalls">calls|call|voip|voice call|video call|p2p|peer-to-peer|ringtone</string>
+  <string name="NggramSearchKwPower">power saving|battery|energy|performance|animations|low power|smooth</string>
+  <string name="NggramSearchKwUsername">username|@|handle|link|t.me</string>
+  <string name="NggramSearchKwBio">bio|about|description</string>
+  <string name="NggramSearchKwBirthday">birthday|birthdate|date of birth|cake</string>
+  <string name="NggramSearchKwContacts">contacts|sync|address book|people</string>
+  <string name="NggramSearchKwSecret">secret chats|encrypted|end-to-end|e2e</string>
+  <string name="NggramSearchKwKeyboard">keyboard|enter|send|incognito|typing</string>
+  <string name="NggramSearchKwCamera">camera|round video|video message|selfie|mirror</string>
+  <string name="NggramSearchKwMedia">media|photo|video|gif|autoplay|music|voice</string>
+  <string name="NggramSearchKwVersion">version|build|about|update|changelog</string>
+  <string name="NggramSearchKwDebug">logs|debug|developer|experimental|tdlib|testing</string>
+  <string name="NggramSearchKwInterface">interface|tweaks|ui|options|behaviour|behavior</string>
+  <string name="NggramSearchKwPrivacyRule">privacy|who can|exceptions|always allow|never allow|always share|never share|everybody|nobody|my contacts</string>
+  <string name="NggramSearchKwProfile">profile|name|first name|last name|photo|avatar</string>
+
+  <string name="NggramSearchKwNggram">nggram|mod|extra|features</string>
+  <string name="NggramSearchKwSupport">support|help|contact</string>
+  <string name="NggramSearchKwFaq">help|faq|questions</string>
+  <string name="NggramSearchKwSource">github|open source|code|source</string>
+  <string name="NggramSearchKwBadge">badge|counter|unread</string>
+  <string name="NggramSearchKwSystem">android|channels|system</string>
+  <string name="NggramSearchKwMute">mute|unmute|on|off</string>
+  <string name="NggramSearchKwImportance">priority|importance|popup|heads-up</string>
+  <string name="NggramSearchKwKeepMedia">auto delete|days|forever</string>
+  <string name="NggramSearchKwDatabase">database</string>
+  <string name="NggramSearchKwSizeLimit">size limit|limit|large files</string>
+  <string name="NggramSearchKwNewChats">messages|who can message|unpaid|stars</string>
+  <string name="NggramSearchKwPayments">payments|cards|shipping|bots</string>
+  <string name="NggramSearchKwMaps">maps|location|google|osm</string>
+  <string name="NggramSearchKwDrafts">drafts</string>
+  <string name="NggramSearchKwSelfDestruct">self-destruct|inactive</string>
+  <string name="NggramSearchKwAutoLock">timeout|lock after</string>
+  <string name="NggramSearchKwScreenshot">screenshot|screen recording|screen capture|protected content|save restricted</string>
+  <string name="NggramSearchKwExportProtected">export chat|chat export|export protected|restrict saving</string>
+  <string name="NggramSearchKwBubbles">bubble|chat style|classic</string>
+  <string name="NggramSearchKwIcons">icons|icon pack</string>
+  <string name="NggramSearchKwChatListView">one line|two lines|three lines|compact|density</string>
+  <string name="NggramSearchKwCustomTheme">custom theme</string>
+  <string name="NggramSearchKwAutoNight">schedule|sunset|system|light sensor</string>
+  <string name="NggramSearchKwBrowser">links|browser|custom tabs</string>
+  <string name="NggramSearchKwPeek">peek|long press</string>
+  <string name="NggramSearchKwHaptic">haptic|vibration</string>
+  <string name="NggramSearchKwSnow">snow|snowflakes|winter|christmas|xmas|santa|party hat|fireworks|new year|holiday|festive</string>
+  <string name="NggramSearchKwAccessibility">accessibility|motion|animations</string>
+  <string name="NggramSearchKwRtl">rtl|direction|arabic|hebrew</string>
+  <string name="NggramSearchKwSensitive">nsfw|18+|sensitive</string>
+  <string name="NggramSearchKwSwipes">swipe|reply|share|gestures</string>
+  <string name="NggramSearchKwGallery">gallery|save photos</string>
+  <string name="NggramSearchKwInstantView">instant view|articles</string>
+  <string name="NggramSearchKwEmbeds">youtube|embed</string>
+  <string name="NggramSearchKwSizeUnit">mb|mib|bytes</string>
+  <string name="NggramSearchKwAlbum">album|group media</string>
+  <string name="NggramSearchKwSharedMedia">shared media</string>
+  <string name="NggramSearchKwMarkdown">formatting|bold|markdown</string>
+  <string name="NggramSearchKwEarpiece">proximity|raise to listen</string>
+  <string name="NggramSearchKwCodec">codec|video playback</string>
+  <string name="NggramSearchKwEmojiSet">apple|google|samsung|system emoji</string>
+  <string name="NggramSearchKwTranslateStyle">translation style|inline|pop-up</string>
+  <string name="NggramSearchKwTranslateProvider">google|deepl|yandex|provider|service</string>
+  <string name="NggramSearchKwFolderStyle">folder style|icons|labels|top|bottom</string>
+  <string name="NggramSearchKwNewFolder">new folder|add folder</string>
+  <string name="NggramSearchKwPush">fcm|firebase|push</string>
+  <string name="NggramSearchKwWebsites">websites|bots|login</string>
+  <string name="NggramSearchKwMaterialYou">colors|dynamic color|monet|wallpaper colors</string>
+  <string name="NggramSearchKwAppIcon">launcher icon|app icon</string>
+  <string name="NggramSearchKwTwoPane">tablet|foldable|fold|split|two panes|dual pane|rail</string>
+  <string name="NggramSearchKwNavBar">tabs|bottom bar|navigation bar|toolbar|navigation</string>
+  <string name="NggramSearchKwNavScroll">scroll|scrolling|minimize|shrink|collapse|hide on scroll|compact</string>
+  <string name="NggramSearchKwSpeed">speed|faster</string>
+  <string name="NggramSearchKwDeleted">deleted messages|anti-recall|edited|history</string>
+  <string name="NggramSearchKwAds">ads|sponsored|advertising</string>
+  <string name="NggramSearchKwBackup">backup|export|import|restore</string>
+  <string name="NggramSearchKwUpdateChannel">beta|nightly|ci|channel</string>
+  <string name="NggramSearchKwExpressive">material 3|m3|expressive|new design|look</string>
+  <string name="NggramSearchKwSendMenuTests">send button|long press|toast|crash|ltr emoji|draft restore|test</string>
+</resources>

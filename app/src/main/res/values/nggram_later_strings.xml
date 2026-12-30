@@ -1,0 +1,209 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <!-- NGgram Later: reminders on messages, follow-ups and snoozed chats (local to this device) -->
+
+  <!-- Ids -->
+  <item name="btn_nggramLaterRemind" type="id" />
+  <item name="btn_nggramLaterSnoozeChat" type="id" />
+  <item name="btn_nggramLaterUnsnooze" type="id" />
+  <item name="more_btn_nggramLaterSnooze" type="id" />
+  <item name="btn_nggramLater" type="id" />
+  <item name="btn_nggramLaterSnoozedRow" type="id" />
+  <item name="btn_nggramLaterItem" type="id" />
+  <item name="btn_nggramLaterDoneLink" type="id" />
+  <item name="btn_nggramLaterSecSnoozed" type="id" />
+  <item name="btn_nggramLaterFixNotifications" type="id" />
+  <item name="btn_nggramLaterFixExact" type="id" />
+  <item name="controller_nggramLater" type="id" />
+  <item name="menu_nggramLater" type="id" />
+  <item name="btn_nggramLaterP20m" type="id" />
+  <item name="btn_nggramLaterP1h" type="id" />
+  <item name="btn_nggramLaterPTonight" type="id" />
+  <item name="btn_nggramLaterPTomorrow" type="id" />
+  <item name="btn_nggramLaterPNextWeek" type="id" />
+  <item name="btn_nggramLaterPCustom" type="id" />
+  <item name="btn_nggramLaterPNote" type="id" />
+  <item name="btn_nggramLaterPUntil" type="id" />
+  <item name="btn_nggramLaterPNoReply1d" type="id" />
+  <item name="btn_nggramLaterPNoReply3d" type="id" />
+  <item name="btn_nggramLaterPNoReply1w" type="id" />
+  <item name="btn_nggramLaterPEditNote" type="id" />
+  <item name="btn_nggramLaterPMarkDone" type="id" />
+  <item name="btn_nggramLaterPCancel" type="id" />
+  <item name="btn_nggramLaterMOpen" type="id" />
+  <item name="btn_nggramLaterMChangeTime" type="id" />
+  <item name="btn_nggramLaterMSnoozeAgain" type="id" />
+  <item name="btn_nggramLaterMEditNote" type="id" />
+  <item name="btn_nggramLaterMMarkDone" type="id" />
+  <item name="btn_nggramLaterMUnsnooze" type="id" />
+  <item name="btn_nggramLaterMRemindAgain" type="id" />
+  <item name="btn_nggramLaterMDelete" type="id" />
+  <item name="btn_nggramLaterMMarkAllDone" type="id" />
+  <item name="btn_nggramLaterMClearDone" type="id" />
+  <item name="btn_nggramLaterMSettings" type="id" />
+  <item name="btn_nggramLaterRowWakeAll" type="id" />
+  <item name="btn_nggramLaterRowHide" type="id" />
+  <item name="btn_nggramLaterRow" type="id" />
+  <item name="btn_nggramLaterRaise" type="id" />
+  <item name="btn_nggramLaterWakeEarly" type="id" />
+  <item name="btn_nggramLaterWakeToMe" type="id" />
+  <item name="btn_nggramLaterWakeAny" type="id" />
+  <item name="btn_nggramLaterWakeTimeOnly" type="id" />
+  <item name="btn_nggramLaterExact" type="id" />
+  <item name="btn_nggramLaterChannel" type="id" />
+  <item name="btn_nggramLaterPNoReply2m" type="id" />
+  <item name="btn_nggramLaterFixBattery" type="id" />
+
+  <!-- Menu and sheet -->
+  <string name="NggramLater">Later</string>
+  <string name="NggramLaterRemind">Remind me…</string>
+  <string name="NggramLaterReminderAt">Reminder · %1$s</string>
+  <string name="NggramLaterFollowUpAt">Follow-up · %1$s</string>
+  <string name="NggramLaterSheetMessage">Remind me about this message</string>
+  <string name="NggramLaterSheetChat">Snooze %1$s</string>
+  <string name="NggramLaterHintLocal">You\'ll get a notification on this device.</string>
+  <string name="NggramLaterHintHidden">Hidden from your chat list until then.</string>
+  <string name="NggramLaterHintWakeToMe">Messages to you wake it early.</string>
+  <string name="NggramLaterHintWakeAny">Any new message wakes it early.</string>
+  <string name="NggramLaterIn20Min">In 20 minutes</string>
+  <string name="NggramLaterIn1Hour">In 1 hour</string>
+  <string name="NggramLaterTonight">Tonight, %1$s</string>
+  <string name="NggramLaterTomorrow">Tomorrow, %1$s</string>
+  <string name="NggramLaterThisMorning">This morning, %1$s</string>
+  <string name="NggramLaterNextWeek">Next week, %1$s</string>
+  <string name="NggramLaterUntilReply">Until they reply</string>
+  <string name="NggramLaterUntilMention">Until I\'m mentioned or replied to</string>
+  <string name="NggramLaterUntilPost">Until a new post</string>
+  <string name="NggramLaterUntilWrite">Until they write to me</string>
+  <string name="NggramLaterNoReply1d">If no reply in 1 day</string>
+  <string name="NggramLaterNoReply3d">If no reply in 3 days</string>
+  <string name="NggramLaterNoReply1w">If no reply in 1 week</string>
+  <string name="NggramLaterNoReply2m">If no reply in 2 minutes (debug)</string>
+  <string name="NggramLaterCustom">Pick date &amp; time…</string>
+  <string name="NggramLaterAddNote">Add a note…</string>
+  <string name="NggramLaterNoteTitle">Add note</string>
+  <string name="NggramLaterNoteHint">What\'s it about?</string>
+  <string name="NggramLaterNoteShown">Note: %1$s</string>
+  <string name="NggramLaterEditNote">Edit note…</string>
+  <string name="NggramLaterMarkDone">Mark as done</string>
+  <string name="NggramLaterCancelReminder">Cancel reminder</string>
+  <string name="NggramLaterUnsnooze">Unsnooze</string>
+  <string name="NggramLaterSnooze">Snooze…</string>
+  <string name="NggramLaterSnoozeShort">Snooze</string>
+  <string name="NggramLaterSnoozeChat">Snooze chat…</string>
+  <string name="NggramLaterPastTime">Pick a time in the future</string>
+
+  <!-- Times -->
+  <string name="NggramLaterTodayAt">Today, %1$s</string>
+  <string name="NggramLaterYesterdayAt">Yesterday, %1$s</string>
+  <string name="NggramLaterDayAt">%1$s, %2$s</string>
+  <string name="NggramLaterAgeM">%1$dm</string>
+  <string name="NggramLaterAgeH">%1$dh</string>
+  <string name="NggramLaterAgeD">%1$dd</string>
+  <string name="NggramLaterAgeW">%1$dw</string>
+
+  <!-- Feedback -->
+  <string name="NggramLaterSetFor">Reminder set for %1$s</string>
+  <string name="NggramLaterFollowUpSet">Follow-up set · %1$s if no reply</string>
+  <string name="NggramLaterSnoozedUntil">Snoozed until %1$s</string>
+  <string name="NggramLaterSnoozedUntilReply">Snoozed until they reply</string>
+  <string name="NggramLaterSnoozedUntilMention">Snoozed until you\'re mentioned</string>
+  <string name="NggramLaterSnoozedUntilPost">Snoozed until a new post</string>
+  <string name="NggramLaterXChatsSnoozed">%1$s snoozed until %2$s</string>
+  <string name="NggramLaterXChatsSnoozedUntil">%1$s snoozed until they write to you</string>
+  <string name="NggramLaterFindInLater">" · Find it in Later"</string>
+  <string name="NggramLaterCommunityNo">Chats in a merged community can\'t be snoozed</string>
+  <string name="NggramLaterSelfNo">Saved Messages can\'t wait for a reply</string>
+  <string name="NggramLaterInChatReminder">Reminder: %1$s</string>
+  <string name="NggramLaterUnsnoozed">Unsnoozed</string>
+  <string name="NggramLaterMarkedDone">Marked as done</string>
+  <string name="NggramLaterDeleted">Reminder deleted</string>
+
+  <!-- Snoozed row -->
+  <string name="NggramLaterRow">Snoozed</string>
+  <string name="NggramLaterRowClassic">Snoozed chats</string>
+  <string name="NggramLaterRowSub">%1$s · next %2$s</string>
+  <string name="NggramLaterRowSubClassic">%1$s · next at %2$s</string>
+  <string name="NggramLaterRowSubUntil">%1$s · %2$s</string>
+  <string name="NggramLaterRowUntilReply">until they reply</string>
+  <string name="NggramLaterRowWakeAll">Wake all now</string>
+  <string name="NggramLaterRowHide">Hide this row</string>
+  <string name="NggramLaterRowHidden">Snoozed row hidden</string>
+  <string name="NggramLaterRowHiddenHint">Turn it back on in Settings › Notifications and sounds › Activity and reminders</string>
+
+  <!-- Later page -->
+  <string name="NggramLaterSecDue">Due</string>
+  <string name="NggramLaterSecSnoozed">Snoozed chats</string>
+  <string name="NggramLaterSecReminders">Reminders</string>
+  <string name="NggramLaterSecFollowUps">Follow-ups</string>
+  <string name="NggramLaterDoneLink">Done (%1$d)</string>
+  <string name="NggramLaterDoneTitle">Done</string>
+  <string name="NggramLaterBadgeDue">Due</string>
+  <string name="NggramLaterBadgeReplied">Replied</string>
+  <string name="NggramLaterBadgeDeleted">Deleted</string>
+  <string name="NggramLaterBadgeUnavailable">Unavailable</string>
+  <string name="NggramLaterAgo">%1$s ago</string>
+  <string name="NggramLaterIfNoReplyBy">If no reply by %1$s</string>
+  <string name="NggramLaterYou">You: %1$s</string>
+  <string name="NggramLaterRepliedAfter">Replied after %1$s</string>
+  <string name="NggramLaterDoneUser">Done</string>
+  <string name="NggramLaterDoneOpened">Opened</string>
+  <string name="NggramLaterDoneWoke">Woke on a new message</string>
+  <string name="NggramLaterDoneDeleted">Message deleted</string>
+  <string name="NggramLaterOpen">Open</string>
+  <string name="NggramLaterChangeTime">Change time…</string>
+  <string name="NggramLaterSnoozeAgain">Snooze again…</string>
+  <string name="NggramLaterRemindAgain">Remind again…</string>
+  <string name="NggramLaterUnsnoozeNow">Unsnooze now</string>
+  <string name="NggramLaterDelete">Delete</string>
+  <string name="NggramLaterDeleteConfirm">Delete this reminder?</string>
+  <string name="NggramLaterMarkAllDone">Mark all due as done</string>
+  <string name="NggramLaterClearDone">Clear done</string>
+  <string name="NggramLaterClearDoneConfirm">Clear everything in Done?</string>
+  <string name="NggramLaterSettings">Later settings</string>
+  <string name="NggramLaterNotifOffRow">Reminder notifications are off</string>
+  <string name="NggramLaterTurnOn">Turn on</string>
+  <string name="NggramLaterExactOffRow">Exact times not allowed: reminders may be a few minutes late</string>
+  <string name="NggramLaterAllow">Allow</string>
+  <string name="NggramLaterBatteryRow">Battery optimization can delay reminders: set NGgram to Unrestricted</string>
+  <string name="NggramLaterBatteryFix">Open</string>
+  <string name="NggramLaterEmpty">Nothing for later</string>
+  <string name="NggramLaterEmptyHint">Long-press a message and choose Remind me, or snooze a chat from its menu. They come back here when it\'s time.</string>
+
+  <!-- Notifications -->
+  <string name="NggramLaterChannelReminders">Reminders</string>
+  <string name="NggramLaterChannelRemindersDesc">Message reminders and follow-ups you set in NGgram</string>
+  <string name="NggramLaterChannelSnoozed">Snoozed chats</string>
+  <string name="NggramLaterChannelSnoozedDesc">When a snoozed chat comes back</string>
+  <string name="NggramLaterNotifReminder">Reminder</string>
+  <string name="NggramLaterNotifSnooze1h">Snooze 1 h</string>
+  <string name="NggramLaterNotifDone">Done</string>
+  <string name="NggramLaterNotifBack">Back from snooze</string>
+  <string name="NggramLaterNotifNoReply">No reply from %1$s yet</string>
+  <string name="NggramLaterNotifGeneric">You have a reminder</string>
+  <string name="NggramLaterNotifSecret">Reminder about a message in a secret chat</string>
+  <string name="NggramLaterNotifSummary">%1$d reminders are due</string>
+  <string name="NggramLaterNotifSummaryOne">1 reminder is due</string>
+  <string name="NggramLaterNotifPromptTitle">Allow notifications for reminders</string>
+  <string name="NggramLaterNotifPromptReason">NGgram can\'t tell you a reminder is due without notifications. It still shows in Later.</string>
+
+  <!-- Settings -->
+  <string name="NggramLaterHeader">Later</string>
+  <string name="NggramLaterRowSetting">Snoozed chats row</string>
+  <string name="NggramLaterRowSettingSub">Show snoozed chats as a row under the archive</string>
+  <string name="NggramLaterRaise">Woken chats move up</string>
+  <string name="NggramLaterRaiseSub">A chat back from snooze or with a due reminder sits under your pinned chats until you open it</string>
+  <string name="NggramLaterWakeEarly">Wake snoozed chats early</string>
+  <string name="NggramLaterWakeToMe">On messages to me</string>
+  <string name="NggramLaterWakeToMeSub">Private messages, mentions and replies</string>
+  <string name="NggramLaterWakeToMeInfo">On messages to me: private messages, mentions and replies.</string>
+  <string name="NggramLaterWakeAny">On any new message</string>
+  <string name="NggramLaterWakeTimeOnly">Only at the time set</string>
+  <string name="NggramLaterExact">Exact reminder times</string>
+  <string name="NggramLaterExactAllowed">Allowed</string>
+  <string name="NggramLaterExactNotAllowed">Not allowed – reminders may be a few minutes late</string>
+  <string name="NggramLaterExactBattery">Allowed · set NGgram to Unrestricted in battery settings</string>
+  <string name="NggramLaterChannelLink">Reminder notifications</string>
+  <string name="NggramLaterChannelLinkSub">Sound and how reminders show</string>
+  <string name="NggramSearchKwLater">snooze remind reminder later follow up nudge alarm no reply</string>
+</resources>

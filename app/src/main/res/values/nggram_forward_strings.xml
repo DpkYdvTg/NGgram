@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <!-- NGgram: forward without the sender (exteraGram / AyuGram), see com.dpkydv.nggram.chats.NggramForwardOptions -->
+
+  <!-- The forward sheet: the options above the comment field -->
+  <string name="NggramFwdShowSender">Show sender</string>
+  <string name="NggramFwdHideSender">Hide sender</string>
+  <string name="NggramFwdHideCaptions">Hide captions</string>
+  <!-- Why Hide sender is greyed out: nothing selected can be copied (protected chats, some polls and quizzes, paid media) -->
+  <string name="NggramFwdCantHideOne">This message can\'t be copied, so its sender always shows</string>
+  <string name="NggramFwdCantHideAll">These messages can\'t be copied, so their senders always show</string>
+  <!-- A mixed selection: these are forwarded with their sender, the others as copies -->
+  <string name="NggramFwdOneKeepsSender">1 can\'t be copied and will show its sender</string>
+  <string name="NggramFwdSomeKeepSender">%1$d can\'t be copied and will show their sender</string>
+  <!-- The preview: how many messages follow the first one (or its album) -->
+  <string name="NggramFwdMore">+%1$d</string>
+  <!-- TalkBack: the preview card -->
+  <string name="NggramFwdPreview">Preview: %1$s</string>
+  <string name="NggramFwdPreviewNoSender">Arrives without the sender\'s name</string>
+  <string name="NggramFwdPreviewCaptionHidden">Caption hidden</string>
+  <string name="NggramFwdPreviewMore">and %1$d more</string>
+
+  <!-- The message menu and Swipe on a message: the forward sheet opens with Hide sender set -->
+  <string name="NggramFwdWithoutSender">Forward without sender</string>
+  <!-- The swipe's label, next to its icon (short) -->
+  <string name="NggramFwdSwipe">Without sender</string>
+
+  <!-- Settings → NGgram → Chats and messages → Forwarding and deleting -->
+  <string name="NggramFwdSetting">Sender in forwards</string>
+  <string name="NggramFwdRemember">Your last choice</string>
+  <string name="NggramFwdSettingInfo">How the forward sheet starts. Hide sender sends copies, without \"Forwarded from\"; messages that can\'t be copied always show their sender. Forwarding selected text starts the same way, with With sender or Text only.</string>
+  <string name="NggramSearchKwForward">send as copy, forward without author, hide sender, hide name, without quoting, anonymous forward, hide captions, remove captions</string>
+
+  <!-- Select text → Forward (com.dpkydv.nggram.chats.NggramForwardQuote): With sender sends the comment as a reply quoting the words in their own chat, Text only sends the words as the user's own message -->
+  <string name="NggramFwdQuoteWithSender">With sender</string>
+  <string name="NggramFwdQuoteTextOnly">Text only</string>
+  <!-- With sender: the comment is the message that carries the quote, so Send asks for one; also the preview's line while the comment is empty -->
+  <string name="NggramFwdQuoteNeedsComment">Write a message to go with the quote</string>
+  <!-- Why With sender is greyed out (one line) -->
+  <string name="NggramFwdQuoteSecretSource">Quotes can\'t leave a secret chat</string>
+  <string name="NggramFwdQuoteSecretTarget">Secret chats can\'t get quotes from other chats</string>
+  <string name="NggramFwdQuoteNotOriginal">Only the message\'s original text can be quoted</string>
+  <string name="NggramFwdQuoteCantReply">This message can\'t be quoted in other chats</string>
+  <string name="NggramFwdQuoteGone">The message was deleted, so it can\'t be quoted</string>
+  <!-- Settings → Chats and messages: the order of the options holding Send shows in the share sheet -->
+  <string name="NggramShareOptions">Share sheet options</string>
+  <string name="NggramShareOptionsInfo">The order of the options you get by holding Send in the share sheet. Drag an option by its handle, or hold it, to move it. Options that don\'t fit the chats you picked are left out.</string>
+  <string name="NggramSearchKwShareOptions">forward, forwarding, share menu, order, reorder, hold send, send options, schedule, silent</string>
+  <!-- TalkBack: the preview card with With sender -->
+  <string name="NggramFwdQuotePreviewQuote">Quote from %1$s: %2$s</string>
+</resources>

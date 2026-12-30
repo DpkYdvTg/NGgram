@@ -1,0 +1,101 @@
+/*
+ * This file is a part of NGgram, a fork of Telegram X
+ *
+ * This program is free software: you can redistribute it and/or modify
+ * it under the terms of the GNU General Public License as published by
+ * the Free Software Foundation, either version 3 of the License, or
+ * (at your option) any later version.
+ *
+ * You should have received a copy of the GNU General Public License
+ * along with this program. If not, see <https://www.gnu.org/licenses/>.
+ */
+package com.dpkydv.nggram.compose.ui
+
+import androidx.compose.foundation.Canvas
+import androidx.compose.foundation.background
+import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.progressSemantics
+import androidx.compose.material3.ContainedLoadingIndicator
+import androidx.compose.material3.ExperimentalMaterial3ExpressiveApi
+import androidx.compose.material3.LoadingIndicator
+import androidx.compose.material3.LoadingIndicatorDefaults
+import androidx.compose.material3.Text
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.LaunchedEffect
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableLongStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.setValue
+import androidx.compose.runtime.withFrameMillis
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.drawscope.drawIntoCanvas
+import androidx.compose.ui.graphics.nativeCanvas
+import androidx.compose.ui.graphics.toArgb
+import androidx.compose.ui.unit.dp
+import com.dpkydv.nggram.appearance.NggramLoadingIndicator
+import com.dpkydv.nggram.appearance.NggramLoadingShapes
+import com.dpkydv.nggram.appearance.NggramMotion
+
+/** Material's loading indicator in the shapes picked in Appearance › Text and icons. */
+@OptIn(ExperimentalMaterial3ExpressiveApi::class)
+@Composable
+fun NggramLoading(modifier: Modifier = Modifier) {
+  val set = remember { NggramLoadingShapes.current() }
+  if (NggramLoadingShapes.isDrawn(set)) {
+    NggramLoadingSample(set, LoadingIndicatorDefaults.indicatorColor, modifier.progressSemantics().size(48.dp))
+  } else {
+    LoadingIndicator(modifier, polygons = remember { NggramLoadingShapes.polygons(set).toList() })
+  }
+}
+
+/** The loading animation of [set] at work, in the size [modifier] gives it. With Reduce motion it stands still. */
+@Composable
+fun NggramLoadingSample(set: Int, color: Color, modifier: Modifier) {
+  val time = loadingClock()
+  Canvas(modifier) {
+    val now = time()
+    drawIntoCanvas {
+      NggramLoadingIndicator.draw(it.nativeCanvas, size.width / 2f, size.height / 2f, size.minDimension * NggramLoadingIndicator.ACTIVE_INDICATOR_SCALE, color.toArgb(), now, set)
+    }
+  }
+}
+
+/** [NggramLoading] in its round container. */
+@OptIn(ExperimentalMaterial3ExpressiveApi::class)
+@Composable
+fun NggramContainedLoading(modifier: Modifier = Modifier) {
+  val set = remember { NggramLoadingShapes.current() }
+  if (NggramLoadingShapes.isDrawn(set)) {
+    NggramLoadingSample(
+      set, LoadingIndicatorDefaults.containedIndicatorColor,
+      modifier.progressSemantics().size(48.dp).background(LoadingIndicatorDefaults.containedContainerColor, LoadingIndicatorDefaults.containerShape)
+    )
+  } else {
+    ContainedLoadingIndicator(modifier, polygons = remember { NggramLoadingShapes.polygons(set).toList() })
+  }
+}
+
+/** Time in ms for [LoadingSample]s that run together. With Reduce motion it stands still. */
+@Composable
+internal fun loadingClock(): () -> Long {
+  var time by remember { mutableLongStateOf(0L) }
+  if (!NggramMotion.reduce()) {
+    LaunchedEffect(Unit) {
+      val start = withFrameMillis { it }
+      while (true) {
+        withFrameMillis { time = it - start }
+      }
+    }
+  }
+  return { time }
+}
+
+/** The loading animation of [set] in a tile that picks it (Appearance › Text and icons). */
+@Composable
+internal fun LoadingSample(set: Int, color: Color, time: () -> Long) {
+  Canvas(Modifier.size(40.dp)) {
+    val now = time()
+    drawIntoCanvas { NggramLoadingIndicator.draw(it.nativeCanvas, size.width / 2f, size.height / 2f, size.width, color.toArgb(), now, set) }
+  }
+}

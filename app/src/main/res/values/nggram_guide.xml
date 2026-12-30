@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Know NGgram (Settings, About): com.dpkydv.nggram.compose.pages.GuidePage. Say only what the app does. -->
+<resources>
+  <item type="id" name="btn_nggramGuide" />
+  <item type="id" name="btn_nggramTips" />
+
+  <string name="NggramGuide">Know NGgram</string>
+  <string name="NggramGuideInfo">Short tours, and below them everything NGgram can do. A tap takes you right there.</string>
+  <string name="NggramGuideAll">Everything NGgram can do</string>
+  <string name="NggramGuideAllInfo">Most rows open the feature. The others say where it is.</string>
+  <string name="NggramGuideFeatures">%1$d features</string>
+  <string name="NggramGuideShow">Show me</string>
+  <string name="NggramGuideNext">Next</string>
+  <string name="NggramGuideBack">Back</string>
+  <string name="NggramGuideDone">Done</string>
+  <string name="NggramTips">Tips now and then</string>
+  <string name="NggramTipsSub">One in your chat list every few days, each only once</string>
+  <!-- One line, for a notice with a Show me button -->
+  <string name="NggramTipMenus">Hold a menu option to move or hide it</string>
+  <string name="NggramTipWrite">Type =12*7 in a chat for the answer</string>
+  <string name="NggramTipGhost">You can read without being seen</string>
+  <string name="NggramTipLook">Choose the shapes you see while loading</string>
+  <string name="NggramTipChats">A swipe can archive, pin or mute a chat</string>
+  <string name="NggramTipLater">NGgram can remind you of a message</string>
+  <string name="NggramGuideStep">Step %1$d of %2$d</string>
+  <string name="NggramGuideStepsOne">1 step</string>
+  <string name="NggramGuideSteps">%1$d steps</string>
+  <string name="NggramSearchKwGuide">guide|help|tour|tips|how to|learn|tutorial|know nggram|features|everything|what can</string>
+
+  <string name="NggramGuideMenus">Hold, slide, let go</string>
+  <string name="NggramGuideMenus1">One motion</string>
+  <string name="NggramGuideMenus1Text">Hold a link, or a tab of the bar at the bottom. Its menu opens under your finger: slide onto an option and let go.</string>
+  <string name="NggramGuideMenus2">Your menus, your order</string>
+  <string name="NggramGuideMenus2Text">Hold an option in an open menu. Drag it where you want it, or tap its eye to hide it.</string>
+  <string name="NggramGuideMenus3">Short menus</string>
+  <string name="NggramGuideMenus3Text">What you use most sits side by side at the top. The rest waits under More.</string>
+  <string name="NggramGuideMenus4">The bar has one too</string>
+  <string name="NggramGuideMenus4Text">Hold Settings in the bar at the bottom to arrange its tabs.</string>
+
+  <string name="NggramGuideGhost">Read without being seen</string>
+  <string name="NggramGuideGhost1">Ghost mode</string>
+  <string name="NggramGuideGhost1Text">Others don\'t see that you read their messages, that you type, or that you are online. Turn on all of it, or only what you want.</string>
+  <string name="NggramGuideGhost2">Not in this chat</string>
+  <string name="NggramGuideGhost2Text">Someone should see that you read? The ⋮ menu of a chat has “Ghost mode: read normally here”.</string>
+  <string name="NggramGuideGhost3">Answer and stay offline</string>
+  <string name="NggramGuideGhost3Text">With Send as scheduled your answer goes out about 20 seconds later, and nobody sees you online.</string>
+  <string name="NggramGuideGhost4">Stories too</string>
+  <string name="NggramGuideGhost4Text">Watch a story without showing up in its viewers.</string>
+
+  <string name="NggramGuideLook">Make it yours</string>
+  <string name="NggramGuideLook1">One color is enough</string>
+  <string name="NggramGuideLook1Text">Set Color source to Custom, pick a color and a style, and NGgram makes every other color from it. Monochrome leaves only black, white and gray.</string>
+  <string name="NggramGuideLook2">Settings as cards</string>
+  <string name="NggramGuideLook2Text">The first page of Settings can be a list or colored cards. The quick switches on top are in both.</string>
+  <string name="NggramGuideLook3">Even waiting has a shape</string>
+  <string name="NggramGuideLook3Text">Flowers, cookies, hearts or a surprise: choose what moves while something loads.</string>
+  <string name="NggramGuideLook4">An icon to match</string>
+  <string name="NggramGuideLook4Text">Give NGgram another icon on your home screen.</string>
+  <string name="NggramGuideLook5">Photos in a shape</string>
+  <string name="NggramGuideLook5Text">Profile photos can be cookies, clovers, suns or hearts, or a different shape for every chat.</string>
+
+  <string name="NggramGuideChats">Keep your chats tidy</string>
+  <string name="NggramGuideChats1">Swipe a chat left</string>
+  <string name="NggramGuideChats1Text">Archive it, mark it as read, pin, mute or delete it. You choose which one.</string>
+  <string name="NggramGuideChats2">Behind a password</string>
+  <string name="NggramGuideChats2Text">Hide a chat from its menu. Pull down twice at the top of your chats to open the hidden ones.</string>
+  <string name="NggramGuideChats3">Start where you want</string>
+  <string name="NggramGuideChats3Text">Start folder is the folder that opens when you start NGgram.</string>
+
+  <string name="NggramGuideWrite">Write less, say more</string>
+  <string name="NggramGuideWrite1">Ask the message box</string>
+  <string name="NggramGuideWrite1Text">Type =12*7, 5 km in miles, 100 usd in eur or time in Tokyo. The answer shows above it, a tap uses it.</string>
+  <string name="NggramGuideWrite5">Schedule with a dial</string>
+  <string name="NggramGuideWrite5Text">Hold Send and slide to the side: a ring of times opens. Point at one and let go. Slide back onto the button and nothing is sent.</string>
+  <!-- The example message in that step's picture -->
+  <string name="NggramGuideDialMessage">Happy birthday!</string>
+  <string name="NggramGuideWrite2">Take it back</string>
+  <string name="NggramGuideWrite2Text">With Undo send a message waits a moment before it leaves. You choose how long.</string>
+  <string name="NggramGuideWrite3">Sharper photos</string>
+  <string name="NggramGuideWrite3Text">Send photos in HD: up to 2560 px instead of 1280.</string>
+  <string name="NggramGuideWrite4">A message as a picture</string>
+  <string name="NggramGuideWrite4Text">Long-press a message and choose Share as image. Names and times can stay out of it.</string>
+
+  <string name="NggramGuideLater">Nothing gets lost</string>
+  <string name="NggramGuideLater1">Remind me</string>
+  <string name="NggramGuideLater1Text">Long-press a message and choose Remind me, or snooze a chat from its menu. They come back when it\'s time.</string>
+  <string name="NggramGuideLater2">Bookmarks</string>
+  <string name="NggramGuideLater2Text">Bookmark any message and find it again in one list.</string>
+  <string name="NggramGuideLater3">Deleted, still there</string>
+  <string name="NggramGuideLater3Text">Saved history keeps deleted messages in the chat with a trash icon, and every version of edited ones.</string>
+
+  <string name="NggramGuideWide">Room for two</string>
+  <string name="NggramGuideWide1">Side by side</string>
+  <string name="NggramGuideWide1Text">On a tablet or an unfolded phone your chats stay on the left and the open chat is on the right.</string>
+  <string name="NggramGuideWide2">Drag and drop</string>
+  <string name="NggramGuideWide2Text">Drop photos, files or text from another app onto a chat to send them. Or hold a photo you opened and drag it out.</string>
+</resources>

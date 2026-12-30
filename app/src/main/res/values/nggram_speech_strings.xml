@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- NGgram: voice messages as text in their bubble (Telegram Premium) -->
+<resources>
+  <string name="NggramTranscriptFailed">Couldn\'t turn this voice message into text</string>
+  <string name="NggramTranscriptEmpty">No speech in this voice message</string>
+  <string name="NggramLocalSpeechUnsupported">This phone can\'t turn voice into text without Telegram Premium (needs Android 13 or newer)</string>
+  <string name="NggramLocalSpeechMic">Allow NGgram to use the microphone so the phone\'s speech recognition can turn voice into text</string>
+  <string name="NggramLocalSpeechModel">Downloading the speech model for your language. Try again in a minute</string>
+  <item name="btn_nggramSpeech" type="id"/>
+  <item name="btn_nggramSpeechEngine" type="id"/>
+  <item name="btn_nggramSpeechGeminiKey" type="id"/>
+  <item name="btn_nggramSpeechGeminiModel" type="id"/>
+  <item name="btn_nggramSpeechGeminiGetKey" type="id"/>
+  <item name="btn_nggramSpeechGeminiRemove" type="id"/>
+  <!-- Settings › Chats and messages › Voice to text -->
+  <string name="NggramSpeechTitle">Voice to text</string>
+  <string name="NggramSpeechHeaderEngine">Engine</string>
+  <string name="NggramSpeechEngine">Turn voice into text with</string>
+  <string name="NggramSpeechAuto">Auto</string>
+  <string name="NggramSpeechTelegram">Telegram</string>
+  <string name="NggramSpeechPhone">This phone</string>
+  <string name="NggramSpeechGemini">Gemini</string>
+  <string name="NggramSpeechAutoInfo">Telegram first. When it can\'t (no Premium and no free tries left), Gemini if you added a key, else this phone.</string>
+  <string name="NggramSpeechTelegramInfo">Fastest. Without Premium, Telegram gives only a few free tries a week.</string>
+  <string name="NggramSpeechPhoneInfo">Free and unlimited, on this phone. Less accurate, and some phones can\'t do it.</string>
+  <string name="NggramSpeechGeminiEngineInfo">Most accurate, also with mixed languages. Needs your own Gemini API key (free from Google).</string>
+  <string name="NggramSpeechGeminiKey">API key</string>
+  <string name="NggramSpeechGeminiKeyNone">Not added</string>
+  <string name="NggramSpeechGeminiKeyHint">Paste your Gemini API key</string>
+  <string name="NggramSpeechGeminiModel">Model</string>
+  <string name="NggramSpeechModelLite">Flash Lite</string>
+  <string name="NggramSpeechModelFlash">Flash</string>
+  <string name="NggramSpeechModelPro">Pro</string>
+  <string name="NggramSpeechModelLiteInfo">Fastest</string>
+  <string name="NggramSpeechModelFlashInfo">Fast and accurate</string>
+  <string name="NggramSpeechModelProInfo">Most accurate and slower. Needs billing on your key\'s Google project: Pro has no free quota</string>
+  <string name="NggramSpeechGeminiGetKey">Get a free key</string>
+  <string name="NggramSpeechGeminiRemove">Remove key</string>
+  <string name="NggramSpeechGeminiRemoveInfo">Remove your Gemini API key from NGgram? XDrive\'s Organize with AI uses the same key.</string>
+  <string name="NggramSpeechGeminiInfo">The key stays on this phone. Voice messages you turn into text go from this phone straight to Google, and Google\'s terms for the Gemini API apply.</string>
+  <string name="NggramSpeechGeminiNoKey">Add your Gemini API key in Settings › Chats and messages › Voice to text</string>
+  <string name="NggramSpeechGeminiKeyBelow">Add your Gemini API key below to use it.</string>
+  <string name="NggramSpeechGeminiTooLong">This voice message is too long for Gemini</string>
+  <string name="NggramSpeechGeminiBadAnswer">an answer NGgram couldn\'t read</string>
+  <string name="NggramSpeechGeminiDeclined">%1$s declined to turn this voice message into text</string>
+</resources>

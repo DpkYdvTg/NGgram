@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <item type="id" name="controller_nggramMiniApp" />
+  <item type="id" name="menu_nggramMiniApp" />
+  <item type="id" name="btn_nggramMiniReload" />
+  <item type="id" name="btn_nggramMiniBrowser" />
+  <item type="id" name="btn_nggramMiniPopup0" />
+  <item type="id" name="btn_nggramMiniPopup1" />
+  <item type="id" name="btn_nggramMiniPopup2" />
+
+  <string name="NggramMiniAppSubtitle">mini app</string>
+  <string name="NggramMiniAppReload">Reload</string>
+  <string name="NggramMiniAppCloseConfirm">Close this mini app? Changes you made may be lost.</string>
+  <string name="NggramMiniAppCloseAnyway">Close</string>
+  <string name="NggramMiniAppClose">Close</string>
+  <string name="NggramMiniAppNoPayments">Payments in mini apps aren\'t supported yet</string>
+  <string name="NggramMiniAppWriteAccess">Allow %1$s to send you messages?</string>
+  <string name="NggramMiniAppAllow">Allow</string>
+  <string name="NggramMiniAppFailed">Couldn\'t open this mini app</string>
+</resources>

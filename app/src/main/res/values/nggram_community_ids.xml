@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <item type="id" name="controller_nggramCommunityList" />
+  <item type="id" name="controller_nggramCommunityAdmin" />
+  <item type="id" name="btn_nggramCommunityRow" />
+  <item type="id" name="btn_nggramCommunityAddChat" />
+  <item type="id" name="btn_nggramCommunityVisibility" />
+  <item type="id" name="btn_nggramCommunityNew" />
+  <item type="id" name="btn_nggramCommunityRemoveChat" />
+  <item type="id" name="btn_nggramCommunityAccept" />
+  <item type="id" name="btn_nggramCommunityDecline" />
+  <item type="id" name="btn_nggramCommunityAcceptAll" />
+  <item type="id" name="btn_nggramCommunityDeclineAll" />
+  <item type="id" name="btn_nggramCommunityAddAdmin" />
+  <item type="id" name="btn_nggramCommunityDemote" />
+  <item type="id" name="btn_nggramCommunityRightInfo" />
+  <item type="id" name="btn_nggramCommunityRightChats" />
+  <item type="id" name="btn_nggramCommunityRightBan" />
+  <item type="id" name="btn_nggramCommunityRightPromote" />
+  <item type="id" name="btn_nggramCommunityUnban" />
+  <item type="id" name="btn_nggramCommunityBan" />
+  <item type="id" name="btn_nggramChatCommunity" />
+</resources>

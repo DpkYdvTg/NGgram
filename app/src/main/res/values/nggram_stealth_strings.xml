@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- NGgram: story stealth mode (Telegram Premium) -->
+<resources>
+  <item name="btn_nggramStoriesStealth" type="id"/>
+  <item name="btn_nggramPremiumStealth" type="id"/>
+  <string name="NggramStoriesStealth">Stories in stealth mode</string>
+  <string name="NggramStealthTitle">Story stealth mode</string>
+  <string name="NggramStealthActiveUntil">On until %1$s</string>
+  <string name="NggramStealthReady">Hides that you viewed stories, from a few minutes ago until a while from now</string>
+  <string name="NggramStealthCooldown">Available again at %1$s</string>
+  <string name="NggramStealthOnUntil">Stealth mode is on until %1$s: people won\'t see you viewed their stories</string>
+  <string name="NggramStealthOn">Stealth mode is on: people won\'t see you viewed their stories for a while</string>
+</resources>

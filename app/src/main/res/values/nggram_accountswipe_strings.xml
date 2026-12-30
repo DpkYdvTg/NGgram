@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- NGgram M3E: a swipe up or down on the toolbar's photo switches accounts, as in Google's apps (NggramAccountSwipe) -->
+<resources>
+  <!-- Chat list > Navigation > Navigation bar, under Your profile -->
+  <string name="NggramAccountSwipe">Swipe on profile photo to switch accounts</string>
+  <string name="NggramAccountSwipeSub">Up for the next account, down for the previous one</string>
+  <!-- Your profile's hint while the swipe is on -->
+  <string name="NggramNavBarProfileInfoSwipe">Your photo opens your profile. Long press it to choose an account, or swipe it up or down for the next or previous one.</string>
+  <!-- TalkBack's actions on the photo (its own gestures stay with TalkBack) -->
+  <string name="NggramAccountSwipeNext">Switch to next account</string>
+  <string name="NggramAccountSwipePrevious">Switch to previous account</string>
+  <!-- The same actions by the account they go to (%1$s: its name), and what TalkBack says once it switched -->
+  <string name="NggramAccountSwipeTo">Switch to %1$s</string>
+  <string name="NggramAccountSwipeDone">Switched to %1$s</string>
+
+  <item type="id" name="btn_nggramNavAccountSwipe" />
+  <!-- The photo's accessibility actions -->
+  <item type="id" name="btn_nggramAccountSwipeNext" />
+  <item type="id" name="btn_nggramAccountSwipePrevious" />
+</resources>

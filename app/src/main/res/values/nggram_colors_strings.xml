@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <!-- NGgram: Expressive design's color source, the wallpaper or a picked color (NggramColorSource, Appearance > Colors) -->
+  <item type="id" name="btn_nggramColorSource" />
+  <item type="id" name="btn_nggramColorSeed" />
+  <item type="id" name="btn_nggramColorStyle" />
+  <item type="id" name="btn_nggramColorMore" />
+  <string name="NggramColorsNight">Colors and night mode</string>
+  <string name="NggramColorsNightSub">Color source, night mode, pure black</string>
+  <string name="NggramColorsClassicThemes">The classic look has color themes of its own. They come back when Expressive design is off.</string>
+  <string name="NggramNightWhen">Light or dark</string>
+  <string name="NggramNightLight">Light</string>
+  <string name="NggramNightDark">Dark</string>
+  <string name="NggramNightPhone">System</string>
+  <string name="NggramNightSchedule">Schedule</string>
+  <string name="NggramNightSensor">Light sensor</string>
+  <string name="NggramNightFrom">Dark from</string>
+  <string name="NggramNightTo">Until</string>
+  <string name="NggramNightSun">Use sunset and sunrise</string>
+  <string name="NggramNightSunBusy">Finding where you are…</string>
+  <string name="NggramNightLimit">Dark below</string>
+  <string name="NggramNightNow">Light around you now: %1$s</string>
+  <string name="NggramNightLook">Dark look</string>
+  <string name="NggramNightLookMaterial">Material</string>
+  <string name="NggramNightText1">Dinner?</string>
+  <string name="NggramNightText2">At eight</string>
+  <string name="NggramNightHalfDay">Day</string>
+  <string name="NggramNightHalfNight">Night</string>
+  <string name="NggramNightPreview">A chat by day and by night</string>
+  <string name="NggramColorsNightSubClassic">Themes, and when it gets dark</string>
+  <!-- The Wallpaper | Custom buttons, under the Colors header -->
+  <string name="NggramColorsSource">Color source</string>
+  <string name="NggramColorsWallpaper">Wallpaper</string>
+  <string name="NggramColorsCustom">Custom</string>
+  <string name="NggramColorsOff">Needs Expressive design</string>
+  <string name="NggramColorsWallpaperInfo">Expressive design takes its colors from your wallpaper. Custom makes them from a color you pick, the way Android 16 does.</string>
+  <string name="NggramColorsCustomInfo">Expressive design makes every color from the one you pick, with Google\'s Material 3 Expressive palettes, instead of your wallpaper\'s.</string>
+  <string name="NggramColorsNeedsExpressive">Custom colors are part of Expressive design. Turn it on to pick them.</string>
+  <string name="NggramColorsSeed">Color</string>
+  <string name="NggramColorsPicked">Your color</string>
+  <string name="NggramColorsStyle">Style</string>
+  <string name="NggramColorsStyleTonalSpot">Tonal spot</string>
+  <string name="NggramColorsStyleVibrant">Vibrant</string>
+  <string name="NggramColorsStyleExpressive">Expressive</string>
+  <string name="NggramColorsStyleNeutral">Neutral</string>
+  <string name="NggramColorsStyleRainbow">Rainbow</string>
+  <string name="NggramColorsStyleFruitSalad">Fruit salad</string>
+  <string name="NggramColorsStyleMonochrome">Monochrome</string>
+  <string name="NggramColorsMore">More colors</string>
+  <string name="NggramColorsMoreSub">Any hue, with a live preview</string>
+  <string name="NggramColorsMoreInfo">The style sets how colorful the scheme is.</string>
+  <string name="NggramColorsHue">Hue</string>
+  <string name="NggramColorsHueValue">%1$d degrees</string>
+  <string name="NggramColorsPreview">Preview</string>
+  <string name="NggramColorsPreviewPrimary">Primary</string>
+  <string name="NggramColorsPreviewSecondary">Secondary</string>
+  <string name="NggramColorsPreviewTertiary">Tertiary</string>
+  <string name="NggramColorBlue">Blue</string>
+  <string name="NggramColorSky">Sky</string>
+  <string name="NggramColorCyan">Cyan</string>
+  <string name="NggramColorTeal">Teal</string>
+  <string name="NggramColorGreen">Green</string>
+  <string name="NggramColorOlive">Olive</string>
+  <string name="NggramColorYellow">Yellow</string>
+  <string name="NggramColorOrange">Orange</string>
+  <string name="NggramColorRed">Red</string>
+  <string name="NggramColorPink">Pink</string>
+  <string name="NggramColorPurple">Purple</string>
+  <string name="NggramColorViolet">Violet</string>
+  <string name="NggramSearchKwColors">accent|accent colour|accent color|palette|colour picker|color picker|custom colours|custom colors|seed|monet</string>
+</resources>

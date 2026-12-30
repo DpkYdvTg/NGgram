@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- NGgram: long press on a sender's avatar in a chat (com.dpkydv.nggram.chats.NggramAvatarMenu) -->
+<resources>
+  <item name="btn_nggramAvatarProfile" type="id" />
+  <item name="btn_nggramAvatarMessage" type="id" />
+  <item name="btn_nggramAvatarMention" type="id" />
+  <item name="btn_nggramAvatarSearch" type="id" />
+</resources>

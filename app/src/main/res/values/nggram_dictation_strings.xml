@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <!-- Voice typing (Telegram Premium): the message box's microphone that types what you say (com.dpkydv.nggram.chats.NggramDictation) -->
+  <string name="NggramDictate">Voice typing</string>
+  <string name="NggramDictateListening">Listening… tap the mic again when you\'re done</string>
+  <string name="NggramDictateRecognizing">Turning your words into text…</string>
+  <string name="NggramDictatePremium">Voice typing comes with Telegram Premium</string>
+  <!-- %1$s is the error Telegram gave -->
+  <string name="NggramDictateFailed">Voice typing didn\'t work: %1$s</string>
+  <!-- Message box buttons: holding the record button types what you say instead of recording a voice message -->
+  <string name="NggramDictateHold">Voice typing (hold the mic, Premium)</string>
+  <string name="NggramDictateListeningShort">Listening…</string>
+  <string name="NggramDictateDetecting">Detecting…</string>
+  <string name="NggramDictateRecognizingShort">Finishing…</string>
+  <string name="NggramDictateTooLong">a part was too long to turn into text</string>
+</resources>

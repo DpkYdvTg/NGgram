@@ -1,0 +1,346 @@
+/*
+ * This file is a part of NGgram, a fork of Telegram X
+ *
+ * This program is free software: you can redistribute it and/or modify
+ * it under the terms of the GNU General Public License as published by
+ * the Free Software Foundation, either version 3 of the License, or
+ * (at your option) any later version.
+ *
+ * You should have received a copy of the GNU General Public License
+ * along with this program. If not, see <https://www.gnu.org/licenses/>.
+ */
+package com.dpkydv.nggram.compose
+
+import android.app.Activity
+import android.content.Context
+import android.content.Intent
+import android.media.MediaMetadataRetriever
+import android.net.Uri
+import android.provider.OpenableColumns
+import java.io.File
+import java.io.FileOutputStream
+import org.thunderdog.challegram.core.Background
+import android.util.Log
+import android.widget.Toast
+import androidx.compose.foundation.clickable
+import androidx.compose.foundation.interaction.MutableInteractionSource
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.Spacer
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.widthIn
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.Surface
+import androidx.compose.material3.Text
+import androidx.compose.material3.TextButton
+import androidx.compose.material3.OutlinedTextField
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.setValue
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.unit.dp
+import org.drinkless.tdlib.TdApi
+import org.thunderdog.challegram.R
+import org.thunderdog.challegram.core.Lang
+import org.thunderdog.challegram.navigation.ViewController
+import org.thunderdog.challegram.telegram.Tdlib
+import org.thunderdog.challegram.tool.UI
+
+/**
+ * NGgram: profile music (Telegram). People can put songs on their profile; the profile shows the first one and its row
+ * opens them all in a bottom sheet ([NggramProfileMusicSheet]): a tap plays a song in NGgram's music player, the list as
+ * its playlist; each song can be saved to the phone and, on your own profile, renamed or removed. Songs are added
+ * from an audio file in any chat (its menu's Add to profile, [add]) or from the phone (with a name and artist to edit).
+ */
+object NggramProfileMusic {
+  /** "Title – Performer" of a song, or its file name. */
+  @JvmStatic
+  fun name(audio: TdApi.Audio?): String {
+    if (audio == null) {
+      return ""
+    }
+    val title = audio.title?.trim().orEmpty()
+    val performer = audio.performer?.trim().orEmpty()
+    return when {
+      title.isNotEmpty() && performer.isNotEmpty() -> "$title – $performer"
+      title.isNotEmpty() -> title
+      performer.isNotEmpty() -> performer
+      else -> audio.fileName.orEmpty()
+    }
+  }
+
+  /** Adds an audio message's song to the top of your profile music. */
+  @JvmStatic
+  fun add(tdlib: Tdlib, message: TdApi.Message?) {
+    val content = message?.content as? TdApi.MessageAudio ?: return
+    val audio = content.audio
+    val remoteId = audio.audio?.remote?.id
+    if (remoteId.isNullOrEmpty()) {
+      UI.showToast(R.string.NggramProfileMusicFailed, Toast.LENGTH_SHORT)
+      return
+    }
+    addInput(tdlib, TdApi.InputAudio(TdApi.InputFileRemote(remoteId), null, audio.duration, audio.title.orEmpty(), audio.performer.orEmpty()))
+  }
+
+  private fun addInput(tdlib: Tdlib, input: TdApi.InputAudio) {
+    tdlib.send(TdApi.AddProfileAudio(input)) { _, error ->
+      UI.post {
+        if (error != null) {
+          Log.w("NggramProfileMusic", "AddProfileAudio: ${error.code} ${error.message}")
+          UI.showToast(Lang.getString(R.string.NggramProfileMusicFailed), Toast.LENGTH_LONG)
+        } else {
+          UI.showToast(Lang.getString(R.string.NggramProfileMusicAdded), Toast.LENGTH_SHORT)
+        }
+      }
+    }
+  }
+
+  /** Opens a user's profile music (yours: with a way to add, rename and remove songs) in a bottom sheet. */
+  @JvmStatic
+  fun open(c: ViewController<*>, userId: Long) {
+    val tdlib = c.tdlib()
+    val self = tdlib.isSelfUserId(userId)
+    val songs = NggramProfileSongs(tdlib, userId)
+    val actions = NggramProfileMusicActions(
+      play = { list, first -> play(c, tdlib, list, first) },
+      openPlayer = { openPlayer(c, tdlib) },
+      save = { audio -> com.dpkydv.nggram.chats.NggramSaveMusic.save(c.context(), tdlib, audio) },
+      addFromPhone = { addFromPhone(c) },
+      edit = { audio, after -> edit(c, audio, after) },
+      remove = { audio ->
+        tdlib.send(TdApi.RemoveProfileAudio(audio.audio.id)) { _, error ->
+          if (error != null) {
+            UI.post { UI.showToast(Lang.getString(R.string.NggramProfileMusicFailed), Toast.LENGTH_SHORT) }
+          }
+        }
+      }
+    )
+    NggramR5ChatPickers.showSheet(c.context()) { close ->
+      NggramProfileMusicSheet(tdlib, if (self) null else tdlib.cache().userName(userId), songs, self, close, actions)
+    }
+  }
+
+  /** Plays [list] from [first] in NGgram's music player, whose full screen opens (its menu has Save to Music). */
+  private fun play(c: ViewController<*>, tdlib: Tdlib, list: List<TdApi.Audio>, first: Int) {
+    if (first !in list.indices || c.isDestroyed) {
+      return
+    }
+    val messages = list.map { org.thunderdog.challegram.data.TD.newFakeMessage(it) }
+    val reversed = messages.reversed() // the player's list goes from the last to the first
+    val builder = object : org.thunderdog.challegram.player.TGPlayerController.PlayListBuilder {
+      override fun buildPlayList(fromMessage: TdApi.Message): org.thunderdog.challegram.player.TGPlayerController.PlayList? {
+        val at = reversed.indexOfFirst { it === fromMessage }
+        if (at == -1) {
+          return null
+        }
+        return org.thunderdog.challegram.player.TGPlayerController.PlayList(ArrayList(reversed), at)
+          .setPlayListFlags(org.thunderdog.challegram.player.TGPlayerController.PLAYLIST_FLAG_REVERSE)
+          .setReachedEnds(true, true)
+      }
+
+      override fun wouldReusePlayList(fromMessage: TdApi.Message, isReverse: Boolean, hasAltered: Boolean, trackList: MutableList<TdApi.Message>, playListChatId: Long): Boolean = false
+    }
+    tdlib.context().player().playPauseMessage(tdlib, messages[first], builder)
+    openPlayer(c, tdlib)
+  }
+
+  /** The music player's full screen, for what is on now. */
+  private fun openPlayer(c: ViewController<*>, tdlib: Tdlib) {
+    if (c.isDestroyed) {
+      return
+    }
+    val playback = org.thunderdog.challegram.ui.PlaybackController(c.context(), tdlib)
+    if (playback.prepare() != -1) {
+      c.navigateTo(playback)
+    }
+  }
+
+  private const val REQUEST_PICK = 10092
+
+  /**
+   * Add from phone: the system's file picker for an audio file, copied into the app's cache (TDLib uploads from a
+   * path), its title, artist and length read from its tags, then added to the top of your profile music.
+   */
+  @JvmStatic
+  fun addFromPhone(c: ViewController<*>) {
+    val activity = c.context()
+    val tdlib = c.tdlib()
+    val intent = Intent(Intent.ACTION_GET_CONTENT).addCategory(Intent.CATEGORY_OPENABLE).setType("audio/*")
+    activity.putActivityResultHandler(REQUEST_PICK) { _, resultCode, data ->
+      val uri = data?.data
+      if (resultCode != Activity.RESULT_OK || uri == null) {
+        return@putActivityResultHandler
+      }
+      Background.instance().post {
+        val input = runCatching { readPicked(activity, uri) }.onFailure { Log.w("NggramProfileMusic", "read", it) }.getOrNull()
+        UI.post {
+          if (input == null) {
+            UI.showToast(Lang.getString(R.string.NggramProfileMusicUnreadable), Toast.LENGTH_LONG)
+          } else {
+            // the name and artist from its tags, to change before it goes on the profile
+            showDetails(activity, R.string.NggramProfileMusicAddTitle, R.string.NggramProfileMusicAddSave, input.title, input.performer) { title, performer ->
+              input.title = title
+              input.performer = performer
+              UI.showToast(Lang.getString(R.string.NggramProfileMusicUploading), Toast.LENGTH_SHORT)
+              addInput(tdlib, input)
+            }
+          }
+        }
+      }
+    }
+    try {
+      activity.startActivityForResult(intent, REQUEST_PICK)
+    } catch (t: Throwable) {
+      UI.showToast(R.string.NoFilePicker, Toast.LENGTH_SHORT)
+    }
+  }
+
+  private fun readPicked(context: Context, uri: Uri): TdApi.InputAudio {
+    var name = "song"
+    context.contentResolver.query(uri, arrayOf(OpenableColumns.DISPLAY_NAME), null, null, null)?.use { cursor ->
+      if (cursor.moveToFirst()) {
+        cursor.getString(0)?.let { if (it.isNotBlank()) name = it }
+      }
+    }
+    val safeName = name.replace(Regex("[\\\\/:*?\"<>|]"), "_")
+    val dir = File(context.cacheDir, "nggram_profile_music").apply { mkdirs() }
+    dir.listFiles()?.filter { System.currentTimeMillis() - it.lastModified() > 24 * 60 * 60 * 1000L }?.forEach { it.delete() } // older picks
+    val file = File(dir, "${System.currentTimeMillis()}_$safeName")
+    context.contentResolver.openInputStream(uri).use { input ->
+      requireNotNull(input)
+      FileOutputStream(file).use { output -> input.copyTo(output) }
+    }
+    var title = ""
+    var performer = ""
+    var duration = 0
+    val retriever = MediaMetadataRetriever()
+    try {
+      retriever.setDataSource(file.absolutePath)
+      title = retriever.extractMetadata(MediaMetadataRetriever.METADATA_KEY_TITLE).orEmpty().trim()
+      performer = retriever.extractMetadata(MediaMetadataRetriever.METADATA_KEY_ARTIST).orEmpty().trim()
+      duration = ((retriever.extractMetadata(MediaMetadataRetriever.METADATA_KEY_DURATION)?.toLongOrNull() ?: 0L) / 1000L).toInt()
+    } catch (t: Throwable) {
+      Log.w("NggramProfileMusic", "tags", t)
+    } finally {
+      runCatching { retriever.release() }
+    }
+    if (title.isEmpty()) {
+      title = name.substringBeforeLast('.')
+    }
+    return TdApi.InputAudio(TdApi.InputFileLocal(file.absolutePath), null, duration, title.take(64), performer.take(64))
+  }
+
+  /**
+   * Rename a song on your profile. Telegram keeps a song's name and artist with its file, so the song goes up again
+   * as a new copy with the new ones (from TDLib's downloaded file, copied so it isn't taken for the same file), takes
+   * the old one's place in the list, and the old one is removed.
+   */
+  private fun edit(c: ViewController<*>, audio: TdApi.Audio, afterFileId: Int) {
+    val context: Context = c.context()
+    val tdlib = c.tdlib()
+    showDetails(context, R.string.NggramProfileMusicEdit, R.string.Save, audio.title.orEmpty(), audio.performer.orEmpty()) { title, performer ->
+      if (title == audio.title.orEmpty().trim() && performer == audio.performer.orEmpty().trim()) {
+        return@showDetails
+      }
+      UI.showToast(Lang.getString(R.string.NggramProfileMusicSaving), Toast.LENGTH_SHORT)
+      val oldFileId = audio.audio.id
+      tdlib.send(TdApi.DownloadFile(oldFileId, 32, 0, 0, true)) { file, error ->
+        val path = file?.local?.path
+        if (error != null || path.isNullOrEmpty() || file.local?.isDownloadingCompleted != true) {
+          failed("download", error)
+          return@send
+        }
+        Background.instance().post {
+          val copy = runCatching {
+            val dir = File(context.cacheDir, "nggram_profile_music").apply { mkdirs() }
+            val name = audio.fileName.orEmpty().ifBlank { "song.mp3" }.replace(Regex("[\\\\/:*?\"<>|]"), "_")
+            File(path).copyTo(File(dir, "${System.currentTimeMillis()}_$name"), overwrite = true)
+          }.onFailure { Log.w("NggramProfileMusic", "copy", it) }.getOrNull()
+          if (copy == null) {
+            failed("copy", null)
+            return@post
+          }
+          val input = TdApi.InputAudio(TdApi.InputFileLocal(copy.absolutePath), null, audio.duration, title, performer)
+          tdlib.send(TdApi.AddProfileAudio(input)) { _, addError ->
+            if (addError != null) {
+              failed("add", addError)
+              return@send
+            }
+            tdlib.send(TdApi.RemoveProfileAudio(oldFileId)) { _, _ -> }
+            if (afterFileId == 0) {
+              UI.post { UI.showToast(Lang.getString(R.string.NggramProfileMusicSaved), Toast.LENGTH_SHORT) }
+              return@send
+            }
+            // the new copy went to the top: back to where the song was
+            tdlib.send(TdApi.GetUserProfileAudios(tdlib.myUserId(), 0, 1)) { list, _ ->
+              val newId = list?.audios?.firstOrNull()?.audio?.id
+              if (newId != null) {
+                tdlib.send(TdApi.SetProfileAudioPosition(newId, afterFileId)) { _, _ -> }
+              }
+              UI.post { UI.showToast(Lang.getString(R.string.NggramProfileMusicSaved), Toast.LENGTH_SHORT) }
+            }
+          }
+        }
+      }
+    }
+  }
+
+  private fun failed(step: String, error: TdApi.Error?) {
+    Log.w("NggramProfileMusic", "$step: ${error?.code} ${error?.message}")
+    UI.post { UI.showToast(Lang.getString(R.string.NggramProfileMusicFailed), Toast.LENGTH_LONG) }
+  }
+
+  /** A song's name and artist to edit: [onSave] gets them trimmed (the name can't be empty). */
+  private fun showDetails(context: Context, titleRes: Int, saveRes: Int, title: String, performer: String, onSave: (String, String) -> Unit) {
+    NggramR5ChatPickers.show(context) { dismiss ->
+      DetailsContent(Lang.getString(titleRes), Lang.getString(saveRes), title, performer, dismiss, onSave)
+    }
+  }
+
+  @Composable
+  private fun DetailsContent(heading: String, saveLabel: String, initialTitle: String, initialPerformer: String, dismiss: () -> Unit, onSave: (String, String) -> Unit) {
+    var title by remember { mutableStateOf(initialTitle.take(64)) }
+    var performer by remember { mutableStateOf(initialPerformer.take(64)) }
+    Surface(
+      modifier = Modifier
+        .widthIn(max = 440.dp)
+        .padding(horizontal = 24.dp)
+        .clickable(interactionSource = remember { MutableInteractionSource() }, indication = null) { },
+      shape = MaterialTheme.shapes.extraLarge,
+      color = MaterialTheme.colorScheme.surfaceContainerHigh
+    ) {
+      Column(modifier = Modifier.padding(top = 24.dp, bottom = 8.dp)) {
+        Text(heading, style = MaterialTheme.typography.headlineSmall, color = MaterialTheme.colorScheme.onSurface, modifier = Modifier.padding(horizontal = 24.dp))
+        Spacer(Modifier.height(16.dp))
+        OutlinedTextField(
+          value = title,
+          onValueChange = { if (it.length <= 64) title = it },
+          label = { Text(Lang.getString(R.string.NggramProfileMusicSongName)) },
+          singleLine = true,
+          modifier = Modifier.fillMaxWidth().padding(horizontal = 24.dp)
+        )
+        Spacer(Modifier.height(12.dp))
+        OutlinedTextField(
+          value = performer,
+          onValueChange = { if (it.length <= 64) performer = it },
+          label = { Text(Lang.getString(R.string.NggramProfileMusicArtist)) },
+          singleLine = true,
+          modifier = Modifier.fillMaxWidth().padding(horizontal = 24.dp)
+        )
+        Row(modifier = Modifier.fillMaxWidth().padding(start = 12.dp, end = 12.dp, top = 16.dp), verticalAlignment = Alignment.CenterVertically) {
+          Spacer(Modifier.weight(1f))
+          TextButton(onClick = dismiss) { Text(Lang.getString(R.string.Cancel)) }
+          TextButton(enabled = title.isNotBlank(), onClick = {
+            dismiss()
+            onSave(title.trim(), performer.trim())
+          }) { Text(saveLabel) }
+        }
+      }
+    }
+  }
+}

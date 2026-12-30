@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- NGgram: sharing in a private chat (disable with Telegram Premium, enable, answer a request), see NggramProtectedChat -->
+<resources>
+  <item name="btn_nggramDisableSharing" type="id"/>
+  <item name="btn_nggramEnableSharing" type="id"/>
+  <item name="btn_nggramSharingAllow" type="id"/>
+  <item name="btn_nggramSharingKeep" type="id"/>
+
+  <string name="NggramDisableSharing">Disable sharing</string>
+  <string name="NggramEnableSharing">Enable sharing</string>
+  <string name="NggramDisableSharingTitle">Disable sharing in this chat?</string>
+  <string name="NggramDisableSharingInfo">Neither you nor %1$s will be able to forward, save or copy messages, photos and videos from this chat, or take screenshots of it.</string>
+  <string name="NggramEnableSharingTitle">Enable sharing in this chat?</string>
+  <string name="NggramEnableSharingInfo">You and %1$s will be able to forward, save and copy messages again. If %1$s disabled sharing, Telegram asks them first.</string>
+  <string name="NggramSharingNeedsPremium">Disabling sharing in a private chat needs Telegram Premium.</string>
+  <string name="NggramSharingFailed">Sharing in this chat couldn\'t be changed. Try again later.</string>
+  <string name="NggramSharingRequestTitle">Enable sharing?</string>
+  <string name="NggramSharingRequestInfo">%1$s would like to forward, save and copy messages in this chat again.</string>
+  <string name="NggramSharingKeepDisabled">Keep it disabled</string>
+  <string name="NggramSharingRequestTap">%1$s would like to enable sharing in this chat. Tap to answer</string>
+  <string name="NggramSharingRequestGone">This request has already been answered or has expired.</string>
+</resources>

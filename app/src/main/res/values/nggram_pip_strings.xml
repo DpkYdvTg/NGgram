@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <!-- NGgram: picture-in-picture for video calls (com.dpkydv.nggram.call.NggramCallPip) -->
+  <string name="NggramPipEndCall">End call</string>
+  <string name="NggramPipCameraOff">Turn camera off</string>
+  <string name="NggramPipCameraOn">Turn camera on</string>
+</resources>

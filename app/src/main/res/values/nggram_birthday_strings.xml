@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- NGgram: birthdays (Telegram: suggest a birthday, contacts' close birthdays) -->
+<resources>
+  <item name="btn_nggramSuggestBirthday" type="id"/>
+  <item name="btn_nggramBirthday0" type="id"/>
+  <item name="btn_nggramBirthday1" type="id"/>
+  <item name="btn_nggramBirthday2" type="id"/>
+  <item name="btn_nggramBirthday3" type="id"/>
+  <item name="btn_nggramBirthday4" type="id"/>
+  <item name="btn_nggramBirthdaysHide" type="id"/>
+  <string name="NggramBirthdaySuggest">Suggest a birthday</string>
+  <string name="NggramBirthdaySuggestTitle">Suggest a birthday for %1$s</string>
+  <string name="NggramBirthdaySuggestButton">Suggest</string>
+  <string name="NggramBirthdaySuggestSent">Birthday suggested</string>
+  <string name="NggramBirthdaysToday">🎂 Birthday today: %1$s</string>
+  <string name="NggramBirthdaysSoon">🎂 Birthdays soon: %1$s</string>
+  <string name="NggramBirthdaysTitle">Birthdays</string>
+  <string name="NggramBirthdayLine">%1$s · %2$s</string>
+  <string name="NggramBirthdayTodayShort">today</string>
+  <string name="NggramBirthdaysHide">Hide for today</string>
+</resources>

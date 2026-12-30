@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <!-- Holding an option in an open menu (NggramMenuEditor) -->
+  <string name="NggramMenuEditTitle">Arrange menu</string>
+  <string name="NggramMenuEditHidden">Hidden</string>
+  <string name="NggramMenuEditSwitches">Switches</string>
+  <string name="NggramMenuEditEmpty">drag an option here</string>
+  <string name="NggramMenuEditEmptyHidden">tap an eye to hide an option</string>
+  <string name="NggramMenuEditHide">Hide %1$s</string>
+  <string name="NggramMenuEditShow">Show %1$s in the menu</string>
+  <string name="NggramMenuEditShowHere">Show %1$s</string>
+  <string name="NggramMenuEditUp">Move up</string>
+  <string name="NggramMenuEditDown">Move down</string>
+  <string name="NggramMenuEditButtons">Buttons at the top</string>
+  <string name="NggramMenuEditReset">Reset this menu</string>
+  <string name="NggramMenuEditResetAgain">Tap again to reset this menu</string>
+  <string name="NggramRowMenu">Menu of a chat in the list</string>
+  <string name="NggramRowMenuInfo">What the menu of a chat in the chat list shows, and in what order. You can also hold any option in the menu itself and arrange it right there. An option only shows for the chats it applies to.</string>
+  <string name="NggramProfileMenu">Profile menu</string>
+  <string name="NggramProfileMenuInfo">What the ⋮ menu on the page of a person, a group or a channel shows, and in what order. You can also hold any option in the menu itself and arrange it right there. Options you haven\'t moved go under More only when the menu is long.</string>
+  <string name="NggramAttachTabs">Attach menu tabs</string>
+  <string name="NggramAttachTabsInfo">The order of the tabs at the bottom of the attach menu. You can also hold a tab in the attach menu itself and drag it to another place. The menu opens with the tab in the middle.</string>
+  <string name="NggramSearchKwArrangeMenu">menu, order, reorder, arrange, rearrange, move, drag, hide, options, hold, long press, attachment, paperclip</string>
+</resources>

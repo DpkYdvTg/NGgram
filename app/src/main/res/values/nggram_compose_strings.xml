@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <!-- NGgram: Jetpack Compose Material 3 Expressive settings pages (foundation) -->
+  <string name="NggramComposeBack">Back</string>
+  <string name="NggramComposeOpenClassic">Open classic page</string>
+  <string name="NggramComposeStubInfo">This page is not rebuilt yet. The classic page has all its settings.</string>
+</resources>

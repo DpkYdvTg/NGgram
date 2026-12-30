@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- NGgram chat export like Telegram Desktop (com.dpkydv.nggram.export): HTML and JSON in one .zip in Download/NGgram, from Chat ⋮ → Export chat -->
+<resources>
+  <string name="NggramExportOptionsInfo">Messages as HTML and JSON, like Telegram Desktop, in one .zip in Download/NGgram.</string>
+  <string name="NggramExportStart">Export</string>
+  <!-- The options sheet, like Desktop's: media types, size limit, date range, topic -->
+  <string name="NggramExportMediaInfo">The checked media are downloaded even when Data Saver or automatic download is off. Files over the size limit are left out.</string>
+  <string name="NggramExportSizeLimit">Size limit</string>
+  <string name="NggramExportFrom">From</string>
+  <string name="NggramExportTill">To</string>
+  <!-- Export filters: only some people's messages, only messages with some words -->
+  <string name="NggramExportSentBy">Sent by</string>
+  <string name="NggramExportEveryone">Everyone</string>
+  <string name="NggramExportSendersMore">%1$s and %2$d more</string>
+  <string name="NggramExportSearchPeople">Name or username, or leave empty to list members</string>
+  <string name="NggramExportNoPeople">No one found</string>
+  <string name="NggramExportContaining">Containing</string>
+  <string name="NggramExportAnyText">Any message</string>
+  <string name="NggramExportContainingHint">Words to find. Use * for any letters: good* finds good and goodbye</string>
+  <string name="NggramExportOnlyTopic">Only this topic</string>
+  <string name="NggramExportMediaProgress">media %1$s of %2$s</string>
+  <string name="NggramExportLowSpace">Some media were left out: storage is almost full</string>
+  <string name="NggramExportLegacyLimit">Some media were left out: the .zip reached this Android version\'s limit</string>
+  <string name="NggramExportMediaUnavailable">Some media couldn\'t be downloaded</string>
+  <string name="NggramExportProtected">This chat doesn\'t allow saving content, so it can\'t be exported</string>
+  <string name="NggramExportBusy">Another chat is being exported</string>
+  <string name="NggramExportIndexing">Reading history · %1$s</string>
+  <string name="NggramExportWriting">%1$s of %2$s messages</string>
+  <string name="NggramExportFinishing">Finishing the .zip…</string>
+  <string name="NggramExportWaitFlood">Telegram asked to wait %1$s</string>
+  <string name="NggramExportWaitNetwork">Waiting for network</string>
+  <string name="NggramExportNoSpace">Not enough space: needs %1$s, %2$s free</string>
+  <string name="NggramExportCanceled">Export canceled</string>
+  <string name="NggramExportCancelExport">Cancel export</string>
+  <string name="NggramExportCancelConfirm">Stop exporting %1$s? What was exported so far is deleted.</string>
+  <string name="NggramExportKeepGoing">Keep exporting</string>
+  <string name="NggramExportSavedIn">Saved in %1$s</string>
+  <string name="NggramExportShareSubject">%1$s · chat export</string>
+  <!-- Running in the background: the foreground service, its notifications and the status sheet -->
+  <string name="NggramExportRunning">Exporting %1$s</string>
+  <string name="NggramExportChannelProgress">Chat export</string>
+  <string name="NggramExportChannelDone">Finished chat exports</string>
+  <string name="NggramExportStatusInfo">It keeps going when you leave the chat or NGgram. The notification shows how far it is.</string>
+  <string name="NggramExportOneAtATime">One chat is exported at a time. Cancel this export to start another.</string>
+  <string name="NggramExportHideProgress">Hide progress</string>
+  <string name="NggramExportShowProgress">Show progress</string>
+  <string name="NggramExportKeepOpen">Keep NGgram open until the export finishes: Android didn\'t let it run in the background.</string>
+  <string name="NggramExportPartialTitle">Chat partly exported</string>
+  <string name="NggramExportPartial">Android\'s time limit for background work stopped the export. What was exported so far is saved.</string>
+  <string name="NggramExportFailedNamed">Couldn\'t export %1$s</string>
+  <string name="NggramExportStoppedEarly">Android\'s time limit for background work stopped the export before anything was written. Open NGgram and try again.</string>
+  <!-- Find and delete (chat menu, NggramFindDelete): finds messages by sender and words, deletes them for everyone -->
+  <string name="NggramFindDelete">Find and delete</string>
+  <string name="NggramFindDeleteInfo">Find messages from some people, or with some words, and delete them all for everyone. In groups, deleting other people\'s messages needs the right to delete messages.</string>
+  <string name="NggramFindDeleteFind">Find</string>
+  <string name="NggramFindDeleteNeedFilter">Pick people or type words to find first</string>
+  <string name="NggramFindDeleteSearching">Searching…</string>
+  <string name="NggramFindDeleteSearchingAll">Searching the whole chat, this can take a while…</string>
+  <string name="NggramFindDeleteNone">No messages found</string>
+  <string name="NggramFindDeleteConfirm">Found %1$s. Delete them for everyone? This can\'t be undone.</string>
+  <string name="NggramFindDeleteDelete">Delete %1$s</string>
+  <string name="NggramFindDeleteShow">Show the newest one</string>
+  <string name="NggramFindDeleteDeleting">Deleting…</string>
+  <string name="NggramFindDeleteDone">Deleted %1$s</string>
+  <string name="NggramFindDeleteDonePartly">%1$s. %2$s couldn\'t be deleted</string>
+</resources>

@@ -1,0 +1,642 @@
+/*
+ * This file is a part of Telegram X
+ * Copyright © 2014 (tgx-android@pm.me)
+ *
+ * This program is free software: you can redistribute it and/or modify
+ * it under the terms of the GNU General Public License as published by
+ * the Free Software Foundation, either version 3 of the License, or
+ * (at your option) any later version.
+ *
+ * You should have received a copy of the GNU General Public License
+ * along with this program. If not, see <https://www.gnu.org/licenses/>.
+ *
+ * File created on 21/10/2016
+ */
+package org.thunderdog.challegram.component.attach;
+
+import android.content.Context;
+import android.graphics.Canvas;
+import android.graphics.RectF;
+import android.graphics.drawable.Drawable;
+import android.view.MotionEvent;
+import android.view.View;
+import android.view.ViewGroup;
+
+import androidx.annotation.Nullable;
+import androidx.recyclerview.widget.RecyclerView;
+
+import org.thunderdog.challegram.R;
+import org.thunderdog.challegram.U;
+import org.thunderdog.challegram.core.Lang;
+import org.thunderdog.challegram.loader.ImageFile;
+import org.thunderdog.challegram.loader.ImageGalleryFile;
+import org.thunderdog.challegram.loader.ImageReceiver;
+import org.thunderdog.challegram.theme.ColorId;
+import org.thunderdog.challegram.theme.Theme;
+import org.thunderdog.challegram.tool.Drawables;
+import org.thunderdog.challegram.tool.Paints;
+import org.thunderdog.challegram.tool.PorterDuffPaint;
+import org.thunderdog.challegram.tool.Screen;
+import org.thunderdog.challegram.tool.Strings;
+import org.thunderdog.challegram.widget.BaseView;
+import org.thunderdog.challegram.widget.SimplestCheckBox;
+
+import me.vkryl.android.AnimatorUtils;
+import me.vkryl.android.animator.FactorAnimator;
+import me.vkryl.android.util.ClickHelper;
+import me.vkryl.core.ColorUtils;
+import me.vkryl.core.lambda.Destroyable;
+
+public class MediaGalleryImageView extends BaseView implements Destroyable, FactorAnimator.Target, ClickHelper.Delegate, ImageFile.ChangeListener {
+  private static final float SCALE = .24f;
+
+  public interface ClickListener {
+    void onClick (View view, boolean isSelect);
+  }
+
+  // Children
+  private final ImageReceiver receiver;
+
+  // Data
+  private ImageFile image;
+  private int width, height;
+
+  private final ClickHelper helper;
+  private ClickListener listener;
+
+  public MediaGalleryImageView (Context context) {
+    super(context, null);
+
+    helper = new ClickHelper(this);
+
+    receiver = new ImageReceiver(this, 0);
+    receiver.prepareToBeCropped();
+    receiver.setAnimationDisabled(true);
+    // NGgram: Material 3 Expressive 12dp tiles are clipped in nggramDraw (the receiver's own radius rounds the cropped
+    // bitmap's rect, so a photo that is not square kept square corners)
+
+    setLayoutParams(new RecyclerView.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT));
+  }
+
+  public void setClickListener (ClickListener listener) {
+    this.listener = listener;
+  }
+
+  private boolean isInvisible;
+  private boolean isAlwaysInvisible;
+
+  public void setAlwaysInvisible (boolean alwaysInvisible) {
+    isAlwaysInvisible = alwaysInvisible;
+    invalidate();
+  }
+
+  public void setInvisible (boolean isInvisible, boolean needInvalidate) {
+    if (this.isInvisible != isInvisible) {
+      this.isInvisible = isInvisible;
+      invalidate();
+    }
+  }
+
+  public void setAnimationsDisabled (boolean disabled) {
+    receiver.setAnimationDisabled(disabled);
+  }
+
+  @Override
+  public boolean needClickAt (View view, float x, float y) {
+    return listener != null;
+  }
+
+  @Override
+  public void onClickAt (View view, float x, float y) {
+    if (nggramHdHit(x, y)) {
+      nggramToggleHd(); // NGgram: the HD button next to the check
+      return;
+    }
+    if (listener != null) {
+      int size = Screen.dp(24f) * 2;
+      if (com.dpkydv.nggram.appearance.NggramExpressive.isEnabled() && Lang.rtl()) {
+        listener.onClick(view, y <= size && x <= size); // NGgram: the M3E check sits at the tile's top end
+        return;
+      }
+      listener.onClick(view, y <= size && x >= getMeasuredWidth() - size);
+    }
+  }
+
+  @Override
+  public boolean needLongPress (float x, float y) {
+    return true;
+  }
+
+  @Override
+  public boolean onLongPressRequestedAt (View view, float x, float y) {
+    return onLongClickListener != null && onLongClickListener.onLongClick(view);
+  }
+
+  private OnLongClickListener onLongClickListener;
+
+  @Override
+  public void setOnLongClickListener (@Nullable OnLongClickListener l) {
+    this.onLongClickListener = l;
+  }
+
+  // Attach/Detach
+
+  public void attach () {
+    receiver.attach();
+  }
+
+  public void detach () {
+    receiver.detach();
+  }
+
+  @Override
+  public boolean onTouchEvent (MotionEvent event) {
+    return helper.onTouchEvent(this, event);
+  }
+
+  // Image
+
+  private String duration;
+  private int durationWidth;
+
+  private int selectionIndex = -1;
+  private String selectionIndexStr;
+
+  private boolean showFavorite;
+
+  @Override
+  public void onImageChanged (ImageFile file) {
+    if (this.image == file) {
+      this.receiver.clear();
+      this.receiver.requestFile(image);
+    }
+  }
+
+  public void setImage (ImageFile image, int selectionIndex, boolean isCheckable) {
+    if (this.image == image) {
+      return;
+    }
+    if (this.image != null) {
+      this.image.removeChangeListener(this);
+    }
+    this.image = image;
+    if (image != null) {
+      image.addChangeListener(this);
+    }
+    receiver.requestFile(image);
+    if (image instanceof ImageGalleryFile && ((ImageGalleryFile) image).isVideo()) {
+      ImageGalleryFile videoFile = (ImageGalleryFile) image;
+      int trimmedDuration = videoFile.getVideoDuration(false);
+      int totalDuration = videoFile.getVideoDuration(false);
+      if (trimmedDuration < totalDuration) {
+        duration = Lang.getString(R.string.format_trimmedDuration, Strings.buildDuration(trimmedDuration), Strings.buildDuration(totalDuration));
+      } else {
+        duration = Strings.buildDuration(totalDuration);
+      }
+      if (com.dpkydv.nggram.appearance.NggramExpressive.isEnabled()) {
+        durationWidth = com.dpkydv.nggram.appearance.NggramM3MediaButton.measureChipText(duration); // NGgram: labelMedium
+      } else {
+        durationWidth = (int) U.measureText(duration, Paints.whiteMediumPaint(12f, false, true));
+      }
+    } else {
+      duration = null;
+    }
+    setChecked(selectionIndex, false);
+    setInvisible(!isCheckable, false);
+    setSelectionIndex(selectionIndex);
+    setShowFavorite(image instanceof ImageGalleryFile && ((ImageGalleryFile) image).isFavorite());
+    invalidate();
+  }
+
+  public void setSelectionIndex (int index) {
+    if (this.selectionIndex != index && index >= 0) {
+      this.selectionIndex = index;
+      this.selectionIndexStr = String.valueOf(index + 1);
+      invalidate();
+    }
+  }
+
+  public void setShowFavorite (boolean showFavorite) {
+    if (this.showFavorite != showFavorite) {
+      this.showFavorite = showFavorite;
+      invalidate();
+    }
+  }
+
+  public ImageFile getImage () {
+    return image;
+  }
+
+  // CheckView
+
+  public void setChecked (int selectionIndex, boolean animated) {
+    if (selectionIndex >= 0) {
+      setSelectionIndex(selectionIndex);
+      setChecked(true, animated);
+    } else {
+      setChecked(false, animated);
+    }
+  }
+
+  private boolean isChecked;
+
+  private void setChecked (boolean isChecked, boolean animated) {
+    if (this.isChecked != isChecked) {
+      this.isChecked = isChecked;
+      if (com.dpkydv.nggram.appearance.NggramExpressive.isEnabled()) {
+        nggramSetSelected(isChecked, animated); // NGgram: the M3E selection springs (see nggramDraw)
+        return;
+      }
+      if (animated) {
+        animateFactor(isChecked ? 1f : 0f);
+      } else {
+        forceFactor(isChecked ? 1f : 0f);
+      }
+    }
+  }
+
+  private FactorAnimator animator;
+
+  private void animateFactor (float toFactor) {
+    if (animator == null) {
+      animator = new FactorAnimator(0, this, AnimatorUtils.DECELERATE_INTERPOLATOR, 180l, this.factor);
+    }
+    animator.animateTo(toFactor);
+  }
+
+  private void forceFactor (float factor) {
+    if (animator != null) {
+      animator.forceFactor(factor);
+    }
+    setFactor(factor);
+  }
+
+  @Override
+  public void onFactorChanged (int id, float factor, float fraction, FactorAnimator callee) {
+    setFactor(factor);
+  }
+
+  @Override
+  public void onFactorChangeFinished (int id, float finalFactor, FactorAnimator callee) { }
+
+  private float factor;
+  private SimplestCheckBox checkBox;
+
+  private void setFactor (float factor) {
+    if (this.factor != factor) {
+      this.factor = factor;
+      if (factor > 0f && checkBox == null) {
+        checkBox = SimplestCheckBox.newInstance(factor, selectionIndexStr);
+      }
+      invalidate();
+    }
+  }
+
+  // Metrics
+
+  @Override
+  protected void onMeasure (int widthMeasureSpec, int heightMeasureSpec) {
+    super.onMeasure(widthMeasureSpec, widthMeasureSpec);
+    int width = getMeasuredWidth();
+    int height = getMeasuredHeight();
+
+    if (this.width != width || this.height != height) {
+      this.width = width;
+      this.height = height;
+      setReceiverBounds();
+    }
+  }
+
+  private void setReceiverBounds () {
+    receiver.setBounds(0, 0, width, height);
+  }
+
+  public int getReceiverOffset () {
+    if (com.dpkydv.nggram.appearance.NggramExpressive.isEnabled()) {
+      return Math.round(nggramInset(me.vkryl.core.MathUtils.clamp(nggramSelected))); // NGgram: the photo inside its frame
+    }
+    return factor != 0f ? (receiver.getWidth() - (int) ((float) receiver.getWidth() * (1f - factor * SCALE))) / 2 : 0;
+  }
+
+  // NGgram: Material 3 Expressive photo picker selection, as Google Photos and the system photo picker. Not selected: a
+  // 24dp circle with a 2dp white outline (onSurfaceVariant on an empty tile), lightly dark inside, at the tile's top end.
+  // Selected: the circle fills with primary and shows the onPrimary selection number (or a check), and the photo
+  // shrinks with its 12dp corners into a secondaryContainer frame with 20dp ones. One fast spatial spring drives it all (it
+  // overshoots a little); nothing is allocated while it runs. Telegram X's white ring and SimplestCheckBox stay off.
+
+  private static final float NGGRAM_CHECK_RADIUS = 12f, NGGRAM_CHECK_MARGIN = 8f, NGGRAM_CHECK_STROKE = 2f,
+    NGGRAM_SELECTED_INSET = 10f, NGGRAM_SELECTED_INSET_MAX = .08f;
+
+  private @Nullable com.dpkydv.nggram.appearance.NggramExpressive.Spring nggramSelection;
+  /** The spring's value: 0 not selected, 1 selected. */
+  private float nggramSelected;
+  private @Nullable android.text.TextPaint nggramCheckText;
+  private @Nullable android.graphics.Paint.FontMetrics nggramCheckMetrics;
+  private @Nullable android.graphics.Path nggramClip;
+  private @Nullable RectF nggramClipRect;
+  private float nggramClipInset = -1f, nggramClipRadius = -1f;
+  private int nggramClipWidth = -1, nggramClipHeight = -1;
+
+
+  private void nggramSetSelected (boolean selected, boolean animated) {
+    final float target = selected ? 1f : 0f;
+    if (animated) {
+      if (nggramSelection == null) {
+        nggramSelection = new com.dpkydv.nggram.appearance.NggramExpressive.Spring(com.dpkydv.nggram.appearance.NggramExpressive.SPATIAL_FAST, nggramSelected, (s, value) -> {
+          nggramSelected = value;
+          invalidate();
+        });
+      }
+      nggramSelection.animateTo(target);
+    } else {
+      if (nggramSelection != null) {
+        nggramSelection.setValue(target);
+      }
+      if (nggramSelected != target) {
+        nggramSelected = target;
+        invalidate();
+      }
+    }
+  }
+
+  /** The photo's corners, px: 12dp, less on the smallest tiles (many columns). */
+  int nggramPhotoCorner () {
+    return Math.round(Math.min(Screen.dp(com.dpkydv.nggram.appearance.NggramExpressive.CORNER_M), Math.min(width, height) * .16f));
+  }
+
+  /** How far the photo moves in from each side of its tile at {@code k} (0..1 and a little past it). */
+  private float nggramInset (float k) {
+    return Math.min(Screen.dp(NGGRAM_SELECTED_INSET), Math.min(width, height) * NGGRAM_SELECTED_INSET_MAX) * k;
+  }
+
+  /** The photo's rounded clip, rebuilt only when its size, inset or corner changed. */
+  private android.graphics.Path nggramClipPath (float inset, float radius) {
+    if (nggramClip == null) {
+      nggramClip = new android.graphics.Path();
+      nggramClipRect = new RectF();
+    }
+    if (inset != nggramClipInset || radius != nggramClipRadius || width != nggramClipWidth || height != nggramClipHeight) {
+      nggramClipInset = inset;
+      nggramClipRadius = radius;
+      nggramClipWidth = width;
+      nggramClipHeight = height;
+      nggramClipRect.set(inset, inset, width - inset, height - inset);
+      nggramClip.rewind();
+      nggramClip.addRoundRect(nggramClipRect, radius, radius, android.graphics.Path.Direction.CW);
+    }
+    return nggramClip;
+  }
+
+  private float nggramCheckCenterX () {
+    final float offset = Screen.dp(NGGRAM_CHECK_MARGIN) + Screen.dp(NGGRAM_CHECK_RADIUS);
+    return Lang.rtl() ? offset : width - offset; // the top end
+  }
+
+  private float nggramCheckCenterY () {
+    return Screen.dp(NGGRAM_CHECK_MARGIN) + Screen.dp(NGGRAM_CHECK_RADIUS);
+  }
+
+  private void nggramDraw (Canvas c) {
+    final float s = nggramSelected;
+    final float k = Math.max(0f, s), alpha = me.vkryl.core.MathUtils.clamp(s);
+    final boolean placeholder = receiver.needPlaceholder();
+    final boolean hasCheck = !isInvisible && !isAlwaysInvisible;
+    final float rest = nggramPhotoCorner();
+
+    if (k > 0f || placeholder) {
+      RectF tile = Paints.getRectF();
+      tile.set(0, 0, width, height);
+      final float outer = rest + (Math.min(Screen.dp(com.dpkydv.nggram.appearance.NggramExpressive.CORNER_L_INC), Math.min(width, height) * .26f) - rest) * k; // rounder than the photo in it
+      c.drawRoundRect(tile, outer, outer, Paints.fillingPaint(com.dpkydv.nggram.appearance.NggramExpressive.color(k > 0f ? com.dpkydv.nggram.appearance.NggramExpressive.SECONDARY_CONTAINER : com.dpkydv.nggram.appearance.NggramExpressive.SURFACE_CONTAINER_HIGHEST)));
+    }
+
+    final float inset = nggramInset(k);
+    final int clipSave = c.save();
+    c.clipPath(nggramClipPath(inset, rest));
+    final boolean scaled = inset > 0f && width > 0;
+    final int scaleSave = scaled ? c.save() : -1;
+    if (scaled) {
+      final float scale = (width - inset * 2f) / width;
+      c.scale(scale, scale, width / 2f, height / 2f);
+    }
+    receiver.draw(c);
+    final boolean rtl = Lang.rtl();
+    if (showFavorite) {
+      Drawable drawable = getSparseDrawable(R.drawable.baseline_favorite_12, ColorId.white);
+      final int favoriteX = rtl ? receiver.getRight() - drawable.getMinimumWidth() - Screen.dp(6f) : receiver.getLeft() + Screen.dp(6f); // the bottom start
+      Drawables.draw(c, drawable, favoriteX, receiver.getBottom() - drawable.getMinimumHeight() - Screen.dp(6f), PorterDuffPaint.get(ColorId.white, .95f));
+    }
+    if (duration != null && !duration.isEmpty()) {
+      nggramDrawDuration(c, rtl);
+    }
+    if (scaled) {
+      c.restoreToCount(scaleSave);
+    }
+    c.restoreToCount(clipSave);
+
+    if (hasCheck) {
+      nggramDrawCheck(c, s, placeholder);
+    }
+  }
+
+  private void nggramDrawCheck (Canvas c, float s, boolean placeholder) {
+    final float k = Math.max(0f, s), alpha = me.vkryl.core.MathUtils.clamp(s);
+    final float cx = nggramCheckCenterX(), cy = nggramCheckCenterY();
+    final float radius = Screen.dp(NGGRAM_CHECK_RADIUS), stroke = Screen.dp(NGGRAM_CHECK_STROKE);
+    if (k > 0f) {
+      // the fill grows out of the circle's centre, a little past the outline as the spring overshoots
+      final int primary = com.dpkydv.nggram.appearance.NggramExpressive.color(com.dpkydv.nggram.appearance.NggramExpressive.PRIMARY);
+      c.drawCircle(cx, cy, Math.min(radius + Screen.dp(1f), radius * k), Paints.fillingPaint(com.dpkydv.nggram.appearance.NggramExpressive.withAlpha(primary, Math.min(1f, k * 2f))));
+    }
+    if (!placeholder && alpha < 1f) {
+      // so the white outline shows on a white photo too
+      c.drawCircle(cx, cy, radius - stroke / 2f, Paints.fillingPaint(com.dpkydv.nggram.appearance.NggramExpressive.withAlpha(0xff000000, .28f * (1f - alpha))));
+    }
+    final int outline = placeholder ? com.dpkydv.nggram.appearance.NggramExpressive.color(com.dpkydv.nggram.appearance.NggramExpressive.ON_SURFACE_VARIANT) : 0xffffffff;
+    c.drawCircle(cx, cy, radius - stroke / 2f, Paints.getProgressPaint(outline, stroke));
+    if (alpha <= 0f) {
+      return;
+    }
+    final int onPrimary = com.dpkydv.nggram.appearance.NggramExpressive.color(com.dpkydv.nggram.appearance.NggramExpressive.ON_PRIMARY);
+    if (selectionIndexStr != null) {
+      if (nggramCheckText == null) {
+        nggramCheckText = new android.text.TextPaint(android.graphics.Paint.ANTI_ALIAS_FLAG | android.graphics.Paint.SUBPIXEL_TEXT_FLAG);
+        nggramCheckText.setTypeface(com.dpkydv.nggram.appearance.NggramExpressive.typeface(com.dpkydv.nggram.appearance.NggramExpressive.TS_LABEL_M, true));
+        nggramCheckText.setTextAlign(android.graphics.Paint.Align.CENTER);
+        nggramCheckMetrics = new android.graphics.Paint.FontMetrics();
+      }
+      // labelMedium, popping in with the fill
+      nggramCheckText.setTextSize(Screen.dp(com.dpkydv.nggram.appearance.NggramExpressive.textSizeSp(com.dpkydv.nggram.appearance.NggramExpressive.TS_LABEL_M)) * (.5f + .5f * Math.min(k, 1.15f)));
+      nggramCheckText.setColor(com.dpkydv.nggram.appearance.NggramExpressive.withAlpha(onPrimary, alpha));
+      nggramCheckText.getFontMetrics(nggramCheckMetrics);
+      c.drawText(selectionIndexStr, cx, cy - (nggramCheckMetrics.ascent + nggramCheckMetrics.descent) / 2f, nggramCheckText);
+    } else {
+      com.dpkydv.nggram.appearance.NggramM3MediaButton.drawCheck(c, cx, cy, Screen.dp(20f), onPrimary, alpha);
+    }
+  }
+
+  // NGgram: the video duration as the chat media's chip: a full-corner pill on the 50% chip scrim, labelMedium white,
+  // 6dp side padding, 4dp from the tile's top start corner (NggramM3MediaButton.CHIP_SCRIM, chipLabelPaint)
+  private final android.graphics.Paint.FontMetrics nggramChipMetrics = new android.graphics.Paint.FontMetrics();
+
+  private void nggramDrawDuration (Canvas c, boolean rtl) {
+    final android.text.TextPaint textPaint = com.dpkydv.nggram.appearance.NggramM3MediaButton.chipLabelPaint();
+    textPaint.getFontMetrics(nggramChipMetrics);
+    final int paddingH = Screen.dp(6f), margin = Screen.dp(4f), height = Screen.dp(20f);
+    final int chipWidth = paddingH + durationWidth + paddingH;
+    final int left = rtl ? receiver.getRight() - margin - chipWidth : receiver.getLeft() + margin, top = receiver.getTop() + margin;
+    RectF rectF = Paints.getRectF();
+    rectF.set(left, top, left + paddingH + durationWidth + paddingH, top + height);
+    final float radius = rectF.height() / 2f;
+    c.drawRoundRect(rectF, radius, radius, Paints.fillingPaint(com.dpkydv.nggram.appearance.NggramM3MediaButton.CHIP_SCRIM));
+    final float baseline = rectF.centerY() - (nggramChipMetrics.ascent + nggramChipMetrics.descent) / 2f;
+    c.drawText(duration, left + paddingH, baseline, textPaint);
+  }
+
+  // NGgram: HD per photo. A selected photo shows an HD button next to its check: filled when it goes in HD (2560 px),
+  // outlined when in standard quality (1280 px). It starts as Settings › Chats and messages › Send photos in HD says,
+  // and a tap flips it for this photo (ImageGalleryFile.nggramHd, read by PhotoGenerationInfo.nggramForMessage).
+
+  private static final float NGGRAM_HD_WIDTH = 30f, NGGRAM_HD_HEIGHT = 20f, NGGRAM_HD_GAP = 6f;
+  private android.graphics.Paint nggramHdTextPaint;
+  private final RectF nggramHdRect = new RectF();
+
+  private boolean nggramHdVisible () {
+    return isChecked && !isInvisible && !isAlwaysInvisible && image instanceof ImageGalleryFile && !((ImageGalleryFile) image).isVideo();
+  }
+
+  private boolean nggramHdOn () {
+    return image instanceof ImageGalleryFile && com.dpkydv.nggram.chats.NggramPhotoHd.isHd((ImageGalleryFile) image);
+  }
+
+  private void nggramToggleHd () {
+    ((ImageGalleryFile) image).nggramHd = !nggramHdOn();
+    org.thunderdog.challegram.tool.UI.hapticVibrate(this, false);
+    invalidate();
+  }
+
+  /** The button's place: beside the check, on the side away from the tile's edge. */
+  private RectF nggramHdRect () {
+    final float cx, cy, checkRadius;
+    final boolean towardsRight;
+    if (com.dpkydv.nggram.appearance.NggramExpressive.isEnabled()) {
+      cx = nggramCheckCenterX();
+      cy = nggramCheckCenterY();
+      checkRadius = Screen.dp(NGGRAM_CHECK_RADIUS);
+      towardsRight = Lang.rtl();
+    } else {
+      cx = receiver.centerX() + (int) ((float) receiver.getWidth() * (1f - SCALE)) / 2;
+      cy = receiver.centerY() - (int) ((float) receiver.getHeight() * (1f - SCALE)) / 2;
+      checkRadius = Screen.dp(11f);
+      towardsRight = false;
+    }
+    final float w = Screen.dp(NGGRAM_HD_WIDTH), h = Screen.dp(NGGRAM_HD_HEIGHT), gap = Screen.dp(NGGRAM_HD_GAP);
+    final float left = towardsRight ? cx + checkRadius + gap : cx - checkRadius - gap - w;
+    nggramHdRect.set(left, cy - h / 2f, left + w, cy + h / 2f);
+    return nggramHdRect;
+  }
+
+  private boolean nggramHdHit (float x, float y) {
+    if (!nggramHdVisible()) {
+      return false;
+    }
+    final RectF r = nggramHdRect();
+    final float slop = Screen.dp(8f); // a finger-sized target around the small pill
+    return x >= r.left - slop && x <= r.right + slop && y >= r.top - slop && y <= r.bottom + slop;
+  }
+
+  private void nggramDrawHd (Canvas c) {
+    if (!nggramHdVisible()) {
+      return;
+    }
+    final RectF r = nggramHdRect();
+    final float radius = r.height() / 2f;
+    final boolean on = nggramHdOn();
+    final boolean m3e = com.dpkydv.nggram.appearance.NggramExpressive.isEnabled();
+    final int accent = m3e ? com.dpkydv.nggram.appearance.NggramExpressive.color(com.dpkydv.nggram.appearance.NggramExpressive.PRIMARY) : Theme.getColor(ColorId.checkActive);
+    final int onAccent = m3e ? com.dpkydv.nggram.appearance.NggramExpressive.color(com.dpkydv.nggram.appearance.NggramExpressive.ON_PRIMARY) : 0xffffffff;
+    if (on) {
+      c.drawRoundRect(r, radius, radius, Paints.fillingPaint(accent));
+    } else {
+      c.drawRoundRect(r, radius, radius, Paints.fillingPaint(0x66000000));
+      final float stroke = Screen.dp(1.5f);
+      RectF inner = Paints.getRectF();
+      inner.set(r.left + stroke / 2f, r.top + stroke / 2f, r.right - stroke / 2f, r.bottom - stroke / 2f);
+      c.drawRoundRect(inner, radius, radius, Paints.getProgressPaint(0xffffffff, stroke));
+    }
+    if (nggramHdTextPaint == null) {
+      nggramHdTextPaint = new android.graphics.Paint(android.graphics.Paint.ANTI_ALIAS_FLAG);
+      nggramHdTextPaint.setTextAlign(android.graphics.Paint.Align.CENTER);
+      nggramHdTextPaint.setTypeface(org.thunderdog.challegram.tool.Fonts.getRobotoMedium());
+      nggramHdTextPaint.setTextSize(Screen.sp(11f));
+    }
+    nggramHdTextPaint.setColor(on ? onAccent : 0xffffffff);
+    final android.graphics.Paint.FontMetrics fm = nggramHdTextPaint.getFontMetrics();
+    c.drawText("HD", r.centerX(), r.centerY() - (fm.ascent + fm.descent) / 2f, nggramHdTextPaint);
+  }
+
+  @Override
+  protected void onDraw (Canvas c) {
+    if (com.dpkydv.nggram.appearance.NggramExpressive.isEnabled()) {
+      nggramDraw(c); // NGgram: Material 3 Expressive tile and selection
+      nggramDrawHd(c);
+      return;
+    }
+    if (factor != 0f || receiver.needPlaceholder()) {
+      c.drawRect(0, 0, width, height, Paints.fillingPaint(Theme.chatSelectionColor()));
+    }
+
+    final boolean saved = factor != 0f;
+    if (saved) {
+      final float scale = 1f - (factor * SCALE);
+      c.save();
+      c.scale(scale, scale, receiver.centerX(), receiver.centerY());
+    }
+
+    receiver.draw(c);
+    if (showFavorite) {
+      Drawable drawable = getSparseDrawable(R.drawable.baseline_favorite_12, ColorId.white);
+      Drawables.draw(c, drawable, receiver.getLeft() + Screen.dp(6f), receiver.getBottom() - drawable.getMinimumHeight() - Screen.dp(6f), PorterDuffPaint.get(ColorId.white, .95f));
+    }
+    if (duration != null && !duration.isEmpty()) {
+      int textLeft = receiver.getLeft() + Screen.dp(7f);
+      int textTop = receiver.getTop() + Screen.dp(5f);
+      RectF rectF = Paints.getRectF();
+      rectF.set(textLeft - Screen.dp(3f), textTop - Screen.dp(2f), textLeft + durationWidth + Screen.dp(3f), textTop + Screen.dp(15f));
+      c.drawRoundRect(rectF, Screen.dp(4f), Screen.dp(4f), Paints.fillingPaint(0x4c000000));
+      c.drawText(duration, textLeft, textTop + Screen.dp(11f), Paints.whiteMediumPaint(12f, false, false));
+    }
+
+    if (saved) {
+      c.restore();
+    }
+
+    if (!isInvisible && !isAlwaysInvisible) {
+      final int centerX = receiver.centerX() + (int) ((float) receiver.getWidth() * (1f - SCALE)) / 2;
+      final int centerY = receiver.centerY() - (int) ((float) receiver.getHeight() * (1f - SCALE)) / 2;
+      final int radius = Screen.dp(9f + 2f * factor);
+
+      final int toColor = ColorUtils.compositeColor(Theme.fillingColor(), Theme.chatSelectionColor());
+      c.drawCircle(centerX, centerY, radius, Paints.getOuterCheckPaint(ColorUtils.alphaColor(1f, ColorUtils.fromToArgb(0xffffffff, toColor, factor))));
+
+      if (factor != 0f && checkBox != null) {
+        SimplestCheckBox.draw(c, centerX, centerY, factor, selectionIndexStr, checkBox);
+      }
+    }
+    nggramDrawHd(c); // NGgram
+  }
+
+  @Override
+  public void performDestroy () {
+    receiver.requestFile(null);
+    if (checkBox != null) {
+      checkBox.destroy();
+      checkBox = null;
+    }
+    factor = 0f;
+    if (nggramSelection != null) {
+      nggramSelection.setValue(0f); // NGgram
+    }
+    nggramSelected = 0f;
+  }
+}

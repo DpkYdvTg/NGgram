@@ -1,0 +1,733 @@
+/*
+ * This file is a part of NGgram, a fork of Telegram X
+ *
+ * This program is free software: you can redistribute it and/or modify
+ * it under the terms of the GNU General Public License as published by
+ * the Free Software Foundation, either version 3 of the License, or
+ * (at your option) any later version.
+ *
+ * You should have received a copy of the GNU General Public License
+ * along with this program. If not, see <https://www.gnu.org/licenses/>.
+ */
+package com.dpkydv.nggram.compose
+
+import android.annotation.SuppressLint
+import android.content.Context
+import android.view.View
+import android.view.ViewGroup
+import androidx.annotation.DrawableRes
+import androidx.annotation.StringRes
+import androidx.compose.animation.AnimatedContent
+import androidx.compose.animation.animateColorAsState
+import androidx.compose.animation.core.animateFloatAsState
+import androidx.compose.animation.fadeIn
+import androidx.compose.animation.fadeOut
+import androidx.compose.animation.scaleIn
+import androidx.compose.animation.togetherWith
+import androidx.compose.foundation.BorderStroke
+import androidx.compose.foundation.background
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.PaddingValues
+import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.Spacer
+import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.layout.width
+import androidx.compose.foundation.layout.widthIn
+import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.selection.selectable
+import androidx.compose.foundation.selection.toggleable
+import androidx.compose.foundation.shape.CircleShape
+import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.foundation.verticalScroll
+import androidx.compose.material3.AssistChip
+import androidx.compose.material3.AssistChipDefaults
+import androidx.compose.material3.ButtonGroupDefaults
+import androidx.compose.material3.ExperimentalMaterial3Api
+import androidx.compose.material3.ExperimentalMaterial3ExpressiveApi
+import androidx.compose.material3.FilterChip
+import androidx.compose.material3.FilterChipDefaults
+import androidx.compose.material3.FloatingToolbarDefaults
+import androidx.compose.material3.HorizontalFloatingToolbar
+import androidx.compose.material3.Icon
+import androidx.compose.material3.LocalMinimumInteractiveComponentSize
+import androidx.compose.material3.MaterialShapes
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.Surface
+import androidx.compose.material3.Switch
+import androidx.compose.material3.SwitchDefaults
+import androidx.compose.material3.Text
+import androidx.compose.material3.ToggleButton
+import androidx.compose.material3.ToggleButtonDefaults
+import androidx.compose.material3.carousel.CarouselItemScope
+import androidx.compose.material3.carousel.HorizontalMultiBrowseCarousel
+import androidx.compose.material3.carousel.rememberCarouselState
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.CompositionLocalProvider
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.key
+import androidx.compose.runtime.mutableFloatStateOf
+import androidx.compose.runtime.mutableIntStateOf
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.setValue
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.clip
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.graphicsLayer
+import androidx.compose.ui.input.pointer.pointerInput
+import androidx.compose.ui.layout.layout
+import androidx.compose.ui.platform.ComposeView
+import androidx.compose.ui.platform.LocalDensity
+import androidx.compose.ui.platform.LocalLayoutDirection
+import androidx.compose.ui.platform.LocalView
+import androidx.compose.ui.platform.LocalWindowInfo
+import androidx.compose.ui.platform.ViewCompositionStrategy
+import androidx.compose.ui.semantics.Role
+import androidx.compose.ui.semantics.clearAndSetSemantics
+import androidx.compose.ui.semantics.contentDescription
+import androidx.compose.ui.semantics.role
+import androidx.compose.ui.semantics.semantics
+import androidx.compose.ui.semantics.stateDescription
+import androidx.compose.ui.text.style.TextAlign
+import androidx.compose.ui.text.style.TextOverflow
+import androidx.compose.ui.unit.LayoutDirection
+import androidx.compose.ui.unit.dp
+import androidx.compose.ui.viewinterop.AndroidView
+import androidx.lifecycle.Lifecycle
+import androidx.lifecycle.setViewTreeLifecycleOwner
+import androidx.lifecycle.setViewTreeViewModelStoreOwner
+import androidx.savedstate.setViewTreeSavedStateRegistryOwner
+import com.dpkydv.nggram.NggramHaptics
+import com.dpkydv.nggram.NggramSettings
+import com.dpkydv.nggram.NggramUi
+import com.dpkydv.nggram.appearance.NggramAmoled
+import com.dpkydv.nggram.appearance.NggramChatLook
+import com.dpkydv.nggram.compose.theme.NggramM3Theme
+import com.dpkydv.nggram.compose.ui.AvatarShapeStrip
+import com.dpkydv.nggram.compose.ui.ConnectedButtons
+import com.dpkydv.nggram.compose.ui.NggramContainedLoading
+import com.dpkydv.nggram.compose.ui.menuContainerColor
+import com.dpkydv.nggram.compose.ui.s
+import com.dpkydv.nggram.compose.ui.tgxIcon
+import com.dpkydv.nggram.editor.MorphBox
+import com.dpkydv.nggram.editor.ThickSlider
+import com.dpkydv.nggram.editor.pageSurface
+import kotlin.math.abs
+import kotlin.math.roundToInt
+import me.vkryl.android.widget.FrameLayoutFix
+import org.thunderdog.challegram.R
+import org.thunderdog.challegram.component.chat.WallpaperAdapter
+import org.thunderdog.challegram.core.Lang
+import org.thunderdog.challegram.telegram.Tdlib
+import org.thunderdog.challegram.theme.TGBackground
+import org.thunderdog.challegram.theme.Theme
+import org.thunderdog.challegram.theme.ThemeManager
+import org.thunderdog.challegram.ui.MessagesController
+import org.thunderdog.challegram.unsorted.Settings
+
+/**
+ * Chat style (Appearance), with Expressive design: over a chat that shows every change as it is made lie a card with the
+ * controls and a toolbar with what they are for: the wallpaper, the sizes of text, stickers and emoji, the bubbles, the
+ * avatars and the time. Everything about how messages look is here, where it shows, instead of in rows on Appearance; the
+ * chat turns to plain messages when that is what a control is about. Built as the photo editor's controls are.
+ * [isOneChat]: the wallpaper of one chat (from its profile), so only the wallpapers, without the toolbar.
+ */
+@SuppressLint("ViewConstructor")
+@OptIn(ExperimentalMaterial3Api::class, ExperimentalMaterial3ExpressiveApi::class)
+class NggramChatStylePanel(
+  context: Context, private val tdlib: Tdlib, private val host: Host, private val wallpapers: WallpaperAdapter, startTool: Int, private val isOneChat: Boolean
+) : FrameLayoutFix(context) {
+  interface Host {
+    /** The messages look different now; [reload]: they have to be made again. */
+    fun onStyleChanged(reload: Boolean)
+    /** The chat shows bubbles from now on, or plain messages. */
+    fun onPreviewBubbles(bubbles: Boolean)
+    fun onBlur()
+    fun onGallery()
+  }
+
+  companion object {
+    const val WALLPAPER = 0
+    const val SIZES = 1
+    const val BUBBLES = 2
+    const val AVATARS = 3
+    const val TIME = 4
+
+    private const val CARD = 268f
+    /** What is over and under the card: the bars, the toolbar, their gaps and a little of the chat. */
+    private const val AROUND = 250f
+    private const val BAR = 64f
+    private const val GAP = 8f
+  }
+
+  private class Tool(val id: Int, @param:DrawableRes val icon: Int, @param:StringRes val name: Int)
+
+  private val tools = listOf(
+    Tool(WALLPAPER, R.drawable.baseline_image_24, R.string.NggramWallpaper),
+    Tool(SIZES, R.drawable.nggram_r5_chat_text_size_24, R.string.NggramStyleSizes),
+    Tool(BUBBLES, R.drawable.baseline_chat_bubble_24, R.string.NggramStyleBubbles),
+    Tool(AVATARS, R.drawable.baseline_account_circle_24, R.string.NggramStyleAvatars),
+    Tool(TIME, R.drawable.baseline_access_time_24, R.string.NggramStyleTime)
+  )
+
+  private var tool by mutableIntStateOf(if (isOneChat) WALLPAPER else startTool)
+  /** The settings were changed elsewhere (Reset in the menu). */
+  private var version by mutableIntStateOf(0)
+  private var tiles by mutableStateOf<List<TGBackground>>(emptyList())
+  private var tilesVersion by mutableIntStateOf(0)
+  private var isBlurred by mutableStateOf(false)
+  private var canBlur by mutableStateOf(false)
+
+  private val owner = NggramComposeOwner()
+
+  init {
+    NggramComposeFlags.ensure()
+    addView(ComposeView(context).apply {
+      setViewCompositionStrategy(ViewCompositionStrategy.DisposeOnLifecycleDestroyed(owner.lifecycle))
+      setViewTreeLifecycleOwner(owner)
+      setViewTreeViewModelStoreOwner(owner)
+      setViewTreeSavedStateRegistryOwner(owner)
+      setContent {
+        CompositionLocalProvider(LocalLayoutDirection provides if (Lang.rtl()) LayoutDirection.Rtl else LayoutDirection.Ltr) {
+          NggramM3Theme(dark = Theme.isDark(), themeVersion = 0) { Controls() } // the theme doesn't change while the page is open
+        }
+      }
+    }, newParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT))
+    wallpapers.nggramObserve { onWallpapers() }
+    onWallpapers()
+    owner.moveTo(Lifecycle.State.RESUMED)
+  }
+
+  private fun onWallpapers() {
+    tiles = wallpapers.nggramTiles()
+    tilesVersion++
+  }
+
+  fun refresh() {
+    version++
+  }
+
+  // Bubbles or plain messages
+
+  private var inChats: Boolean
+    get() = tdlib.settings().chatStyle() == ThemeManager.CHAT_STYLE_BUBBLES
+    set(value) = tdlib.settings().setChatStyle(if (value) ThemeManager.CHAT_STYLE_BUBBLES else ThemeManager.CHAT_STYLE_MODERN)
+
+  private var inChannels: Boolean
+    get() = !tdlib.settings().forcePlainModeInChannels()
+    set(value) = tdlib.settings().setForcePlainModeInChannels(!value)
+
+  fun setBlur(isBlurred: Boolean, canBlur: Boolean) {
+    this.isBlurred = isBlurred
+    this.canBlur = canBlur
+  }
+
+  fun destroy() {
+    wallpapers.nggramObserve(null)
+    owner.destroy()
+  }
+
+  @Composable
+  private fun Controls() {
+    Column(
+      Modifier.fillMaxWidth().padding(top = GAP.dp, bottom = 12.dp),
+      horizontalAlignment = Alignment.CenterHorizontally,
+      verticalArrangement = Arrangement.spacedBy(GAP.dp)
+    ) {
+      Card()
+      if (!isOneChat) {
+        Toolbar()
+      }
+    }
+  }
+
+  @Composable
+  private fun Card() {
+    val shape = RoundedCornerShape(28.dp)
+    // On a low screen (a phone on its side) the card leaves room for the toolbar and some of the chat, and scrolls
+    val window = with(LocalDensity.current) { LocalWindowInfo.current.containerSize.height.toDp() }
+    val height = minOf(CARD.dp, maxOf(window - AROUND.dp, 120.dp))
+    Surface(
+      modifier = Modifier
+        .padding(horizontal = 12.dp)
+        .widthIn(max = 560.dp)
+        .fillMaxWidth()
+        .height(height)
+        .pointerInput(Unit) { } // not to the chat under it
+        .pageSurface(shape, menuContainerColor),
+      shape = shape,
+      color = Color.Transparent,
+      contentColor = MaterialTheme.colorScheme.onSurface
+    ) {
+      val motion = MaterialTheme.motionScheme
+      AnimatedContent(
+        targetState = tool,
+        transitionSpec = {
+          (fadeIn(motion.defaultEffectsSpec()) + scaleIn(motion.fastSpatialSpec(), initialScale = .94f)) togetherWith fadeOut(motion.fastEffectsSpec())
+        },
+        label = "nggramStyleCard"
+      ) { shown ->
+        Box(if (height < CARD.dp) Modifier.verticalScroll(rememberScrollState()).height(CARD.dp) else Modifier.fillMaxSize()) {
+          when (shown) {
+            WALLPAPER -> Wallpapers()
+            SIZES -> Sizes()
+            BUBBLES -> Bubbles()
+            TIME -> Time()
+            else -> Avatars()
+          }
+        }
+      }
+    }
+  }
+
+  // The toolbar, as the photo editor's
+
+  @Composable
+  private fun Toolbar() {
+    HorizontalFloatingToolbar(
+      expanded = true,
+      colors = FloatingToolbarDefaults.standardFloatingToolbarColors(
+        toolbarContainerColor = Color.Transparent,
+        toolbarContentColor = MaterialTheme.colorScheme.onSurfaceVariant
+      ),
+      contentPadding = PaddingValues(horizontal = 6.dp),
+      modifier = Modifier.height(BAR.dp).pageSurface(CircleShape, menuContainerColor),
+      expandedShadowElevation = 0.dp
+    ) {
+      CompositionLocalProvider(LocalMinimumInteractiveComponentSize provides 0.dp) {
+        tools.forEach { ToolButton(it) }
+      }
+    }
+  }
+
+  @Composable
+  private fun ToolButton(item: Tool) {
+    val view = LocalView.current
+    val isSelected = tool == item.id
+    val scheme = MaterialTheme.colorScheme
+    val motion = MaterialTheme.motionScheme
+    val container by animateColorAsState(if (isSelected) scheme.secondaryContainer else scheme.secondaryContainer.copy(alpha = 0f), motion.fastEffectsSpec(), label = "nggramStyleTool")
+    val content by animateColorAsState(if (isSelected) scheme.onSecondaryContainer else scheme.onSurfaceVariant, motion.fastEffectsSpec(), label = "nggramStyleToolIcon")
+    val open by animateFloatAsState(if (isSelected) 1f else 0f, motion.defaultSpatialSpec(), label = "nggramStyleToolOpen")
+    val name = s(item.name)
+    Row(
+      Modifier
+        .height(48.dp)
+        .clip(CircleShape)
+        .background(container)
+        .selectable(selected = isSelected, role = Role.Tab) {
+          if (!isSelected) {
+            NggramHaptics.segmentTick(view)
+            tool = item.id
+            host.onPreviewBubbles(item.id == WALLPAPER || inChats) // a wallpaper shows behind bubbles only
+          }
+        }
+        .semantics { contentDescription = name }
+        .padding(horizontal = 12.dp),
+      verticalAlignment = Alignment.CenterVertically
+    ) {
+      Icon(tgxIcon(item.icon), contentDescription = null, tint = content, modifier = Modifier.size(24.dp))
+      Text(
+        name,
+        color = content,
+        style = MaterialTheme.typography.labelLarge,
+        maxLines = 1,
+        softWrap = false,
+        modifier = Modifier
+          .layout { measurable, constraints ->
+            val placeable = measurable.measure(constraints)
+            val width = ((placeable.width + 12.dp.roundToPx()) * open.coerceAtLeast(0f)).roundToInt()
+            layout(width, placeable.height) { placeable.placeRelative(8.dp.roundToPx(), 0) }
+          }
+          .graphicsLayer { alpha = ((open - .4f) / .6f).coerceIn(0f, 1f) }
+      )
+    }
+  }
+
+  // The wallpaper
+
+  @Composable
+  private fun Wallpapers() {
+    Column(Modifier.fillMaxSize().padding(top = 12.dp, bottom = 8.dp)) {
+      Box(Modifier.fillMaxWidth().weight(1f), contentAlignment = Alignment.Center) {
+        if (tiles.isEmpty()) {
+          NggramContainedLoading()
+        } else {
+          Tiles()
+        }
+      }
+      Row(Modifier.fillMaxWidth().padding(start = 16.dp, end = 16.dp, top = 4.dp), horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+        val view = LocalView.current
+        // A picture: patterns and colors have nothing to blur, nor has the chat without a wallpaper
+        val canBlur = canBlur && remember(tilesVersion) { tiles.none { wallpapers.nggramIsPlain(it) && wallpapers.nggramIsSelected(it) } }
+        if (!isOneChat) {
+          AssistChip(
+            onClick = host::onGallery,
+            label = { Text(s(R.string.Gallery)) },
+            leadingIcon = { Icon(tgxIcon(R.drawable.baseline_image_24), contentDescription = null, modifier = Modifier.size(AssistChipDefaults.IconSize)) }
+          )
+        }
+        FilterChip(
+          selected = isBlurred && canBlur,
+          onClick = {
+            NggramHaptics.toggle(view, !isBlurred)
+            isBlurred = !isBlurred
+            host.onBlur()
+          },
+          enabled = canBlur,
+          label = { Text(s(R.string.ChatBackgroundBlur)) },
+          leadingIcon = if (isBlurred && canBlur) {
+            { Icon(tgxIcon(R.drawable.baseline_check_24), contentDescription = null, modifier = Modifier.size(FilterChipDefaults.IconSize)) }
+          } else {
+            null
+          }
+        )
+      }
+    }
+  }
+
+  @Composable
+  private fun Tiles() {
+    val first = remember { tiles.indexOfFirst { wallpapers.nggramIsSelected(it) }.coerceAtLeast(0) }
+    val state = rememberCarouselState(initialItem = first) { tiles.size }
+    HorizontalMultiBrowseCarousel(
+      state = state,
+      preferredItemWidth = 100.dp,
+      modifier = Modifier.fillMaxSize().padding(horizontal = 12.dp).clip(RoundedCornerShape(20.dp)),
+      itemSpacing = 8.dp,
+      minSmallItemWidth = 28.dp,
+      maxSmallItemWidth = 44.dp
+    ) { index ->
+      tiles.getOrNull(index)?.let { Tile(it) }
+    }
+  }
+
+  /** The picked one has a frame and a check on a cookie, as the picked color and avatar shape do. */
+  @Composable
+  private fun CarouselItemScope.Tile(wallpaper: TGBackground) {
+    val view = LocalView.current
+    val scheme = MaterialTheme.colorScheme
+    val motion = MaterialTheme.motionScheme
+    val isPicked = remember(wallpaper, tilesVersion) { wallpapers.nggramIsSelected(wallpaper) }
+    val isPlain = remember(wallpaper, tilesVersion) { wallpapers.nggramIsPlain(wallpaper) }
+    val picked by animateFloatAsState(if (isPicked) 1f else 0f, motion.fastSpatialSpec(), label = "nggramTile")
+    val shape = TILE // the same for all of them: the carousel keeps the clip a tile had first
+    val name = when {
+      isPlain -> s(if (NggramAmoled.isBlackActive()) R.string.NggramPureBlack else R.string.NggramWallpaperNone)
+      wallpaper.isCustom -> s(R.string.Gallery)
+      else -> s(R.string.NggramWallpaper)
+    }
+    val info = carouselItemDrawInfo
+    Box(
+      Modifier
+        .fillMaxSize()
+        .maskClip(shape)
+        .then(if (picked > .05f) Modifier.maskBorder(BorderStroke((3f * picked.coerceIn(0f, 1f)).dp, scheme.primary), shape) else Modifier) // 0 wide it is still a hairline
+        .selectable(selected = isPicked, role = Role.RadioButton) {
+          NggramHaptics.segmentTick(view)
+          wallpapers.nggramPick(wallpaper)
+        }
+        .clearAndSetSemantics { contentDescription = name }, // the view inside is not for TalkBack: walking through it never ended
+      contentAlignment = Alignment.Center
+    ) {
+      when {
+        wallpaper.isCustom && !isPicked -> Labelled(R.drawable.baseline_image_24, name, scheme.tertiaryContainer, scheme.onTertiaryContainer)
+        isPlain -> Labelled(if (isPicked) 0 else R.drawable.baseline_block_24, name, scheme.surface, scheme.onSurfaceVariant)
+        else -> Picture(wallpaper)
+      }
+      if (picked > 0f) {
+        Box(Modifier.graphicsLayer {
+          translationX = info.maskRect.center.x - info.maxSize / 2f // the ones at the edges are cut by the carousel
+          val fit = ((info.maskRect.width - 12.dp.toPx()) / 48.dp.toPx()).coerceIn(0f, 1f) // whole on a narrow one too
+          scaleX = picked * fit
+          scaleY = picked * fit
+        }) {
+          MorphBox(MaterialShapes.Circle, MaterialShapes.Cookie9Sided, isPicked, scheme.primary, Modifier.size(48.dp)) {
+            Icon(tgxIcon(R.drawable.baseline_check_24), contentDescription = null, tint = scheme.onPrimary, modifier = Modifier.size(24.dp))
+          }
+        }
+      }
+    }
+  }
+
+  @Composable
+  private fun CarouselItemScope.Labelled(@DrawableRes icon: Int, name: String, color: Color, content: Color) {
+    Box(Modifier.fillMaxSize().background(color), contentAlignment = Alignment.Center) {
+      val info = carouselItemDrawInfo
+      Column(
+        Modifier.graphicsLayer {
+          translationX = info.maskRect.center.x - info.maxSize / 2f
+          // Its words go before the tile is too narrow for them
+          alpha = ((info.maskRect.width / info.maxSize - .55f) / .3f).coerceIn(0f, 1f)
+        },
+        horizontalAlignment = Alignment.CenterHorizontally
+      ) {
+        if (icon != 0) {
+          Icon(tgxIcon(icon), contentDescription = null, tint = content, modifier = Modifier.size(28.dp))
+          Spacer(Modifier.height(8.dp))
+        } else {
+          Spacer(Modifier.height(72.dp)) // the check is there
+        }
+        Text(name, color = content, style = MaterialTheme.typography.labelMedium, textAlign = TextAlign.Center, maxLines = 2, overflow = TextOverflow.Ellipsis, modifier = Modifier.width(84.dp))
+      }
+    }
+  }
+
+  /** Drawn as the chat draws it, by Telegram X's own tile. */
+  @Composable
+  private fun Picture(wallpaper: TGBackground) {
+    key(wallpaper) {
+      AndroidView(
+        factory = { context ->
+          WallpaperAdapter.WallpaperView(context).apply {
+            nggramOnlyContent()
+            importantForAccessibility = View.IMPORTANT_FOR_ACCESSIBILITY_NO_HIDE_DESCENDANTS
+            setWallpaper(wallpaper, false, false)
+            attach()
+          }
+        },
+        modifier = Modifier.fillMaxSize(),
+        onRelease = { it.performDestroy() }
+      )
+    }
+  }
+
+  // The sizes
+
+  @Composable
+  private fun Sizes() {
+    val settings = NggramSettings.instance()
+    Column(Modifier.fillMaxSize().padding(horizontal = 20.dp, vertical = 14.dp), verticalArrangement = Arrangement.SpaceBetween) {
+      val fonts = Settings.CHAT_FONT_SIZES
+      Stops(s(R.string.NggramStyleText), R.drawable.nggram_r5_chat_text_size_24, fonts.size, { fonts.indexOfClosest(Settings.instance().chatFontSize) }, { fonts[it].roundToInt().toString() }) {
+        if (Settings.instance().setChatFontSize(fonts[it])) {
+          host.onStyleChanged(false)
+        }
+      }
+      val stickers = NggramChatLook.STICKER_SCALES
+      Stops(s(R.string.NggramStyleStickers), R.drawable.deproko_baseline_stickers_24, stickers.size, { stickers.indexOfClosest(settings.stickerScale()) }, { NggramChatLook.percent(stickers[it]) }) {
+        settings.setStickerScale(stickers[it])
+        host.onStyleChanged(false)
+      }
+      val emoji = NggramChatLook.EMOJI_SCALES
+      Stops(s(R.string.NggramStyleEmoji), R.drawable.baseline_emoticon_outline_24, emoji.size, { emoji.indexOfClosest(NggramChatLook.emojiScale()) }, { NggramChatLook.emojiText(emoji[it]) }) {
+        host.onStyleChanged(NggramChatLook.setEmojiScale(emoji[it]))
+      }
+    }
+  }
+
+  private fun FloatArray.indexOfClosest(value: Float): Int = indices.minBy { abs(this[it] - value) }
+
+  private fun IntArray.indexOfClosest(value: Int): Int = indices.minBy { abs(this[it] - value) }
+
+  /** A setting with a few values: its name, the value, and the slider the photo editor has. The chat above follows the finger. */
+  @Composable
+  private fun Stops(name: String, @DrawableRes icon: Int, count: Int, get: () -> Int, text: (Int) -> String, onPick: (Int) -> Unit) {
+    val view = LocalView.current
+    var at by remember(version) { mutableIntStateOf(get()) }
+    var position by remember(version) { mutableFloatStateOf(at.toFloat()) }
+    Column {
+      Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically) {
+        Text(name, style = MaterialTheme.typography.labelLarge, maxLines = 1, overflow = TextOverflow.Ellipsis, modifier = Modifier.weight(1f))
+        Text(text(at), style = MaterialTheme.typography.labelLarge.copy(fontFeatureSettings = "tnum"), color = MaterialTheme.colorScheme.primary)
+      }
+      ThickSlider(
+        key = name.hashCode(), value = position, range = 0f..(count - 1).toFloat(), isCentered = false, height = 28.dp, iconRes = icon,
+        modifier = Modifier.fillMaxWidth().semantics { stateDescription = text(at) }, label = name
+      ) { value, isDone ->
+        val index = value.roundToInt().coerceIn(0, count - 1)
+        position = if (isDone) index.toFloat() else value
+        if (index != at) {
+          at = index
+          NggramHaptics.segmentTick(view) // one on each stop
+          onPick(index)
+        }
+      }
+    }
+  }
+
+  // The bubbles
+
+  @Composable
+  private fun Bubbles() {
+    val settings = NggramSettings.instance()
+    Column(Modifier.fillMaxSize().padding(start = 20.dp, end = 20.dp, top = 8.dp, bottom = 8.dp), verticalArrangement = Arrangement.SpaceBetween) {
+      Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+        Chip(R.string.NggramStyleInChats, { inChats }) {
+          inChats = it
+          host.onPreviewBubbles(it)
+        }
+        Chip(R.string.NggramStyleInChannels, { inChannels }) {
+          inChannels = it
+          host.onPreviewBubbles(it)
+        }
+      }
+      val radii = NggramChatLook.BUBBLE_RADII
+      Stops(s(R.string.NggramStyleCorners), 0, radii.size, { radii.indexOfClosest(settings.bubbleRadius()) }, { NggramChatLook.radiusText(radii[it]) }) {
+        settings.setBubbleRadius(radii[it])
+        onBubble()
+      }
+      Stops(s(R.string.NggramStyleCornersBetween), 0, radii.size, { radii.indexOfClosest(settings.bubbleMergeRadius()) }, { NggramChatLook.radiusText(radii[it]) }) {
+        settings.setBubbleMergeRadius(radii[it])
+        onBubble()
+      }
+      SwitchLine(R.string.NggramBubbleTail, 0, 40, { settings.bubbleTail() }) {
+        settings.setBubbleTail(it)
+        onBubble()
+      }
+    }
+  }
+
+  /** The shape of the bubbles changed: they show, also when chats are without them (channels may have them). */
+  private fun onBubble() {
+    host.onPreviewBubbles(true)
+    host.onStyleChanged(false)
+  }
+
+  @Composable
+  private fun Chip(@StringRes name: Int, get: () -> Boolean, onChange: (Boolean) -> Unit) {
+    val view = LocalView.current
+    var isOn by remember(version) { mutableStateOf(get()) }
+    FilterChip(
+      selected = isOn,
+      onClick = {
+        isOn = !isOn
+        NggramHaptics.toggle(view, isOn)
+        onChange(isOn)
+      },
+      label = { Text(s(name)) },
+      leadingIcon = if (isOn) {
+        { Icon(tgxIcon(R.drawable.baseline_check_24), contentDescription = null, modifier = Modifier.size(FilterChipDefaults.IconSize)) }
+      } else {
+        null
+      }
+    )
+  }
+
+  /** A switch and what it does; [info] 0: the name says it. */
+  @Composable
+  private fun SwitchLine(@StringRes name: Int, @StringRes info: Int, height: Int, get: () -> Boolean, onChange: (Boolean) -> Unit) {
+    val view = LocalView.current
+    var isOn by remember(version) { mutableStateOf(get()) }
+    val change: (Boolean) -> Unit = {
+      isOn = it
+      NggramHaptics.toggle(view, it)
+      onChange(it)
+    }
+    Row(Modifier.fillMaxWidth().height(height.dp).toggleable(isOn, role = Role.Switch, onValueChange = change), verticalAlignment = Alignment.CenterVertically) {
+      Column(Modifier.weight(1f).padding(end = 12.dp)) {
+        Text(s(name), style = MaterialTheme.typography.labelLarge, maxLines = 1, overflow = TextOverflow.Ellipsis)
+        if (info != 0) {
+          Text(s(info), style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant, maxLines = 2, overflow = TextOverflow.Ellipsis)
+        }
+      }
+      Switch(checked = isOn, onCheckedChange = null, thumbContent = { // the whole line is the switch
+        Icon(tgxIcon(if (isOn) R.drawable.baseline_check_24 else R.drawable.baseline_close_24), contentDescription = null, modifier = Modifier.size(SwitchDefaults.IconSize))
+      })
+    }
+  }
+
+  // The avatars: their shape, which message has one, and the round buttons that go with them
+
+  @Composable
+  private fun Avatars() {
+    val settings = NggramSettings.instance()
+    val view = LocalView.current
+    var place by remember(version) { mutableIntStateOf(if (settings.avatarInline()) IN_BUBBLE else if (settings.avatarAtLastMessage()) AT_LAST else AT_FIRST) }
+    Column(Modifier.fillMaxSize().padding(top = 14.dp, bottom = 6.dp), verticalArrangement = Arrangement.SpaceBetween) {
+      AvatarShapeStrip { corners ->
+        settings.setAvatarCorners(corners)
+        host.onStyleChanged(false)
+        NggramUi.invalidateAll(context) // every other avatar on the screen (two panes)
+      }
+      Text(s(R.string.NggramStyleAvatarsInfo), style = MaterialTheme.typography.labelLarge, modifier = Modifier.padding(horizontal = 20.dp))
+      ConnectedButtons(Modifier.fillMaxWidth().padding(horizontal = 16.dp)) {
+        intArrayOf(AT_FIRST, AT_LAST, IN_BUBBLE).forEach {
+          ToggleButton(
+            checked = place == it,
+            onCheckedChange = { _ ->
+              if (place != it) {
+                place = it
+                NggramHaptics.segmentTick(view)
+                settings.setAvatarAtLastMessage(it == AT_LAST)
+                settings.setAvatarInline(it == IN_BUBBLE)
+                host.onPreviewBubbles(true) // only bubbles have a choice
+                host.onStyleChanged(false)
+              }
+            },
+            modifier = Modifier.semantics { role = Role.RadioButton },
+            contentPadding = PaddingValues(horizontal = 6.dp),
+            colors = ToggleButtonDefaults.colors(containerColor = MaterialTheme.colorScheme.surfaceContainerHighest), // the card has the other one's
+            shapes = when (it) {
+              AT_FIRST -> ButtonGroupDefaults.connectedLeadingButtonShapes()
+              AT_LAST -> ButtonGroupDefaults.connectedMiddleButtonShapes()
+              else -> ButtonGroupDefaults.connectedTrailingButtonShapes()
+            }
+          ) {
+            Text(s(when (it) {
+              AT_FIRST -> R.string.NggramStyleAvatarFirst
+              AT_LAST -> R.string.NggramStyleAvatarLast
+              else -> R.string.NggramStyleAvatarInside
+            }), maxLines = 1, overflow = TextOverflow.Ellipsis)
+          }
+        }
+      }
+      Column(Modifier.padding(horizontal = 20.dp)) {
+        SwitchLine(R.string.NggramAvatarTint, 0, 40, { settings.avatarTint() }) {
+          settings.setAvatarTint(it)
+          host.onStyleChanged(false)
+          NggramUi.invalidateAll(context)
+        }
+        SwitchLine(R.string.NggramChatFabsAvatarShape, 0, 40, { settings.chatFabsAvatarShape() }) {
+          settings.setChatFabsAvatarShape(it)
+          NggramUi.invalidateAll(context)
+        }
+      }
+    }
+  }
+
+  // When a message was sent
+
+  @Composable
+  private fun Time() {
+    val settings = NggramSettings.instance()
+    Column(Modifier.fillMaxSize().padding(horizontal = 20.dp, vertical = 10.dp), verticalArrangement = Arrangement.SpaceBetween) {
+      SwitchLine(R.string.NggramShowSeconds, R.string.NggramShowSecondsSub, 64, { settings.showSeconds() }) {
+        settings.setShowSeconds(it)
+        host.onPreviewBubbles(inChats)
+        host.onStyleChanged(true)
+      }
+      SwitchLine(R.string.NggramHideMediaTime, R.string.NggramHideMediaTimeSub, 64, { settings.hideMediaTime() }) {
+        settings.setHideMediaTime(it)
+        host.onPreviewBubbles(true) // it is about bubbles only
+        host.onStyleChanged(true)
+        NggramUi.invalidateAll(context)
+      }
+      SwitchLine(R.string.NggramPlainTimeBottom, R.string.NggramStylePlainTimeInfo, 64, { settings.plainTimeAtBottom() }) {
+        settings.setPlainTimeAtBottom(it)
+        host.onPreviewBubbles(false) // and this about plain messages
+        host.onStyleChanged(true)
+      }
+    }
+  }
+}
+
+/** The page: a chat that shows how messages look, with these controls; [tool]: what it opens with. */
+internal fun chatStyle(context: Context, tdlib: Tdlib, tool: Int): MessagesController {
+  val c = MessagesController(context, tdlib)
+  c.setArguments(MessagesController.Arguments(MessagesController.PREVIEW_MODE_WALLPAPER, null, null).also { it.nggramStyleTool = tool })
+  return c
+}
+
+private val TILE = RoundedCornerShape(24.dp)
+
+private const val AT_FIRST = 0
+private const val AT_LAST = 1
+private const val IN_BUBBLE = 2

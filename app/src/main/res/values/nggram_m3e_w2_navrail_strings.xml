@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- NGgram M3E wave 2: navigation rail of wide windows (NggramNavRail) and the two-pane layout -->
+<resources>
+  <string name="NggramNavRailSavedMessages">Saved messages</string>
+  <string name="NggramNavRailAccounts">Accounts</string>
+  <string name="NggramNavRailAddAccount">Add account</string>
+  <string name="NggramNavRailInviteFriends">Invite friends</string>
+  <string name="NggramNavRailNightMode">Night mode</string>
+  <string name="NggramNavRailOpenMenu">Open navigation menu</string>
+  <string name="NggramNavRailCloseMenu">Close navigation menu</string>
+  <!-- Badges, for screen readers: the destination's name and its count -->
+  <string name="NggramNavRailUnread">%1$s, %2$s unread</string>
+  <string name="NggramNavRailUnreadMuted">%1$s, unread in muted chats</string>
+  <string name="NggramNavRailMissed">%1$s, %2$s missed</string>
+  <!-- Chat list > Navigation -->
+  <string name="NggramNavRailOption">Navigation rail</string>
+  <string name="NggramNavRailOptionSub">Beside the chat list on wide screens</string>
+  <string name="NggramNavRailNeedsExpressive">Needs Expressive design</string>
+  <item type="id" name="btn_nggramNavRail" />
+  <string name="NggramNavRailNames">Names under the icons</string>
+  <string name="NggramNavRailNamesSub">On the navigation rail, where there is room for them</string>
+  <item type="id" name="btn_nggramNavRailNames" />
+</resources>

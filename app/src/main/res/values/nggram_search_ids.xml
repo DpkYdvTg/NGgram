@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <!-- NGgram: the universal settings search (com.dpkydv.nggram.search) -->
+  <item type="id" name="controller_nggramUniversalSearch" />
+  <!-- The search pill at the top of the main Settings list (Expressive design) -->
+  <item type="id" name="btn_nggramSettingsSearch" />
+  <!-- Rows of the classic search lists: a result or a recent search, a page to go to, Clear -->
+  <item type="id" name="btn_nggramSearchResult" />
+  <item type="id" name="btn_nggramSearchPage" />
+  <item type="id" name="btn_nggramSearchClearRecents" />
+</resources>

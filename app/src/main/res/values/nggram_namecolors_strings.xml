@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- NGgram: Name and profile color (Telegram Premium), see NameColorsPage -->
+<resources>
+  <string name="NggramNameColors">Name and profile color</string>
+  <string name="NggramNameColor">Name color</string>
+  <string name="NggramNameColorInfo">Your name, the quotes of replies to your messages and your link previews show this color, in every Telegram app.</string>
+  <string name="NggramProfileColor">Profile color</string>
+  <string name="NggramProfileColorInfo">The top of your profile shows this color in the official Telegram apps.</string>
+  <string name="NggramProfileColorNone">No color</string>
+  <string name="NggramColorNumber">Color %1$d</string>
+  <string name="NggramNameColorsApply">Apply</string>
+  <string name="NggramNameColorsSaved">Your colors are saved</string>
+  <string name="NggramNameColorsFailed">Your colors couldn\'t be saved. Try again later.</string>
+  <string name="NggramNameColorsPreviewReply">A reply to your message</string>
+  <string name="NggramNameColorsPreviewText">This is how your name looks</string>
+  <string name="NggramNameColorsPreviewOnline">online</string>
+</resources>

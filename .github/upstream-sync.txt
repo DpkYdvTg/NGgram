@@ -1,0 +1,59 @@
+# NGgram: the newest Telegram X and TDLib commits already reviewed (taken or deliberately skipped).
+# The weekly upstream check (.github/workflows/nggram-upstream-check.yml) reports what came after these.
+# After a sync, move each line to the newest commit that was reviewed, and commit this file.
+# 2026-11-19 sync (to df631baa): deferred for their own pass, they rework notification and call settings where
+# NGgram has its full-screen calls rows: 96e263b9 1fc38a27 a47a52b0 ea8e125b f0a3ec48 29ea20b2 a34b5027.
+# Left out on purpose: cf80f0ba (NGgram's spring progress), 1ca39678 (send-files rewrite; NGgram's own refusal handling),
+# e1d2ca92 (fingerprint on Android 6-9; NGgram needs 13+), bb5760d2 (CI keeps the named mapping copy), d19b68f0 (tests).
+# 1d007c42 taken only for its Icons bitmap helper.
+# 2026-11-24 sync (to 54884b05): all taken except 54884b05 (version bump), 2dcda9b6 (OSS scanner config);
+# 32eb5eca was already in (TDLib pin). fd6b0bc3 (tgcalls 8581bce) undone: its AndroidContext needs Telegram's VideoCapturerDevice, NGgram's video calls use VideoCameraCapturer. 13b7bc1c, 07b2faa4, a1ea4b1d adapted to NGgram's own navigation and bar motion.
+# 2026-12-01 sync (to 7a93ec6e): all fixes taken. Left out: version bumps, baseline profiles, Gradle/AGP updates, native
+# build hardening (PAC/BTI, FFmpeg patches, openh264/webrtc/leveldb bumps, tlottie profiles, x86 builds, report details),
+# 87cbc61a (tab icons from bitmaps; NGgram draws its own folder icons there). TDLib fb93d53 taken (same API).
+# 2026-12-07 sync (to 65d87dec): all fixes taken, TDLib to d18edaa (64f80719, same API). Left out: version bumps,
+# baseline profiles, Gradle/Kotlin/KSP/plugin bumps, native library updates (WebRTC M159, FFmpeg, opus, libsrtp, tlottie
+# profiles, Opus DRED 29e30383 + 906cd3a9), AndroidX Biometric 1.4.0 (46ae2e95) and the fixes built on it (c407bc36,
+# e3a24bd6, 205eaaaf). 42b18d5b, 56688fdd (kept NGgram's chat list retries), d49d042d adapted.
+# 2026-12-14 sync (to ee82d33b, TDLib unchanged at 64f80719): all fixes and features taken (video decoders, web proxies,
+# local network proxies, code blocks with a language, passkey login, account fixes). Left out: ee82d33b (version bump),
+# native build tuning 62ba26aa, 3762a236 (opus), 62631fe1, a3af3845, a324f89f (compressed grammars), d5e0b4ba (OSS
+# scanner). Adapted: 701d3be9, 1fc33846, 9640d137 (NGgram's M3E sheets), 017dbc22, b60642d8, 2ba6ac18 (no supportsSdk),
+# d30dedf7 (NGgram's code block item kept beside Code), 7a50133c (NGgram's Save to Music), 92621667 + a2413c4c (passkey
+# link in NGgram's login header), 6816b543 (no test hooks).
+# 2026-12-21 sync (to ec7971cf): all fixes taken (web proxy isolation, call crashes on Xiaomi and with no hang-up action,
+# freezes on a busy phone / picking the call ringtone / the message field, ads of new kinds, login code autofill, Add
+# Account long press, push token type, hashtags in translations, transparent keyboard images as stickers), TDLib
+# b42589c4 (vkryl/td to 8a931e0b; NGgram's vkryl/td patch is now upstream, dropped). Left out: version bumps, baseline
+# profile, Gradle/KSP/JGit/Error Prone/FCM/Play Integrity/ZXing/AndroidX bumps, Play Billing (removed from NGgram),
+# native updates (tgcalls eee7f4c, FFmpeg c00b149 and the GIF decoder fixes built on it 669f86a5 fdfaced4 2903fd49
+# b0c4d1b8, opus, swscale, nasm x86, 93c96add), 477a18f8 (keyboard GIFs need FFmpeg encoders; NGgram has its own GIF to
+# sticker), bdc64dca (legacy FCM build flavor), ebece7a5 (needs Opus DRED, skipped before), 2f7a30ce (OSS scanner).
+# Adapted: da1dc43c + 3d18d9b5 (NGgram's video answer and call icons), f9bcb6cc + 9ec12521 (NGgram's drawer rows, tester
+# level), cc60740f (NGgram's per-service translation cache), b7d3f2a0, c4bb4f35, 3a2be5cd.
+telegram-x ec7971cf821afc81822eb6e1bfb8d2e668f44e8a
+tdlib 2b4f90ae6181d8742923fe9a4fc15ad6888af81b
+# Other clients to take ideas from: their newest release already reviewed. The weekly check lists releases after these.
+# AyuGram's Android app is closed source; its Desktop app carries the same features.
+fork AyuGram/AyuGramDesktop v7.2.9
+fork exteraSquad/exteraGram v13.2.2
+fork exteraless/exteraless ci-13ffa83
+fork NextAlone/Nagram dev-1267-d9079a6
+fork risin42/NagramX 1260
+# Added 2026-12-25 (owner: look through all other clients every week). The markers are the last releases before December.
+fork telegramdesktop/tdesktop v7.4.7
+fork TelegramMessenger/Unigram v13.3
+fork Ajaxy/telegram-tt air_v2.12.3
+fork Nekogram/Nekogram v13.2.2
+fork arsLan4k1390/Cherrygram 11.6.0
+fork OctoGramApp/OctoGram v3.6.0_3827
+fork forkgram/TelegramAndroid 13.3.1.0
+fork TDesktop-x64/tdesktop v1.2.13
+# Material 3 Expressive and Compose: the newest versions already gone through (what they add is in NGgram, or was left
+# out on purpose). When a newer one is out: read its release notes, raise gradle/libs.versions.toml, bring over what is new.
+maven androidx.compose.material3:material3 1.6.0-alpha03
+maven androidx.compose.ui:ui 1.14.0-alpha03
+maven androidx.compose.material3.adaptive:adaptive 1.4.0-alpha03
+maven androidx.graphics:graphics-shapes 1.1.0
+maven com.google.android.material:material 1.14.0
+code material-foundation/material-color-utilities java fac5217e

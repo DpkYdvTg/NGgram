@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- NGgram: creating checklists (Telegram Premium) -->
+<resources>
+  <item name="btn_nggramNewPoll" type="id"/>
+  <item name="btn_nggramNewChecklist" type="id"/>
+  <item name="btn_nggramChecklistOthersAdd" type="id"/>
+  <item name="btn_nggramChecklistOthersMark" type="id"/>
+  <item name="controller_nggramChecklist" type="id"/>
+  <string name="NggramChecklistNew">New checklist</string>
+  <string name="NggramChecklistTitle">Title</string>
+  <string name="NggramChecklistTitleEmpty">Name your checklist</string>
+  <string name="NggramChecklistTasks">Tasks</string>
+  <string name="NggramChecklistTaskNumber">Task %1$d</string>
+  <string name="NggramChecklistOthersAdd">Others can add tasks</string>
+  <string name="NggramChecklistOthersMark">Others can mark tasks as done</string>
+  <string name="NggramChecklistDiscardPrompt">Discard this checklist?</string>
+  <string name="NggramChecklistDiscard">Discard checklist</string>
+</resources>

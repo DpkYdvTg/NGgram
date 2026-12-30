@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <!-- NGgram: Archive pinned at the top or hidden (Settings > NGgram > Chat list), Telegram X's per account Hide from Chat List -->
+  <string name="NggramArchiveHeader">Archive</string>
+  <string name="NggramArchiveMode">Archive in the chat list</string>
+  <string name="NggramArchivePinned">Pinned at top</string>
+  <string name="NggramArchiveHidden">Hidden</string>
+  <string name="NggramArchiveHiddenValue">Hidden (pull down to show)</string>
+  <string name="NggramArchivePinnedSub">On this account: the first row of the chat list</string>
+  <string name="NggramArchiveHiddenSub">On this account: pull the chat list down to show it</string>
+  <string name="NggramArchiveModeInfo">Applies to this account. When hidden, pull the chat list down from the top and let go at Release for archive.</string>
+  <!-- NGgram: the hidden archive's pull, drawn over the archive row as it comes into sight (as in Telegram) -->
+  <string name="NggramArchivePullDown">Swipe down for archive</string>
+  <string name="NggramArchivePullRelease">Release for archive</string>
+  <!-- NGgram: settings search, the Archive row's extra words -->
+  <string name="NggramSearchKwArchivePull">hide archive|pin archive|hidden archive|pull down|swipe down|archived chats</string>
+</resources>

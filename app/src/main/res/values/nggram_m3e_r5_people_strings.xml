@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- NGgram M3E round 5: people, search and groups (Expressive design only) -->
+<resources>
+  <!-- Recent calls -->
+  <string name="NggramR5PeopleNoCalls">No recent calls</string>
+  <string name="NggramR5PeopleNoCallsHint">Calls you make and receive show up here.</string>
+  <string name="NggramR5PeopleStartCall">Start a call</string>
+
+  <!-- Search -->
+  <string name="NggramR5PeopleChatsAndContacts">Chats and contacts</string>
+  <string name="NggramR5PeopleGlobalSearch">Global search</string>
+  <string name="NggramR5PeopleNothingFoundHint">Try a different name, username or word.</string>
+
+  <!-- Join sheet -->
+  <string name="NggramR5PeopleJoinGroup">Join group</string>
+  <string name="NggramR5PeopleJoinChannel">Join channel</string>
+
+  <!-- Contacts -->
+  <string name="NggramR5PeopleNoContacts">No contacts</string>
+  <string name="NggramR5PeopleNoContactsHint">Contacts who use Telegram show up here.</string>
+  <!-- Sticker packs: the outlined button of an added pack -->
+  <string name="NggramR5PeopleAdded">Added</string>
+</resources>

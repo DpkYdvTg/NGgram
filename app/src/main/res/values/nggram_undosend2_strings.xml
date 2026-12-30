@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <!-- NGgram: Undo send, waiting messages in the chat (com.dpkydv.nggram.chats.NggramUndoSendBubbles) and only the newest waiting -->
+  <item type="id" name="btn_nggramUndoSendBubbles" />
+  <item type="id" name="btn_nggramUndoSendNewest" />
+  <!-- The menu of a faded bubble -->
+  <item type="id" name="btn_nggramUndoSendBubbleUndo" />
+  <item type="id" name="btn_nggramUndoSendBubbleNow" />
+
+  <string name="NggramUndoSendBubbles">Show waiting messages in the chat</string>
+  <string name="NggramUndoSendBubblesSub">Faded until sent, except video messages. Tap one to undo it or send it now</string>
+  <string name="NggramUndoSendNewest">Only the newest waits</string>
+  <string name="NggramUndoSendNewestSub">A new message sends the one before it right away</string>
+</resources>

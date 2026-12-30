@@ -1,0 +1,65 @@
+/*
+ * This file is a part of NGgram, a fork of NGgram and Telegram X
+ *
+ * This program is free software: you can redistribute it and/or modify
+ * it under the terms of the GNU General Public License as published by
+ * the Free Software Foundation, either version 3 of the License, or
+ * (at your option) any later version.
+ *
+ * You should have received a copy of the GNU General Public License
+ * along with this program. If not, see <https://www.gnu.org/licenses/>.
+ */
+package com.dpkydv.nggram.appearance;
+
+import android.graphics.Canvas;
+import android.graphics.LinearGradient;
+import android.graphics.Paint;
+import android.graphics.Path;
+import android.graphics.RectF;
+import android.graphics.Shader;
+
+import androidx.annotation.NonNull;
+
+import org.thunderdog.challegram.tool.Screen;
+
+/**
+ * The edge of a frosted bar: a thin light line that is bright along the top and fades out towards the bottom, the way
+ * light catches the rim of a pane of glass. Drawn over the blur and the coat.
+ */
+final class NggramGlassRim {
+  private NggramGlassRim () { }
+
+  private static final Paint rim = new Paint(Paint.ANTI_ALIAS_FLAG);
+  private static LinearGradient gradient;
+  private static float gradientTop = Float.NaN, gradientBottom = Float.NaN;
+  private static int gradientTopColor;
+
+  static {
+    rim.setStyle(Paint.Style.STROKE);
+  }
+
+  /** {@code strength} 0..1: how much of the rim is there (the bar fading in, or turning solid). */
+  static void draw (@NonNull Canvas c, @NonNull Path shape, @NonNull RectF bounds, boolean dark, float strength) {
+    if (strength <= 0f || bounds.height() <= 0f) {
+      return;
+    }
+    final int top = ((int) ((dark ? 0x52 : 0x99) * strength) << 24) | 0xffffff;
+    if (gradient == null || gradientTop != bounds.top || gradientBottom != bounds.bottom || gradientTopColor != top) {
+      final float mid = bounds.top + Math.min(bounds.height() * .5f, Screen.dp(18f));
+      gradient = new LinearGradient(0, bounds.top, 0, bounds.bottom,
+        new int[] {top, top & 0x40ffffff, 0x00ffffff},
+        new float[] {0f, (mid - bounds.top) / bounds.height(), 1f},
+        Shader.TileMode.CLAMP);
+      gradientTop = bounds.top;
+      gradientBottom = bounds.bottom;
+      gradientTopColor = top;
+    }
+    final float width = Math.max(1f, Screen.dp(1f));
+    rim.setStrokeWidth(width * 2f); // half of it is cut away by the shape
+    rim.setShader(gradient);
+    final int save = c.save();
+    c.clipPath(shape);
+    c.drawPath(shape, rim);
+    c.restoreToCount(save);
+  }
+}

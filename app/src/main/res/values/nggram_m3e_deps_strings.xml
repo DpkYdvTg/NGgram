@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <!-- NGgram: settings that depend on other settings (NggramSettingDeps): the reason under a greyed row -->
+  <string name="NggramThemesExpressive">Material You colors with Expressive design</string>
+  <string name="NggramMaterialYouExpressive">Always on with Expressive design</string>
+  <string name="NggramAutoNightMode">Night mode</string>
+  <string name="NggramNeedsTwoPane">Needs two-pane layout</string>
+  <string name="NggramPaneResizableEven">Off while Split evenly is on</string>
+  <string name="NggramPaneInfoEven">Split evenly gives the chat list and the chat half the screen each. Turn it off to set their widths with the handle on the line between them.</string>
+  <string name="NggramAllChatsLabelNoTabs">Folder tabs are hidden</string>
+  <string name="NggramAllChatsLabelIcons">Folder tabs show icons only</string>
+  <string name="NggramConnectionStatusExpressive">Expressive design shows the status in the app</string>
+  <string name="NggramTapToRecordNoButton">The voice and video button is hidden</string>
+  <string name="NggramNeedsAiTools">Needs Telegram AI tools</string>
+  <string name="NggramNeedsSaveEdits">Needs Save edit history</string>
+  <string name="NggramNeedsGhostDontRead">Needs Hide read status</string>
+  <string name="NggramNeedsGhostOffline">Needs Hide online status</string>
+  <string name="NggramGhostAskStoriesOff">Off while Don\'t mark stories as seen is on</string>
+  <string name="NggramGhostTypingForStickersOff">Off while Hide typing is on</string>
+  <string name="NggramDoubleTapReactionOff">Pick React for a double tap first</string>
+  <string name="NggramAccountSwipeOff">Needs your photo: Your profile is off</string>
+  <string name="NggramGhostSilentOff">Needs a ghost mode option above</string>
+  <string name="NggramNeedsSaveDeleted">Needs Save deleted messages</string>
+  <string name="NggramTrFallbackTelegram">Telegram is already the service</string>
+  <string name="NggramProxyRulesNoProxy">No proxy is set up yet. These rules apply once you add one above.</string>
+</resources>

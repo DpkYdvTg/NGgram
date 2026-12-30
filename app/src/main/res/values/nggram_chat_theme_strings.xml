@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- NGgram: chat themes (Telegram), for both people in a private chat -->
+<resources>
+  <item name="btn_nggramChatTheme" type="id"/>
+  <string name="NggramChatTheme">Chat theme</string>
+  <string name="NggramChatThemeInfo">Both of you will see the theme in this chat.</string>
+  <string name="NggramChatThemeOff">No theme</string>
+  <string name="NggramChatThemeGifts">From your gifts</string>
+  <string name="NggramChatThemeNone">No chat themes are available right now.</string>
+  <string name="NggramChatThemeFailed">Couldn\'t change the chat theme.</string>
+</resources>

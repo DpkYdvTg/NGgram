@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- NGgram: photos and videos that wait in the message box with its text, see NggramPicturesBar -->
+<resources>
+  <string name="NggramPicturesAdd">Add to message</string>
+  <string name="NggramPicturesMore">Add more photos or videos</string>
+  <string name="NggramPicturesPhoto">Photo %1$s of %2$s. Tap to edit it, hold to move it.</string>
+  <string name="NggramPicturesVideo">Video %1$s of %2$s. Tap to edit it, hold to move it.</string>
+</resources>

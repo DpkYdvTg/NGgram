@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- NGgram: the user's own topics layout for a forum (NggramForums.promptTopicsView) -->
+<resources>
+  <item name="btn_nggramTopicsView" type="id" />
+  <item name="btn_nggramTopicsViewGroup" type="id" />
+  <item name="btn_nggramTopicsViewTabs" type="id" />
+  <item name="btn_nggramTopicsViewList" type="id" />
+  <item name="nggram_tag_rail_inset" type="id" />
+  <item name="btn_nggramTopicsLayout" type="id" />
+  <item type="id" name="menu_nggramTopicsSelected" />
+  <item type="id" name="btn_nggramTopicSelect" />
+</resources>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths>
+  <files-path name="logs" path="logs/" />
+  <files-path name="vcf" path="vcf/" />
+  <files-path name="media" path="media/" />
+  <external-path name="files" path="." />
+  <external-path name="miui" path="MIUI/ringtone/" />
+  <files-path name="ringtones" path="ringtones/" />
+  <!-- NGgram: media of deleted messages, opened from the history viewer -->
+  <files-path name="nggram_deleted_media" path="nggram_deleted_media/" />
+  <!-- NGgram: QR login code, shared from the QR login screen -->
+  <files-path name="nggram_qr" path="nggram_qr/" />
+  <!-- NGgram: the log file made by Share logs (NggramLogs), handed to the share sheet -->
+  <files-path name="nggram_logs_share" path="nggram_logs_share/" />
+  <!-- NGgram: the settings backup file made by Export settings (NggramBackupFile), handed to the share sheet -->
+  <files-path name="nggram_backup" path="nggram_backup/" />
+  <!-- NGgram: messages as an image (NggramMessagesImage), handed to the share sheet -->
+  <files-path name="nggram_msg_image" path="nggram_msg_image/" />
+  <!-- NGgram: a frame of a video or GIF (NggramVideoFrame), on the clipboard -->
+  <files-path name="nggram_frame" path="nggram_frame/" />
+
+</paths>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <!-- Several sticker or emoji packs at once -->
+  <item type="id" name="controller_nggramPacksSelect" />
+  <item type="id" name="menu_nggramPacks" />
+  <item type="id" name="menu_nggramPacksSelect" />
+  <item type="id" name="menu_btn_nggramPacksSelect" />
+  <item type="id" name="btn_nggramPacksShare" />
+  <item type="id" name="btn_nggramPacksArchive" />
+  <item type="id" name="btn_nggramPacksDelete" />
+  <item type="id" name="btn_nggramPacksZip" />
+  <item type="id" name="btn_nggramPacksAll" />
+  <!-- Stickers without their pack -->
+  <item type="id" name="btn_nggramStickerNoPack" />
+  <!-- A proxy link's sheet: does this proxy work? -->
+  <item type="id" name="btn_nggramProxyCheck" />
+</resources>

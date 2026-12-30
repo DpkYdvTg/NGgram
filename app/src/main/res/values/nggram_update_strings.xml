@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <!-- NGgram update screen ("Software update", com.dpkydv.nggram.update.NggramUpdateScreen): the update prompt, What's new and the install, in one card -->
+
+  <!-- Ids -->
+  <item name="btn_nggramUpdatePreview" type="id" />
+  <item name="btn_nggramWelcomePreview" type="id" />
+  <item name="btn_nggramHolidayPreview" type="id" />
+
+  <!-- Title and version -->
+  <string name="NggramUpdTitle">Software update</string>
+  <string name="NggramUpdAvailable">NGgram %1$s is available.</string>
+  <string name="NggramUpdReady">NGgram %1$s is ready to install.</string>
+  <string name="NggramUpdSizeKind">%1$s · %2$s</string>
+
+  <!-- What's new -->
+  <string name="NggramUpdWhatsNew">What’s new</string>
+  <string name="NggramUpdSeeAll">See all changes (%1$s)</string>
+  <string name="NggramUpdSource">Source code</string>
+  <string name="NggramUpdSupport">Support</string>
+  <string name="NggramUpdSeeLess">Show less</string>
+  <!-- A section's count badge, for TalkBack ("New, 6 changes") -->
+  <string name="NggramUpdChangesOne">%1$s change</string>
+  <string name="NggramUpdChangesMany">%1$s changes</string>
+
+  <!-- Actions -->
+  <string name="NggramUpdInstallNow">Install now</string>
+  <string name="NggramUpdLater">Later</string>
+  <string name="NggramUpdDownloadAgain">Download again</string>
+  <string name="NggramUpdDownloading">Downloading…</string>
+  <string name="NggramUpdStarting">Starting the download…</string>
+  <string name="NggramUpdDownloadedOf">%1$s of %2$s</string>
+  <string name="NggramUpdPercent">%1$d%%</string>
+  <string name="NggramUpdPercentDownloaded">%1$d%% downloaded</string>
+  <string name="NggramUpdBackground">Continue in background</string>
+  <string name="NggramUpdCancel">Cancel</string>
+  <string name="NggramUpdChecking">Checking the file…</string>
+  <string name="NggramUpdCheckingInfo">It installs only if its SHA-256 matches the post.</string>
+
+  <!-- Errors -->
+  <string name="NggramUpdBadFile">The file didn’t match its SHA-256 and was deleted.</string>
+  <string name="NggramUpdStopped">The download stopped. Try again.</string>
+  <string name="NggramUpdCanceled">Download canceled.</string>
+  <string name="NggramUpdNotStarted">The download didn’t start. Check your connection and try again.</string>
+
+  <!-- Welcome after an update ("What's new in NGgram <version>"): the same card, once per version, with the highlights
+       (com.dpkydv.nggram.update.NggramWelcome) -->
+  <string name="NggramWelcomeTitle">Welcome to NGgram %1$s</string>
+  <!-- The four highlights built into the app (NggramWelcome.BUILT_IN) -->
+  <string name="NggramWelcomeIntro">The biggest new things. Try one now.</string>
+  <!-- A later version's welcome: the highlights and notes of its post -->
+  <string name="NggramWelcomeIntroNotes">Here’s what’s new in this version.</string>
+  <string name="NggramWelcomeTryIt">Try it</string>
+  <string name="NggramWelcomeGotIt">Got it</string>
+  <!-- One line per highlight (the names are the features' own: Activity, Undo send, Check In, Later) -->
+  <string name="NggramWelcomeActivityInfo">Every mention of you and every reply and reaction to your messages, from all your chats, in one place.</string>
+  <string name="NggramWelcomeUndoSendInfo">A message waits a few seconds after Send, so you can take it back before anyone gets it. Pick a delay to turn it on.</string>
+  <string name="NggramWelcomeCheckInInfo">From a chat’s ⋮ menu, say when you’ll be back. If you don’t tap I’m safe in time, Telegram sends them an alert, even if your phone is off.</string>
+  <string name="NggramWelcomeLaterInfo">Snooze a chat until a time or until they reply, and get reminded about any message.</string>
+
+  <!-- Preview (Settings, tap the version, Application Logs, Testing Utilities) -->
+  <string name="NggramUpdPreview">Preview update screen</string>
+  <string name="NggramWelcomePreview">Preview welcome screen</string>
+  <string name="NggramUpdPreviewTag">Preview</string>
+  <string name="NggramUpdLooking">Looking for the newest post…</string>
+  <string name="NggramUpdPreviewDone">Preview: nothing was installed</string>
+  <string name="NggramUpdPreviewSample">🌟 Highlights\n• Activity: every mention of you and every reply and reaction to your messages, in one place\n• Undo send: a message waits a few seconds after Send, so you can take it back\n• Check In (a chat’s ⋮ menu): if you don’t tap I’m safe in time, Telegram sends them an alert\n• Later: snooze a chat until a time or until they reply\n\n✨ New\n• Software update (Settings → NGgram → Updates): the notes, the download and the install in one card\n• Popup menu (Message menu → Popup menu, off by default): a long press opens a menu right next to the message\n• A bot’s profile → Add to group or channel: add it to several chats at once, as admin\n• Camera X (Testing Utilities, off by default): lens buttons, Night, Portrait and HDR\n\n🛠️ Improved\n• Chats slide open more smoothly\n\n🐞 Fixed\n• Settings pages could crash while scrolling fast\n\nBased on Telegram X 0.29.1.1818. A sample: no post was found.</string>
+  <item name="btn_nggramAppUpdates" type="id" />
+  <string name="NggramUpdAppUpdates">App updates</string>
+  <string name="NggramUpdStatusUpToDate">Up to date · %1$s</string>
+  <string name="NggramUpdStatusChecking">Checking for updates…</string>
+  <string name="NggramUpdStatusAvailable">Update available: %1$s</string>
+  <string name="NggramUpdStatusDownloading">Downloading %1$s…</string>
+  <string name="NggramUpdStatusReady">Ready to install: %1$s</string>
+  <string name="NggramUpdUpToDateTitle">You’re up to date</string>
+  <string name="NggramUpdUpToDateStable">No newer Stable release than NGgram %1$s.</string>
+  <string name="NggramUpdUpToDateCi">No newer CI build than NGgram %1$s.</string>
+  <string name="NggramUpdUpToDateTest">No newer test build than NGgram %1$s.</string>
+  <string name="NggramUpdUpToDateOff">Update checks are off. NGgram %1$s is installed.</string>
+  <string name="NggramUpdWhatsInIt">Here’s what’s in it.</string>
+  <string name="NggramUpdCheckFailedTitle">Couldn’t check for updates</string>
+  <string name="NggramUpdNoConnection">No connection. Check your internet and try again.</string>
+  <string name="NggramUpdCheckFailedReason">Something went wrong (%1$s). Try again in a moment.</string>
+  <string name="NggramUpdDone">Done</string>
+  <string name="NggramUpdCheckAgain">Check again</string>
+  <string name="NggramUpdTryAgain">Try again</string>
+  <string name="NggramUpdSettings">Update settings</string>
+
+  <!-- The update installed by NGgram itself (com.dpkydv.nggram.update.NggramSelfInstaller, Android 14+): NGgram closes as
+       it updates, and the system shows no "App installed / Open" after it -->
+  <string name="NggramUpdSelfChannel">NGgram updates</string>
+  <string name="NggramUpdSelfCloses">NGgram will close to finish updating.</string>
+  <string name="NggramUpdSelfConfirmTitle">Tap to finish updating NGgram</string>
+  <string name="NggramUpdSelfConfirmText">Android asks you to confirm the update.</string>
+  <string name="NggramUpdSelfInstallingTitle">Updating NGgram…</string>
+  <string name="NggramUpdSelfInstallingText">NGgram closes while it installs and lets you know when it\'s done.</string>
+  <string name="NggramUpdSelfDoneTitle">NGgram updated to %1$s</string>
+  <string name="NggramUpdSelfDoneText">Tap to open</string>
+</resources>

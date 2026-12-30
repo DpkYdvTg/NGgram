@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <!-- NGgram: one list of every draft and scheduled message (com.dpkydv.nggram.chats.NggramDraftsController) -->
+
+  <!-- Ids -->
+  <item name="btn_nggramDrafts" type="id" />
+  <item name="btn_nggramDraftsItem" type="id" />
+  <item name="btn_nggramDraftsOpen" type="id" />
+  <item name="btn_nggramDraftsSendNow" type="id" />
+  <item name="btn_nggramDraftsTime" type="id" />
+  <item name="btn_nggramDraftsDelete" type="id" />
+  <item name="btn_nggramDraftsDeleteAll" type="id" />
+  <item name="controller_nggramDrafts" type="id" />
+  <item name="menu_nggramDrafts" type="id" />
+
+  <!-- The side menu's item and the page -->
+  <string name="NggramDrafts">Drafts and scheduled</string>
+  <string name="NggramDraftsScheduled">Scheduled</string>
+  <string name="NggramDraftsHeader">Drafts</string>
+  <string name="NggramDraftsLooking">Looking through your chats…</string>
+  <string name="NggramDraftsEmpty">No drafts or scheduled messages</string>
+  <string name="NggramDraftsEmptyHint">Messages you started but didn\'t send, and messages waiting for their time, show here from every chat.</string>
+  <string name="NggramDraftsVoice">Voice message</string>
+  <string name="NggramDraftsVideo">Video message</string>
+  <!-- An album waiting to be sent: how many are in it -->
+  <string name="NggramDraftsAlbum">Album of %1$d</string>
+  <string name="NggramDraftsOnline">When online</string>
+  <string name="NggramDraftsProcessing">When ready</string>
+
+  <!-- Long press -->
+  <string name="NggramDraftsOpen">Open chat</string>
+  <string name="NggramDraftsSendNow">Send now</string>
+  <string name="NggramDraftsChangeTime">Change time</string>
+  <string name="NggramDraftsDeleteScheduled">Delete message</string>
+  <string name="NggramDraftsDeleteScheduledConfirm">Delete this message? It won\'t be sent.</string>
+  <string name="NggramDraftsDeleteDraft">Delete draft</string>
+  <string name="NggramDraftsDeleteDraftConfirm">Delete this draft?</string>
+  <string name="NggramDraftsDeleted">Draft deleted</string>
+
+  <!-- ⋮ -->
+  <string name="NggramDraftsDeleteAll">Delete all drafts</string>
+  <string name="NggramDraftsDeleteAllConfirm">Delete every draft in this list? Scheduled messages stay.</string>
+</resources>

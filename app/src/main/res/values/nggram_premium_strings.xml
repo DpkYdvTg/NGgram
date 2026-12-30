@@ -1,0 +1,154 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <!-- NGgram: Telegram Premium page (NGgram main page → Telegram Premium) -->
+  <item name="btn_nggramPremium" type="id"/>
+  <string name="NggramPremium">Telegram Premium</string>
+  <string name="NggramPremiumSummaryActive">Active: your Premium features in one place</string>
+  <string name="NggramPremiumSummaryInactive">What Premium adds, and where it is in NGgram</string>
+  <string name="NggramPremiumActive">Active</string>
+  <string name="NggramPremiumInactive">Not subscribed</string>
+  <string name="NggramPremiumInactiveInfo">Subscribe in the official Telegram app. Everything here works in NGgram as soon as Premium is active.</string>
+  <string name="NggramPremiumNeeds">Needs Telegram Premium</string>
+  <string name="NggramPremiumRedeem">Redeem a gift code</string>
+  <string name="NggramPremiumRedeemInfo">Shows what the code gives, then Apply</string>
+  <string name="NggramPremiumRedeemHint">Gift code</string>
+  <string name="NggramPremiumRedeemCheck">Check</string>
+  <string name="NggramPremiumRedeemInvalid">This gift code isn\'t valid</string>
+
+  <string name="NggramPremiumPrivacy">Privacy</string>
+  <string name="NggramPremiumWhoCanMessage">Who can message you</string>
+  <string name="NggramPremiumMessageEverybody">Everybody</string>
+  <string name="NggramPremiumMessageContacts">Contacts and Premium users</string>
+  <string name="NggramPremiumMessagePaid">Paid: %1$s</string>
+  <string name="NggramPremiumReadTime">Last seen and read time</string>
+  <string name="NggramPremiumReadTimeShown">Your read time is shown</string>
+  <string name="NggramPremiumReadTimeHidden">Your read time is hidden</string>
+  <string name="NggramPremiumVoice">Voice and video messages</string>
+  <string name="NggramPremiumVoiceInfo">Who can send them to you</string>
+  <string name="NggramPremiumArchive">New chats from non-contacts</string>
+  <string name="NggramPremiumArchiveOn">Archived and muted</string>
+  <string name="NggramPremiumArchiveOff">Stay in your chat list</string>
+  <string name="NggramPremiumNoAds">No ads</string>
+  <string name="NggramPremiumNoAdsInfo">Turns sponsored messages off for this account on every device (NGgram hides them here anyway)</string>
+
+  <string name="NggramPremiumProfile">Profile</string>
+  <string name="NggramPremiumEmojiStatus">Emoji status</string>
+  <string name="NggramPremiumEmojiStatusSet">Set</string>
+  <string name="NggramPremiumEmojiStatusUntil">Set, until %1$s</string>
+  <string name="NggramPremiumEmojiStatusNone">None</string>
+
+  <string name="NggramPremiumChats">Chats</string>
+  <string name="NggramPremiumFolderTags">Folder tags</string>
+  <string name="NggramPremiumFolderTagsInfo">Each chat\'s folders as colored tags in the chat list</string>
+  <string name="NggramPremiumFolders">Chat folders</string>
+  <string name="NggramPremiumFoldersInfo">More folders, a tag color for each, and All Chats in any place</string>
+  <string name="NggramPremiumSavedTags">Saved Messages tags</string>
+  <string name="NggramPremiumSavedTagsInfo">Tag saved messages with reactions, then filter by tag</string>
+  <string name="NggramPremiumTranslation">Translation</string>
+  <string name="NggramPremiumTranslationInfo">Translate whole chats as you read</string>
+
+  <string name="NggramPremiumLimits">Your limits</string>
+  <string name="NggramPremiumLimitYours">%1$s (free: %2$s)</string>
+  <string name="NggramPremiumLimitFree">%1$s (Premium: %2$s)</string>
+  <string name="NggramPremiumLimitsInfo">Telegram raises these by itself for Premium accounts.</string>
+
+  <string name="NggramPremiumIncluded">What Premium includes</string>
+  <string name="NggramPremiumIncludedInfo">Where each feature is in NGgram. \"Official apps for now\": NGgram doesn\'t have it yet.</string>
+  <string name="NggramPremiumOfficialOnly">Official apps for now</string>
+
+  <!-- Premium limit types (PremiumLimitType*) -->
+  <string name="NggramPremiumLimitSupergroupCount">Groups and channels you can join</string>
+  <string name="NggramPremiumLimitPinnedChatCount">Pinned chats</string>
+  <string name="NggramPremiumLimitCreatedPublicChatCount">Public links you own</string>
+  <string name="NggramPremiumLimitSavedAnimationCount">Saved GIFs</string>
+  <string name="NggramPremiumLimitFavoriteStickerCount">Favorite stickers</string>
+  <string name="NggramPremiumLimitChatFolderCount">Chat folders</string>
+  <string name="NggramPremiumLimitChatFolderChosenChatCount">Chats in a folder</string>
+  <string name="NggramPremiumLimitPinnedArchivedChatCount">Pinned chats in Archive</string>
+  <string name="NggramPremiumLimitPinnedSavedMessagesTopicCount">Pinned chats in Saved Messages</string>
+  <string name="NggramPremiumLimitMessageTextLength">Message length</string>
+  <string name="NggramPremiumLimitCaptionLength">Caption length</string>
+  <string name="NggramPremiumLimitBioLength">Bio length</string>
+  <string name="NggramPremiumLimitChatFolderInviteLinkCount">Invite links of a folder</string>
+  <string name="NggramPremiumLimitShareableChatFolderCount">Shared folders</string>
+  <string name="NggramPremiumLimitActiveStoryCount">Active stories</string>
+  <string name="NggramPremiumLimitWeeklyPostedStoryCount">Stories a week</string>
+  <string name="NggramPremiumLimitMonthlyPostedStoryCount">Stories a month</string>
+  <string name="NggramPremiumLimitStoryCaptionLength">Story caption length</string>
+  <string name="NggramPremiumLimitStorySuggestedReactionAreaCount">Reactions on a story</string>
+  <string name="NggramPremiumLimitSimilarChatCount">Similar channels shown</string>
+  <string name="NggramPremiumLimitOwnedBotCount">Bots you own</string>
+  <string name="NggramPremiumLimitCustomTextCompositionStyleCount">Your AI writing styles</string>
+
+  <!-- Premium features (PremiumFeature*): the name, and where it is in NGgram -->
+  <string name="NggramPremiumFeatureIncreasedLimits">Doubled limits</string>
+  <string name="NggramPremiumFeatureIncreasedLimitsWhere">Your limits, above</string>
+  <string name="NggramPremiumFeatureIncreasedUploadFileSize">4 GB uploads</string>
+  <string name="NggramPremiumFeatureIncreasedUploadFileSizeWhere">Works by itself</string>
+  <string name="NggramPremiumFeatureImprovedDownloadSpeed">Faster downloads</string>
+  <string name="NggramPremiumFeatureImprovedDownloadSpeedWhere">Works by itself</string>
+  <string name="NggramPremiumFeatureVoiceRecognition">Voice-to-text</string>
+  <string name="NggramPremiumFeatureVoiceRecognitionWhere">The →A button on a voice message (or long-press a video message → Transcribe)</string>
+  <string name="NggramPremiumFeatureDisabledAds">No ads</string>
+  <string name="NggramPremiumFeatureDisabledAdsWhere">No ads, above</string>
+  <string name="NggramPremiumFeatureUniqueReactions">More reactions</string>
+  <string name="NggramPremiumFeatureUniqueReactionsWhere">Long-press a message</string>
+  <string name="NggramPremiumFeatureUniqueStickers">Premium stickers</string>
+  <string name="NggramPremiumFeatureUniqueStickersWhere">The sticker panel</string>
+  <string name="NggramPremiumFeatureCustomEmoji">Custom emoji</string>
+  <string name="NggramPremiumFeatureCustomEmojiWhere">The emoji panel</string>
+  <string name="NggramPremiumFeatureAdvancedChatManagement">Chat management</string>
+  <string name="NggramPremiumFeatureAdvancedChatManagementWhere">Chat folders and New chats from non-contacts, above</string>
+  <string name="NggramPremiumFeatureProfileBadge">Premium badge</string>
+  <string name="NggramPremiumFeatureProfileBadgeWhere">Next to your name, by itself</string>
+  <string name="NggramPremiumFeatureEmojiStatus">Emoji status</string>
+  <string name="NggramPremiumFeatureEmojiStatusWhere">Emoji status, above</string>
+  <string name="NggramPremiumFeatureAnimatedProfilePhoto">Video profile photos</string>
+  <string name="NggramPremiumFeatureAnimatedProfilePhotoWhere">Tap your photo in Settings → Use a video (or Use an emoji)</string>
+  <string name="NggramPremiumFeatureForumTopicIcon">Topic icons</string>
+  <string name="NggramPremiumFeatureForumTopicIconWhere">When you create or edit a topic</string>
+  <string name="NggramPremiumFeatureAppIcons">App icons</string>
+  <string name="NggramPremiumFeatureAppIconsWhere">NGgram\'s own icons are in Appearance, for everyone</string>
+  <string name="NggramPremiumFeatureRealTimeChatTranslation">Chat translation</string>
+  <string name="NggramPremiumFeatureRealTimeChatTranslationWhere">Translation, above</string>
+  <string name="NggramPremiumFeatureUpgradedStories">Upgraded stories</string>
+  <string name="NggramPremiumFeatureChatBoost">Boosts</string>
+  <string name="NggramPremiumFeatureChatBoostWhere">A channel\'s profile → Boost</string>
+  <string name="NggramPremiumFeatureAccentColor">Name and profile colors</string>
+  <string name="NggramPremiumFeatureAccentColorWhere">Name and profile color, above</string>
+  <string name="NggramPremiumFeatureBackgroundForBoth">Wallpapers for both sides</string>
+  <string name="NggramPremiumFeatureBackgroundForBothWhere">A person\'s profile → More → Set wallpaper → Set for me and them</string>
+  <string name="NggramPremiumFeatureSavedMessagesTags">Saved Messages tags</string>
+  <string name="NggramPremiumFeatureSavedMessagesTagsWhere">Saved Messages tags, above</string>
+  <string name="NggramPremiumFeatureMessagePrivacy">Message privacy</string>
+  <string name="NggramPremiumFeatureMessagePrivacyWhere">Who can message you, above</string>
+  <string name="NggramPremiumFeatureLastSeenTimes">Last seen times</string>
+  <string name="NggramPremiumFeatureLastSeenTimesWhere">Last seen and read time, above</string>
+  <string name="NggramPremiumFeatureBusiness">Telegram Business</string>
+  <string name="NggramPremiumFeatureBusinessWhere">Telegram Business, above</string>
+  <string name="NggramPremiumFeatureMessageEffects">Message effects</string>
+  <string name="NggramPremiumFeatureMessageEffectsWhere">In a private chat, long-press Send → Send with effect</string>
+  <string name="NggramPremiumFeatureChecklists">Checklists</string>
+  <string name="NggramPremiumFeatureChecklistsWhere">Attach → Poll → Checklist</string>
+  <string name="NggramPremiumFeaturePaidMessages">Paid messages</string>
+  <string name="NggramPremiumFeaturePaidMessagesWhere">Who can message you → Charge for messages, above</string>
+  <string name="NggramPremiumFeatureProtectPrivateChatContent">Protected private chats</string>
+  <string name="NggramPremiumFeatureProtectPrivateChatContentWhere">A person\'s profile → More → Disable sharing</string>
+  <string name="NggramPremiumFeatureTextComposition">AI writing</string>
+  <string name="NggramPremiumFeatureTextCompositionWhere">Long-press Send → AI editor</string>
+  <string name="NggramPremiumFeatureRichMessages">Rich messages</string>
+  <string name="NggramPremiumGifts">Gifts</string>
+  <string name="NggramPremiumGiftButton">Show gift button</string>
+  <string name="NggramPremiumGiftButtonInfo">A gift button in the message box of chats with you</string>
+  <string name="NggramGiftsAcceptUnlimited">Unlimited gifts</string>
+  <string name="NggramGiftsAcceptLimited">Limited-edition gifts</string>
+  <string name="NggramGiftsAcceptUpgraded">Unique gifts</string>
+  <string name="NggramGiftsAcceptChannels">Gifts from channels</string>
+  <string name="NggramGiftsAcceptPremium">Telegram Premium</string>
+  <string name="NggramPremiumGiftsInfo">Turn a kind off and people can\'t send it to you. Choosing which gifts you accept needs Telegram Premium.</string>
+  <string name="NggramPremiumBoosts">My boosts</string>
+  <string name="NggramPremiumBoostFree">Free boost</string>
+  <string name="NggramPremiumBoostUntil">Until %1$s</string>
+  <string name="NggramPremiumBoostMoveAt">can move at %1$s</string>
+  <string name="NggramPremiumBoostsInfo">Premium gives you boosts for channels and groups. Boost one from its profile; a boost can move to another chat once its wait is over.</string>
+</resources>

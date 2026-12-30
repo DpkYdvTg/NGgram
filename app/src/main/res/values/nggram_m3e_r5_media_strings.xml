@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <!-- NGgram M3E round 5, media and attach (com.dpkydv.nggram.appearance.NggramR5Media and the media screens) -->
+  <string name="NggramR5MediaShutter">Shutter</string>
+</resources>

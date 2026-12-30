@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <!-- Communities: adding and removing chats, requests, administrators, removed users -->
+  <string name="NggramCommunityAdd">Add to community</string>
+  <string name="NggramCommunityAddChat">Add chat to community</string>
+  <string name="NggramCommunityAddInfo">Add %1$s to %2$s? Its members will be able to find the other chats of the community. Who sees it can\'t be changed later.</string>
+  <string name="NggramCommunityAddRequestInfo">Ask to add %1$s to %2$s? The community\'s administrators decide. Who sees it can\'t be changed later.</string>
+  <string name="NggramCommunityAddListInfo">Groups and channels you own. Tap one to add it.</string>
+  <string name="NggramCommunityAddEmpty">You have no other groups or channels to add. You can add the ones you own.</string>
+  <string name="NggramCommunityAddToInfo">Which community should this chat be part of?</string>
+  <string name="NggramCommunitySendRequest">Send request</string>
+  <string name="NggramCommunityRequestSent">Request sent to the community\'s administrators</string>
+  <string name="NggramCommunityChatAdded">Added to the community</string>
+  <string name="NggramCommunityFull">This community has no room for more chats</string>
+
+  <string name="NggramCommunityVisibility">Who can see it in the community?</string>
+  <string name="NggramCommunityVisibleAll">Everyone in the community</string>
+  <string name="NggramCommunityVisibleHidden">Only its members and the administrators</string>
+
+  <string name="NggramCommunityNew">New community</string>
+  <string name="NggramCommunityCreate">Create</string>
+  <string name="NggramCommunityNone">Not in a community</string>
+  <string name="NggramCommunityChatInfo">A community puts related groups, channels and bots together, so members can find and join them all.</string>
+
+  <string name="NggramCommunityRemoveChat">Remove from community</string>
+  <string name="NggramCommunityRemoveConfirm">Remove %1$s from %2$s? The chat and its messages stay.</string>
+  <string name="NggramCommunityChatRemoved">Removed from the community</string>
+
+  <string name="NggramCommunityViewChats">Chats you can view</string>
+  <string name="NggramCommunityJoinChats">Chats you can join</string>
+  <string name="NggramCommunityAskChats">Chats you can ask to join</string>
+  <string name="NggramCommunityViewGroup">View group</string>
+  <string name="NggramCommunityViewChannel">View channel</string>
+  <string name="NggramCommunityViewBot">View bot</string>
+  <string name="NggramCommunityViewProfile">View profile</string>
+
+  <string name="NggramCommunityRequestsCount">Pending requests (%1$s)</string>
+  <string name="NggramCommunityRequestsInfo">Chats that people want to add. Tap one to decide.</string>
+  <string name="NggramCommunityRequestsEmpty">No requests right now. When someone wants to add a chat, it shows up here.</string>
+  <string name="NggramCommunitySuggestedBy">Suggested by %1$s</string>
+  <string name="NggramCommunitySuggestedByHidden">Suggested by %1$s, hidden from members</string>
+  <string name="NggramCommunityDecline">Decline</string>
+  <string name="NggramCommunityDeclined">Request declined</string>
+  <string name="NggramCommunityAcceptAll">Add all</string>
+  <string name="NggramCommunityDeclineAll">Decline all</string>
+  <string name="NggramCommunityAcceptAllConfirm">Add all suggested chats to the community? Requests: %1$s</string>
+  <string name="NggramCommunityDeclineAllConfirm">Decline all requests? Requests: %1$s</string>
+
+  <string name="NggramCommunityOwner">Owner</string>
+  <string name="NggramCommunityAdmin">Administrator</string>
+  <string name="NggramCommunityAddAdmin">Add administrator</string>
+  <string name="NggramCommunityAdminsInfo">Administrators help to run the community. Tap one to see what they can do.</string>
+  <string name="NggramCommunityAdminRights">Administrator rights</string>
+  <string name="NggramCommunityRightsHeader">What can they do?</string>
+  <string name="NggramCommunityRightInfo">Change name and photo</string>
+  <string name="NggramCommunityRightChats">Add and remove chats</string>
+  <string name="NggramCommunityRightBan">Ban people</string>
+  <string name="NggramCommunityRightPromote">Add administrators</string>
+  <string name="NggramCommunityRightsInfo">You can only give rights you have yourself.</string>
+  <string name="NggramCommunityDemote">Remove as administrator</string>
+  <string name="NggramCommunityDemoteConfirm">Remove %1$s as administrator of %2$s?</string>
+
+  <string name="NggramCommunityBan">Ban from the community</string>
+  <string name="NggramCommunityBanInfo">Ban %1$s from %2$s? They are removed from all of its chats and can\'t come back.</string>
+  <string name="NggramCommunityBanOwnerInfo">Ban %1$s from %2$s? They are removed from all of its chats and can\'t come back. What they own leaves the community too: %3$s.</string>
+  <string name="NggramCommunityBanned">Banned from the community</string>
+  <string name="NggramCommunityUnban">Unban</string>
+  <string name="NggramCommunityUnbanned">No longer banned</string>
+  <string name="NggramCommunityRemovedBy">Removed by %1$s</string>
+  <string name="NggramCommunityRemovedInfo">They can\'t join any chat of the community. Tap one to unban them.</string>
+  <string name="NggramCommunityRemovedEmpty">Nobody is banned from this community.</string>
+
+  <!-- Service messages: %1$s the person, then the community -->
+  <string name="NggramCommunityActionAdded">%1$s added this chat to the %2$s community</string>
+  <string name="NggramCommunityActionAddedYou">You added this chat to the %1$s community</string>
+  <string name="NggramCommunityActionRemoved">%1$s removed this chat from the community</string>
+  <string name="NggramCommunityActionRemovedYou">You removed this chat from the community</string>
+</resources>

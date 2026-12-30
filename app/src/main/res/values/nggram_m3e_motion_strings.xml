@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <!-- NGgram: label of the extended compose FAB on the chat list (Expressive design) -->
+  <string name="NggramFabNewChat">New chat</string>
+</resources>

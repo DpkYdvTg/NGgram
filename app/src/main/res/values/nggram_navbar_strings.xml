@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- NGgram M3E: the floating navigation toolbar of narrow windows (NggramNavToolbar) and its page (Chat list > Navigation) -->
+<resources>
+  <!-- The profile: a tab label, the photo button's description and its long press -->
+  <string name="NggramNavProfileLabel">Profile</string>
+  <string name="NggramNavProfileA11y">Profile, %1$s</string>
+  <string name="NggramNavSwitchAccount">Switch account</string>
+  <!-- The bar folded into the tab you're on (While scrolling: Collapse): what a tap on it does, for TalkBack -->
+  <string name="NggramNavExpand">Expand navigation</string>
+  <!-- The accounts' sheet: the side menu's drag to reorder and its Log out, for when the side menu is hidden -->
+  <string name="NggramNavAccountsManage">Manage accounts</string>
+
+  <!-- Chat list > Navigation > Navigation bar -->
+  <string name="NggramNavBarSub">At the bottom on phones and the cover screen. Wide windows keep the navigation rail.</string>
+  <string name="NggramNavBarStyle">Bar colors</string>
+  <string name="NggramNavBarStyleStandard">Standard</string>
+  <string name="NggramNavBarStyleVibrant">Vibrant</string>
+  <string name="NggramNavGlide">Glide</string>
+  <string name="NggramNavGlideSub">The selected tab lights up in your accent color. Slide a finger along the bar and the pages move with it.</string>
+  <!-- What scrolling down a list does to the bar; one word each (a connected button group), the description follows the choice -->
+  <string name="NggramNavBarScroll">While scrolling</string>
+  <string name="NggramNavBarScrollHide">Hide</string>
+  <string name="NggramNavBarScrollShrink">Shrink</string>
+  <string name="NggramNavBarScrollCollapse">Collapse</string>
+  <string name="NggramNavBarScrollHideInfo">Scrolling down slides the bar away. Scrolling up brings it back.</string>
+  <string name="NggramNavBarScrollShrinkInfo">Scrolling down shrinks the bar to its icons, every tab still a tap away. Scrolling up brings the labels back.</string>
+  <string name="NggramNavBarScrollCollapseInfo">Scrolling down folds the bar into the tab you\'re on, at the edge of the screen. Tap it or scroll up to bring the bar back.</string>
+  <string name="NggramNavBarTabs">Tabs</string>
+  <string name="NggramNavBarMax">Up to 6 tabs</string>
+  <string name="NggramNavBarMin">At least 2 tabs</string>
+  <string name="NggramNavBarSavedSub">Opens the chat</string>
+  <string name="NggramNavBarInfo">Up to 6 tabs. Contacts, Settings and Profile stay on screen as tabs; Saved messages opens the chat. With the bar, folder tabs are at the top. Hold Settings in the bar to change it right there.</string>
+  <string name="NggramNavBarProfile">Your profile</string>
+  <string name="NggramNavBarProfileButton">Beside</string>
+  <string name="NggramNavBarProfileTab">In the bar</string>
+  <string name="NggramNavBarProfileOff">Off</string>
+  <string name="NggramNavBarProfileInfo">Your photo opens your profile. Long press it to switch accounts.</string>
+  <string name="NggramNavBarMadeRoom">%1$s was taken out to make room</string>
+  <!-- Where the chat list's compose button goes: Chat list > Navigation > New chat button (NggramSettingDeps.newChatButton) -->
+  <string name="NggramNavBarFab">New chat button</string>
+  <string name="NggramNavBarFabSide">At the side</string>
+  <string name="NggramNavBarFabSideSub">At the edge of the screen. It stays when the bar hides.</string>
+  <string name="NggramNavBarFabWithBar">With the navigation bar</string>
+  <string name="NggramNavBarFabWithBarSub">Lined up with the bar, and hides with it</string>
+  <!-- At the side without the navigation bar (the classic look, or the bar off) -->
+  <string name="NggramNewChatSideSub">At the edge of the screen</string>
+  <string name="NggramNavBarFabHidden">Hidden</string>
+  <string name="NggramNavBarFabHiddenSub">Start new chats from Contacts</string>
+  <!-- The side menu while the bar is shown; its items go to the chat list's ⋮ menu -->
+  <string name="NggramNavBarHideDrawer">Hide the side menu</string>
+  <string name="NggramNavBarHideDrawerSub">No menu button or edge swipe while the navigation bar is shown</string>
+  <string name="NggramNavBarHideDrawerInfo">What the side menu had is in the ⋮ menu at the top of the chat list, unless it is a tab. Long press your photo to switch accounts.</string>
+  <!-- The same, with Your profile off: no photo, the accounts are in the ⋮ menu -->
+  <string name="NggramNavBarHideDrawerInfoNoPhoto">What the side menu had is in the ⋮ menu at the top of the chat list, unless it is a tab. Switch account is there too.</string>
+  <string name="NggramNavBarReset">Reset to the default layout</string>
+  <!-- Chat list's row: the setting off, or the tabs and "+ your photo" -->
+  <string name="NggramNavBarOff">Off</string>
+  <string name="NggramNavBarWithPhoto">%1$s + your photo</string>
+
+  <item type="id" name="btn_nggramNavBarTab" />
+  <item type="id" name="btn_nggramNavBarProfile" />
+  <item type="id" name="btn_nggramNavBarStyle" />
+  <item type="id" name="btn_nggramNavGlide" />
+  <item type="id" name="btn_nggramNavBarScroll" />
+  <item type="id" name="btn_nggramNavBarReset" />
+  <item type="id" name="btn_nggramNavBarFab" />
+  <item type="id" name="btn_nggramNavBarHideDrawer" />
+  <!-- The chat list's ⋮ menu while the side menu is hidden: its own menu id and the Switch account entry -->
+  <item type="id" name="menu_nggramMainNoDrawer" />
+  <item type="id" name="btn_nggramNavSwitchAccount" />
+  <!-- Manage accounts: its entry, and an account's Move up and Move down -->
+  <item type="id" name="btn_nggramNavManageAccounts" />
+  <item type="id" name="btn_nggramNavAccountUp" />
+  <item type="id" name="btn_nggramNavAccountDown" />
+  <!-- Without Expressive design: the classic bar's page shows only its switch and its tabs -->
+  <string name="NggramNavBarClassicOn">On: the tabs you pick</string>
+  <string name="NggramNavBarClassicInfo">Pick 2 to 6 tabs and drag them into your order. Chats is always there. Hold Settings in the bar to arrange them right there.</string>
+  <!-- Holding Settings in the bar opens the bar's own menu (NggramNavBarMenu) -->
+  <item type="id" name="btn_nggramNavArrange" />
+  <item type="id" name="btn_nggramNavScrollHide" />
+  <item type="id" name="btn_nggramNavScrollShrink" />
+  <item type="id" name="btn_nggramNavScrollCollapse" />
+  <string name="NggramNavArrange">Arrange tabs</string>
+  <string name="NggramNavPhotoBeside">Photo beside the bar</string>
+  <string name="NggramNavGlideHold">Glide between tabs</string>
+  <string name="NggramNavVibrant">Vibrant colors</string>
+  <string name="NggramNavScrollHides">Hide while scrolling</string>
+  <string name="NggramNavScrollShrinks">Shrink while scrolling</string>
+  <string name="NggramNavScrollCollapses">Collapse while scrolling</string>
+  <string name="NggramNavBarSettings">More bar settings</string>
+  <string name="NggramNavArrangeEmpty">tap an eye to hide a tab</string>
+  <string name="NggramNavResetTabs">Reset the tabs</string>
+  <string name="NggramNavResetTabsAgain">Tap again to reset the tabs</string>
+</resources>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <!-- NGgram: Hide All chats -->
+  <item type="id" name="btn_nggramHideAllChats" />
+  <item type="id" name="btn_nggramShowAllChats" />
+</resources>

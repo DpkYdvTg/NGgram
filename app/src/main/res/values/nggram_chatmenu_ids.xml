@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- NGgram: the chat's ⋮ menu settings (com.dpkydv.nggram.chats.NggramChatMenu) -->
+<resources>
+  <item name="btn_nggramChatMenu" type="id" />
+  <item name="btn_nggramChatMenuMore" type="id" />
+  <item name="btn_nggramChatMenuItem" type="id" />
+  <item name="btn_nggramChatMenuIcons" type="id" />
+  <item name="btn_nggramMessageMenuIcons" type="id" />
+  <item name="btn_nggramMessageQuick" type="id" />
+  <item name="btn_nggramShortMenus" type="id" />
+  <item name="controller_nggramChatMenu" type="id" />
+  <item name="btn_nggramAddToHomeScreen" type="id" />
+  <item name="btn_nggramFullScreenCalls" type="id" />
+  <item name="btn_nggramFullScreenCallsAllow" type="id" />
+  <item name="btn_nggramListMenuItem" type="id" />
+  <item name="btn_nggramRowMenu" type="id" />
+  <item name="btn_nggramProfileMenu" type="id" />
+  <item name="controller_nggramRowMenu" type="id" />
+  <item name="controller_nggramProfileMenu" type="id" />
+  <item name="btn_nggramAttachTabs" type="id" />
+  <item name="controller_nggramAttachTabs" type="id" />
+  <item name="btn_nggramAttachBot" type="id" />
+  <item name="controller_nggramAttachPoll" type="id" />
+  <item name="nggram_frost_fade" type="id" />
+  <item name="nggram_frost_still" type="id" />
+  <item name="nggram_frost_sheet" type="id" />
+</resources>

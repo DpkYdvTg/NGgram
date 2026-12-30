@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <!-- NGgram: the photo editor's drawing tools, see com.dpkydv.nggram.editor.NggramPaintTools -->
+  <!-- Redo, next to Undo -->
+  <item type="id" name="paint_redo" />
+  <!-- The choices as a photo with a cut-out is sent, see com.dpkydv.nggram.editor.NggramCutoutExport -->
+  <item type="id" name="nggram_cutout_sticker" />
+  <item type="id" name="nggram_cutout_file" />
+  <item type="id" name="nggram_cutout_photo" />
+  <item type="id" name="nggram_cutout_save" />
+  <item type="id" name="nggram_cutout_pack" />
+</resources>

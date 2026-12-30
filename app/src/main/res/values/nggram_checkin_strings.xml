@@ -1,0 +1,169 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <!-- NGgram Check In: a scheduled Telegram message that goes to a chat unless you end the Check In in time -->
+
+  <!-- Ids -->
+  <item type="id" name="btn_nggramCheckIn" />
+  <item type="id" name="btn_nggramCheckInInfo" />
+  <item type="id" name="btn_nggramCheckInCustom" />
+  <item type="id" name="btn_nggramCheckInDebug2m" />
+  <item type="id" name="btn_nggramCheckIn15m" />
+  <item type="id" name="btn_nggramCheckIn30m" />
+  <item type="id" name="btn_nggramCheckIn1h" />
+  <item type="id" name="btn_nggramCheckIn2h" />
+  <item type="id" name="btn_nggramCheckIn4h" />
+  <item type="id" name="btn_nggramCheckIn8h" />
+  <item type="id" name="btn_nggramCheckInLocOpt" />
+  <item type="id" name="btn_nggramCheckInBatOpt" />
+  <item type="id" name="btn_nggramCheckInArriveOpt" />
+  <item type="id" name="btn_nggramCheckInSafe" />
+  <item type="id" name="btn_nggramCheckInAdd15" />
+  <item type="id" name="btn_nggramCheckInAdd60" />
+  <item type="id" name="btn_nggramCheckInCancel" />
+  <item type="id" name="btn_nggramCheckInKeep" />
+  <item type="id" name="btn_nggramCheckInClose" />
+  <item type="id" name="btn_nggramCheckInOpenChat" />
+  <item type="id" name="btn_nggramCheckInTimer" />
+  <item type="id" name="btn_nggramCheckInGrace" />
+  <item type="id" name="btn_nggramCheckInRadius" />
+  <item type="id" name="btn_nggramCheckInLocation" />
+  <item type="id" name="btn_nggramCheckInBattery" />
+  <item type="id" name="btn_nggramCheckInFollowUp" />
+
+  <!-- Chat menu -->
+  <string name="NggramCheckIn">Check In</string>
+  <string name="NggramCheckInManage">Manage Check In</string>
+
+  <!-- Before starting -->
+  <string name="NggramCheckInConflict">You already have a Check In with %1$s. End it before starting a new one.</string>
+  <string name="NggramCheckInOpenChat">Open chat</string>
+  <string name="NggramCheckInCantStart">Can\'t start Check In</string>
+  <string name="NggramCheckInPaid">Messages to %1$s cost Stars, so Check In can\'t schedule an alert.</string>
+  <string name="NggramCheckInRestricted">%1$s only accepts messages from contacts or Premium users.</string>
+  <string name="NggramCheckInDeletedAccount">This account was deleted.</string>
+  <string name="NggramCheckInExplainer">Let %1$s know you got where you were going. If you don\'t end Check In in time, Telegram sends them a message you schedule now, with your last known location and battery level, even if your phone is off or lost.\n\nYour location is kept in that scheduled message on Telegram\'s servers and refreshed about every 5 minutes; %1$s only sees it if the alert is sent. Your other devices show it under Scheduled messages. Whether %1$s hears it depends on their notification settings.\n\nCheck In is best effort and isn\'t an emergency service. If you\'re in danger, call your local emergency number.</string>
+  <string name="NggramCheckInNotNow">Not now</string>
+
+  <!-- Start sheet -->
+  <string name="NggramCheckInWith">Check In with %1$s</string>
+  <string name="NggramCheckInHeaderInfo">If you don\'t tap I\'m safe by then, %1$s gets an automatic message %2$s later with %3$s.</string>
+  <string name="NggramCheckInContentsBoth">your last known location and battery level</string>
+  <string name="NggramCheckInContentsLocation">your last known location</string>
+  <string name="NggramCheckInContentsBattery">your battery level</string>
+  <string name="NggramCheckInContentsNone">a note that you haven\'t checked in</string>
+  <string name="NggramCheckInGhostNote">Ghost mode: updating your alert may show you online.</string>
+  <string name="NggramCheckInNoNotifications">Notifications are off, so you won\'t be asked if you\'re OK.</string>
+  <string name="NggramCheckInBackByTime">Back by a time…</string>
+  <string name="NggramCheckInBackBy">Back by %1$s</string>
+  <string name="NggramCheckInDebug2m">2 minutes (debug)</string>
+  <string name="NggramCheckInIncludeLocation">Include my location</string>
+  <string name="NggramCheckInIncludeBattery">Include battery level</string>
+  <string name="NggramCheckInArriveOpt">End when I arrive at a place…</string>
+  <string name="NggramCheckInStart">Start</string>
+  <string name="NggramCheckInPickerTitle">Back by</string>
+  <string name="NggramCheckInMin15">Check In needs at least 15 minutes</string>
+
+  <!-- Starting -->
+  <string name="NggramCheckInLocationOff">Location is off for this Check In</string>
+  <string name="NggramCheckInArrivalNeedsLocation">Arrival needs location access</string>
+  <string name="NggramCheckInNoDestination">Start Check In without a destination?</string>
+  <string name="NggramCheckInPinnedPlace">the pinned place</string>
+  <string name="NggramCheckInUseLocation">Use this location</string>
+  <string name="NggramCheckInNeedsConnection">Check In needs a connection to schedule the alert.</string>
+  <string name="NggramCheckInSettingUp">Setting up Check In…</string>
+  <string name="NggramCheckInStarted">Check In started · back by %1$s</string>
+  <string name="NggramCheckInDidntStart">Check In didn\'t start: %1$s</string>
+  <string name="NggramCheckInTooMany">This chat has too many scheduled messages.</string>
+  <string name="NggramCheckInUnavailable">Check In isn\'t available in this chat.</string>
+
+  <!-- Messages the chat gets: written in your app language -->
+  <string name="NggramCheckInMsgStart">Check In: I\'m on my way and expect to be back by %1$s. If I don\'t check in by %2$s, you\'ll automatically get a message %3$s.</string>
+  <string name="NggramCheckInMsgStartDest">Check In: I\'m heading to %1$s and expect to get there by %2$s. If I don\'t arrive or check in by %3$s, you\'ll automatically get a message %4$s.</string>
+  <string name="NggramCheckInTailBoth">with my last known location and battery level</string>
+  <string name="NggramCheckInTailLocation">with my last known location</string>
+  <string name="NggramCheckInTailBattery">with my battery level</string>
+  <string name="NggramCheckInTailNone">saying I haven\'t checked in</string>
+  <string name="NggramCheckInAlertTitle">%1$s hasn\'t checked in.</string>
+  <string name="NggramCheckInAlertTitleMe">I haven\'t checked in.</string>
+  <string name="NggramCheckInAlertTimer">They expected to be back by %1$s and haven\'t confirmed they\'re safe.</string>
+  <string name="NggramCheckInAlertDest">They were heading to %1$s, expected by %2$s, and haven\'t arrived or checked in.</string>
+  <string name="NggramCheckInAlertLocation">Last known location (%1$s, accurate to %2$s): %3$s</string>
+  <string name="NggramCheckInAlertLocationCoarse">Last known location (%1$s, approximate area): %2$s</string>
+  <string name="NggramCheckInAlertNoLocation">Location: not available</string>
+  <string name="NggramCheckInAlertBattery">Battery: %1$d%%</string>
+  <string name="NggramCheckInAlertBatteryCharging">Battery: %1$d%% (charging)</string>
+  <string name="NggramCheckInAlertOff">Phone switched off at %1$s</string>
+  <string name="NggramCheckInAlertUpdated">Updated %1$s</string>
+  <string name="NggramCheckInAlertLabel">Automatic Check In alert</string>
+  <string name="NggramCheckInMeters">%1$d m</string>
+  <string name="NggramCheckInMsgSafe">I\'m safe. Check In ended.</string>
+  <string name="NggramCheckInMsgArrived">I\'ve arrived at %1$s. Check In ended.</string>
+  <string name="NggramCheckInMsgCancelled">Check In cancelled.</string>
+  <string name="NggramCheckInMsgFalseAlarm">I\'m safe. The Check In alert was a false alarm.</string>
+  <string name="NggramCheckInMsgArrivedAfter">I\'ve arrived at %1$s. I\'m safe now.</string>
+  <string name="NggramCheckInMsgCorrection">I\'m safe. The Check In alert above was sent by mistake.</string>
+
+  <!-- Notifications -->
+  <string name="NggramCheckInChannelStatus">Check In status</string>
+  <string name="NggramCheckInChannelReminders">Check In reminders</string>
+  <string name="NggramCheckInOngoingText">Back by %1$s · alert at %2$s</string>
+  <string name="NggramCheckInOngoingDest">Heading to %1$s · %2$s · alert at %3$s</string>
+  <string name="NggramCheckInOngoingDestNoDistance">Heading to %1$s · alert at %2$s</string>
+  <string name="NggramCheckInPaused">Location updates paused. Open NGgram to resume.</string>
+  <string name="NggramCheckInLocationServicesOff">Location is off on this phone.</string>
+  <string name="NggramCheckInOffline">You\'re offline. Your alert is still scheduled on Telegram.</string>
+  <string name="NggramCheckInImSafe">I\'m safe</string>
+  <string name="NggramCheckInAdd15Short">Add 15 min</string>
+  <string name="NggramCheckInActive">Check In active</string>
+  <string name="NggramCheckInAreYouOk">Are you OK?</string>
+  <string name="NggramCheckInPromptText">Your Check In with %1$s sends an alert at %2$s.</string>
+  <string name="NggramCheckInPromptDest">You haven\'t arrived at %1$s. Your Check In with %2$s sends an alert at %3$s.</string>
+  <string name="NggramCheckInLastCall">Alert in 2 minutes. Tap I\'m safe if you\'re OK.</string>
+  <string name="NggramCheckInAlertSentTitle">Check In alert sent</string>
+  <string name="NggramCheckInAlertSentText">%1$s got your Check In alert. Tap I\'m safe to tell them you\'re OK.</string>
+  <string name="NggramCheckInArrivedTitle">You\'ve arrived at %1$s</string>
+  <string name="NggramCheckInArrivedText">%1$s was told you\'re safe.</string>
+  <string name="NggramCheckInEnded">Check In ended</string>
+  <string name="NggramCheckInEndedDeleted">Its alert was deleted from Scheduled messages.</string>
+  <string name="NggramCheckInEndedNoAccess">You can no longer send messages in %1$s.</string>
+  <string name="NggramCheckInDidntStartTitle">Check In didn\'t start</string>
+  <string name="NggramCheckInDidntStartText">The alert couldn\'t be scheduled.</string>
+  <string name="NggramCheckInLogoutText">Your Check In alert to %1$s is still scheduled on Telegram. If you\'re safe, delete it from Scheduled messages on another device.</string>
+  <string name="NggramCheckInEnding">Ending Check In…</string>
+  <string name="NggramCheckInClosingText">It finishes when you\'re online. If NGgram can\'t reach Telegram before %1$s, %2$s still gets the alert.</string>
+
+  <!-- Manage sheet -->
+  <string name="NggramCheckInManageArmed">Back by %1$s. If you don\'t end Check In, %2$s gets an alert at %3$s with %4$s.</string>
+  <string name="NggramCheckInManageDest">Heading to %1$s, %2$s.</string>
+  <string name="NggramCheckInManageDestNoDistance">Heading to %1$s.</string>
+  <string name="NggramCheckInManagePaused">Location updates are paused.</string>
+  <string name="NggramCheckInManageStarting">Setting up Check In… It starts once Telegram confirms the alert.</string>
+  <string name="NggramCheckInAdd15">Add 15 minutes</string>
+  <string name="NggramCheckInAdd60">Add 1 hour</string>
+  <string name="NggramCheckInCancel">Cancel Check In</string>
+  <string name="NggramCheckInClose">Close</string>
+  <string name="NggramCheckInCancelTitle">Cancel Check In?</string>
+  <string name="NggramCheckInCancelText">%1$s won\'t get an alert, and they\'ll see \"Check In cancelled.\"</string>
+  <string name="NggramCheckInKeep">Keep</string>
+  <string name="NggramCheckInFiredInfo">Your alert was sent at %1$s.</string>
+  <string name="NggramCheckInClosingInfo">Ending Check In… It finishes when you\'re online. If NGgram can\'t reach Telegram before %1$s, %2$s still gets the alert.</string>
+  <string name="NggramCheckInAddNeedsConnection">Adding time needs a connection.</string>
+  <string name="NggramCheckInTooLate">Too late to add time: the alert is being sent.</string>
+  <string name="NggramCheckInMax24h">Check In can\'t run longer than 24 hours.</string>
+  <string name="NggramCheckInAddFailed">Time wasn\'t added. Try again.</string>
+
+  <!-- Settings (Messages) -->
+  <string name="NggramCheckInHeader">Check In</string>
+  <string name="NggramCheckInPageSub">A safety timer you start from a chat</string>
+  <string name="NggramCheckInTimer">Default timer</string>
+  <string name="NggramCheckInGrace">Alert delay</string>
+  <string name="NggramCheckInGraceSub">How long after the back-by time the alert is sent</string>
+  <string name="NggramCheckInRadius">Arrival radius</string>
+  <string name="NggramCheckInMinShort">%1$d min</string>
+  <string name="NggramCheckInLocationSub">Your last known location goes in the alert</string>
+  <string name="NggramCheckInFollowUp">Keep the sent alert updated</string>
+  <string name="NggramCheckInFollowUpSub">For an hour after it\'s sent, your location in it keeps updating</string>
+  <string name="NggramCheckInFollowUpNeeds">Needs Include my location</string>
+  <string name="NggramCheckInInfo">Start Check In from a chat\'s ⋮ menu. It\'s best effort and isn\'t an emergency service: the alert is a scheduled Telegram message, and your contact\'s notification settings decide whether they hear it.</string>
+  <string name="NggramSearchKwCheckIn">check in|checkin|safety|safe|arrive|arrival|home|timer|alert|location|battery</string>
+</resources>

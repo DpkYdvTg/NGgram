@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <!-- One Settings (the main Settings page and the rows that open a page from inside another one) -->
+  <string name="NggramMainAccount">Account</string>
+  <string name="NggramMainLanguage">Language and translation</string>
+  <string name="NggramMainAdvanced">Advanced</string>
+  <string name="NggramMainOff">Off</string>
+  <string name="NggramMainPremium">Premium, Stars and Business</string>
+  <string name="NggramMainNotifications">Notifications and sounds</string>
+  <!-- Appearance: Telegram X's Themes page (color theme, auto night mode) -->
+  <!-- Under it. %1$s: Disabled, System, Automatic, Scheduled -->
+  <string name="NggramWallpaper">Wallpaper</string>
+  <string name="NggramBubblesChats">Bubbles in chats</string>
+  <string name="NggramBubblesChannels">Bubbles in channels</string>
+  <!-- Chats and messages: its own pages, linked at the top (with Voice to text, nggram_speech_strings.xml) -->
+  <!-- Privacy and security: its pages (who can see and reach you, This device, Secret chats, contacts and account) -->
+  <item type="id" name="btn_nggramPrivacyRules" />
+  <item type="id" name="btn_nggramPrivacyDevice" />
+  <item type="id" name="btn_nggramPrivacySecret" />
+  <item type="id" name="btn_nggramPrivacyAccount" />
+  <string name="NggramPrivacyRules">Who can see and reach you</string>
+  <string name="NggramPrivacyAccount">Contacts and account</string>
+  <!-- Notifications and sounds: its pages -->
+  <item type="id" name="btn_nggramNotifEvents" />
+  <item type="id" name="btn_nggramNotifBadge" />
+  <item type="id" name="btn_nggramNotifDelivery" />
+  <string name="NggramNotifEvents">Sounds and events</string>
+  <string name="NggramNotifDelivery">How notifications arrive</string>
+  <item type="id" name="btn_nggramChatMenus" />
+  <item type="id" name="btn_nggramGroupsProfiles" />
+  <string name="NggramChatMenus">Chat menus</string>
+  <string name="NggramChatMenusSub">Message, chat and profile menus, call button, Telegram AI</string>
+  <string name="NggramGroupsProfiles">Groups, channels and profiles</string>
+  <string name="NggramGroupsProfilesSub">Channel reactions, next channel, join requests, IDs</string>
+  <item type="id" name="btn_nggramGestures" />
+  <string name="NggramGesturesSub">Swipes and double taps on a message</string>
+  <!-- Its picture: a small chat to try them on. First what the finger did, then what it does -->
+  <string name="NggramGesturesPreview">A small chat to try the gestures on</string>
+  <string name="NggramGesturesTry">Swipe or double tap a message</string>
+  <string name="NggramGesturesTryHold">Swipe, double tap, or hold and drag</string>
+  <string name="NggramTrySwipeLeft">Swipe left</string>
+  <string name="NggramTrySwipeRight">Swipe right</string>
+  <string name="NggramTryDoubleTap">Double tap</string>
+  <string name="NggramTryTap">Tap</string>
+  <string name="NggramTryTapTime">Tap on the time</string>
+  <string name="NggramTryDrag">Hold and drag</string>
+  <string name="NggramTryMenu">Message menu</string>
+  <string name="NggramTryDetails">Message details</string>
+  <string name="NggramTrySelected">Text selected</string>
+  <string name="NggramMessageBoxPage">Message box and sending</string>
+  <string name="NggramMessageBoxPageSub">Buttons, Enter to send, HD photos, Undo send, forwarding</string>
+  <item type="id" name="btn_nggramMessageBox" />
+  <!-- The pictures on Chats and messages and on Message box and sending -->
+  <string name="NggramChatMenusPreview">A chat with a message menu open</string>
+  <string name="NggramGroupsProfilesPreview">A channel post and a profile with your choices</string>
+  <!-- Short: pulling up at the end of a channel opens the next one -->
+  <string name="NggramPreviewNextChannel">Next channel</string>
+  <string name="NggramPreviewChannel">City guide</string>
+  <string name="NggramPreviewPost">The night market is back this weekend</string>
+  <string name="NggramMessageBoxPreview">A message box with your choices</string>
+  <string name="NggramPreviewLink">The lake house</string>
+  <string name="NggramPreviewLinkText">Rooms, boats and breakfast</string>
+  <!-- Typed in the message box, the word that suggests a heart: @emma, love -->
+  <string name="NggramPreviewLove">love</string>
+  <!-- On the microphone, very short: tap or hold it to record -->
+  <string name="NggramPreviewTap">Tap</string>
+  <string name="NggramPreviewHold">Hold</string>
+  <!-- Media, links and camera: Telegram X's Tweaks, their chat part, with NGgram's playback, music and link settings -->
+  <string name="NggramChatOptions">Media, links and camera</string>
+  <string name="NggramChatOptionsSub">Playback, voice and video messages, music, browser</string>
+  <item type="id" name="btn_nggramLinkChatOptions" />
+  <string name="NggramHeaderPlayback">Playback</string>
+  <string name="NggramHeaderVoiceVideo">Voice and video messages</string>
+  <string name="NggramHeaderCamera">Camera</string>
+  <!-- Telegram X's Playback through earpiece, one row for each kind of message under one header -->
+  <string name="NggramEarpieceVoice">Voice messages through the earpiece</string>
+  <string name="NggramEarpieceVideo">Video messages through the earpiece</string>
+  <!-- Stickers and emoji, linked from Chats and messages -->
+  <string name="NggramStickersEmojiSub">Reactions, emoji packs, stickers</string>
+  <!-- Chats and messages: groups -->
+  <string name="NggramHeaderGroupsChannels">Groups and channels</string>
+  <string name="NggramHeaderProfiles">Profiles</string>
+  <!-- Gestures: Telegram X's Swipe actions (Reply and Share stay in the swipes whatever NGgram's two swipe rows are set
+       to) and its Quick Reaction (what the swipes offer; the double tap has its own row) -->
+  <string name="NggramSwipeBuiltIn">Reply and Share in swipes</string>
+  <string name="NggramSwipeBuiltInInfo">Telegram X keeps Reply in a swipe left and Share in a swipe right, next to the action you chose. Take one out here. Without Share, you can also swipe back from anywhere in a chat, not only from its edge.</string>
+  <string name="NggramSwipeBuiltInBoth">Both</string>
+  <string name="NggramSwipeBuiltInReply">Only Reply</string>
+  <string name="NggramSwipeBuiltInShare">Only Share</string>
+  <string name="NggramSwipeBuiltInNone">Neither</string>
+  <string name="NggramSwipeReactions">Quick reactions in swipes</string>
+  <!-- Chat list: Telegram X's Chat Previews, the master switch of Long press on a chat -->
+  <string name="NggramChatPreviewsSub">Hold a chat in any list to look inside without opening it. Long press on a chat needs it.</string>
+  <!-- Advanced: the main Settings page as before the groups -->
+  <string name="NggramSettingsClassic">Classic settings layout</string>
+  <string name="NggramSettingsClassicInfo">Shows Settings as before: the list from Telegram&#160;X, with NGgram\'s own settings on a page of their own.</string>
+  <string name="NggramSettingsNewLayout">New settings layout</string>
+  <item type="id" name="btn_nggramSettingsClassic" />
+  <item type="id" name="btn_nggramMainGhost" />
+  <item type="id" name="btn_nggramMainBusiness" />
+  <item type="id" name="btn_nggramLinkCalls" />
+  <item type="id" name="btn_nggramLinkStickers" />
+  <item type="id" name="btn_nggramBubblesChats" />
+  <item type="id" name="btn_nggramBubblesChannels" />
+</resources>

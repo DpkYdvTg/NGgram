@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- NGgram M3E: connection status (chat list pill, titles, chat subtitle, snackbar) -->
+<resources>
+  <string name="NggramNetworkOffline">No internet connection</string>
+  <string name="NggramNetworkCantConnect">Can\'t connect to Telegram</string>
+  <string name="NggramNetworkRetry">Retry</string>
+  <string name="NggramNetworkSettings">Settings</string>
+</resources>

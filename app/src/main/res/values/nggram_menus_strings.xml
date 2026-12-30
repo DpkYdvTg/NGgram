@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- NGgram: Menus: Sheets / Compact popups (Appearance, NggramSettings.menuStyle). Compact popups open Telegram X's option
+     menus as a small card next to what was tapped, as official Telegram does (com.dpkydv.nggram.appearance.NggramCompactMenu) -->
+<resources>
+  <string name="NggramMenuStyle">Menus</string>
+  <string name="NggramMenuStyleSheets">Sheets</string>
+  <string name="NggramMenuStyleCompact">Compact popups</string>
+  <string name="NggramMenuStyleInfo">Compact popups open next to what you tapped, like in Telegram, and turn on Popup menu in Chats and messages › Chat menus › Message menu, unless you set it yourself. Confirmations and menus with a description stay sheets.</string>
+  <string name="NggramShortMenus">Short menus</string>
+  <string name="NggramShortMenusSub">What you use most sits side by side at the top, the rest waits under More</string>
+  <string name="NggramShortMenusInfo">For the menu of a message, the ⋮ menu of a chat and other long menus. With this off, they list every option.</string>
+  <string name="NggramShortMenusNeeded">Turn on Short menus in Appearance › Menus and bars to use this</string>
+  <!-- Appearance > Menus and bars (MenusBarsPage) and its small chat -->
+  <string name="NggramMenusBars">Menus and bars</string>
+  <string name="NggramMenusBarsSub">Popups, frosted bars, Settings page</string>
+  <string name="NggramMenusBarsSubFrosted">Popups, short menus, frosted bars</string>
+  <string name="NggramMenusBarsSubClassic">Compact popups, short menus</string>
+  <string name="NggramMenusBarsText1">Perfect, see you there</string>
+  <string name="NggramMenusBarsText2">By the window?</string>
+  <string name="NggramMenusBarsText3">Always</string>
+  <!-- Under an icon in a narrow button: as short as it can be -->
+  <string name="NggramQuickMarkRead">Mark read</string>
+  <string name="NggramQuickMarkUnread">Mark unread</string>
+  <string name="NggramMessageMenuIcons">Buttons at the top</string>
+  <string name="NggramMessageMenuIconsSub">Reply, Share, Pin, Edit and Copy in one row</string>
+  <string name="NggramSearchKwShortMenus">menu, menus, short, long, compact, collapse, fold, more, icons, buttons, options</string>
+  <string name="NggramSearchKwMenuStyle">menu, menus, popup, popups, pop-up, context menu, compact, floating, bottom sheet, sheet, long press, options</string>
+</resources>

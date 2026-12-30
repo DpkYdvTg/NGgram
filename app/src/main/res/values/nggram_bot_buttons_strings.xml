@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- NGgram: Material icons on bot buttons (Appearance > Messages and avatars, Expressive design; NggramSettings.botButtonIcons,
+     com.dpkydv.nggram.chats.NggramBotButtonLabel) -->
+<resources>
+  <string name="NggramBotButtonIcons">Material icons on bot buttons</string>
+  <string name="NggramBotButtonIconsSub">Common emoji at the start of a bot button, like ✏️, ➡️ or ❌, show as icons</string>
+  <!-- Extra words the setting is found by in the settings search, one phrase between each '|' -->
+  <string name="NggramSearchKwBotButtons">bot|bots|bot buttons|inline buttons|inline keyboard|keyboard|buttons|emoji|icons|material</string>
+</resources>

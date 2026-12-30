@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <!-- NGgram: Chat list → Header buttons, the buttons of the chat list's top row -->
+
+  <!-- Ids -->
+  <item name="btn_nggramHeaderButtons" type="id" />
+  <item name="btn_nggramHeaderButton" type="id" />
+  <item name="controller_nggramHeaderButtons" type="id" />
+
+  <string name="NggramHeaderButtons">Header buttons</string>
+  <string name="NggramHeaderButtonsInfo">The buttons next to the folder tabs at the top of the chat list. Hide the ones you don\'t use and the tabs get their room.</string>
+  <string name="NggramHeaderLock">Lock</string>
+  <string name="NggramHeaderLockInfo">Shows while a passcode is set. Without it, NGgram locks only with Auto-lock.</string>
+  <string name="NggramHeaderGhost">Ghost mode</string>
+  <string name="NggramHeaderGhostInfo">Shows while ghost mode is on. Tap it for ghost mode\'s settings.</string>
+  <string name="NggramHeaderActivity">Activity</string>
+  <string name="NggramHeaderActivityInfo">A bell with a dot for new mentions, replies and reactions, when the navigation doesn\'t have Activity</string>
+  <string name="NggramHeaderSearch">Search</string>
+  <string name="NggramHeaderSearchInfo">Chats, people and messages. Ctrl+F on a keyboard searches too.</string>
+  <string name="NggramHeaderMoreNote">The ⋮ button stays: while the side menu is hidden, it has the side menu\'s items.</string>
+</resources>

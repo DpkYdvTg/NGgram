@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- NGgram Material 3 Expressive, round 5: Devices and the shared list layer (sentence case, used while the language is the bundled English) -->
+<resources>
+  <string name="NggramR5ListsChangeNumber">Change number</string>
+  <string name="NggramR5ListsInviteContacts">Invite contacts</string>
+  <string name="NggramR5ListsArchivedChats">Archived chats</string>
+  <string name="NggramR5ListsEditFolder">Edit folder</string>
+  <string name="NggramR5ListsDisconnectAll">Disconnect all websites</string>
+  <string name="NggramR5ListsConnectedWebsites">Connected websites</string>
+  <string name="NggramR5ListsLoggedIn">Logged in with Telegram</string>
+  <string name="NggramR5ListsNoOtherSessions">No other active sessions</string>
+  <string name="NggramR5ListsUnconfirmed">Unconfirmed</string>
+  <string name="NggramR5ListsCustomDays">Custom: %1$s</string>
+  <string name="NggramR5ListsNumberOfDays">Number of days</string>
+</resources>

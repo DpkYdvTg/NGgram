@@ -1,0 +1,5 @@
+NGgram Build Bot posts official NGgram builds for Android to the NGgram CI channel and announces releases in the NGgram group.
+
+Send /latest for the newest build, or /help to learn how to install it and check its SHA-256 checksum.
+
+NGgram is an unofficial Telegram client built on Telegram X. It is not affiliated with Telegram.

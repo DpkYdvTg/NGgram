@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <!-- NGgram: chat export's options sheet, see com.dpkydv.nggram.export.ExportOptionsSheet -->
+  <item type="id" name="btn_nggramExportOptions" />
+  <item type="id" name="btn_nggramExportFrom" />
+  <item type="id" name="btn_nggramExportTill" />
+  <!-- Export filters: Sent by, Containing -->
+  <item type="id" name="btn_nggramExportSentBy" />
+  <item type="id" name="btn_nggramExportContaining" />
+  <item type="id" name="btn_nggramExportOnlyTopic" />
+  <!-- Find and delete (chat menu, NggramFindDelete) -->
+  <item type="id" name="btn_nggramFindDelete" />
+  <item type="id" name="btn_nggramFindDeleteShow" />
+</resources>

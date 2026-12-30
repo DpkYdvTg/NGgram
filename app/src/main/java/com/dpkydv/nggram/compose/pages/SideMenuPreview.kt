@@ -1,0 +1,130 @@
+/*
+ * This file is a part of NGgram, a fork of Telegram X
+ *
+ * This program is free software: you can redistribute it and/or modify
+ * it under the terms of the GNU General Public License as published by
+ * the Free Software Foundation, either version 3 of the License, or
+ * (at your option) any later version.
+ *
+ * You should have received a copy of the GNU General Public License
+ * along with this program. If not, see <https://www.gnu.org/licenses/>.
+ */
+package com.dpkydv.nggram.compose.pages
+
+import androidx.compose.foundation.background
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.fillMaxHeight
+import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.lazy.LazyColumn
+import androidx.compose.foundation.lazy.items
+import androidx.compose.foundation.lazy.rememberLazyListState
+import androidx.compose.foundation.shape.CircleShape
+import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.material3.Icon
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.Text
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.LaunchedEffect
+import androidx.compose.runtime.remember
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.clip
+import androidx.compose.ui.text.style.TextOverflow
+import androidx.compose.ui.unit.dp
+import com.dpkydv.nggram.NggramDrawerItemsController
+import com.dpkydv.nggram.NggramReorder
+import com.dpkydv.nggram.NggramSettings
+import com.dpkydv.nggram.appearance.NggramExpressive
+import com.dpkydv.nggram.appearance.NggramFestive
+import com.dpkydv.nggram.compose.LocalNggramHost
+import com.dpkydv.nggram.compose.ui.AvatarShape
+import com.dpkydv.nggram.compose.ui.Picture
+import com.dpkydv.nggram.compose.ui.from
+import com.dpkydv.nggram.compose.ui.s
+import com.dpkydv.nggram.compose.ui.settingsVersion
+import com.dpkydv.nggram.compose.ui.tgxIcon
+import org.thunderdog.challegram.R
+
+internal val SIDE_MENU_PREVIEW = 252.dp
+
+private class MenuItem(val key: String, val name: String, val isSwitch: Boolean)
+
+private fun menuItems(keys: Array<String>, names: IntArray, isSwitch: Boolean): List<MenuItem> =
+  NggramReorder.ordered(NggramReorder.DRAWER, keys)
+    .filter { NggramDrawerItemsController.isAvailable(it) && NggramDrawerItemsController.showsNow(it) && (it == NggramDrawerItemsController.KEY_SETTINGS || !NggramSettings.instance().drawerItemHidden(it)) }
+    .map { MenuItem(it, s(names[keys.indexOf(it)]), isSwitch) }
+
+/** Whether a switch of the side menu is on now. */
+private fun isOn(key: String, isDark: Boolean): Boolean = when (key) {
+  "night" -> isDark
+  NggramDrawerItemsController.KEY_EXPRESSIVE -> NggramExpressive.isEnabled()
+  NggramDrawerItemsController.KEY_FROSTED -> NggramSettings.instance().frostedBars()
+  NggramDrawerItemsController.KEY_HOLIDAY -> NggramFestive.anyOn()
+  else -> NggramSettings.instance().isAnyGhostEnabled()
+}
+
+/** The side menu over a chat list: what it shows, in its order. It moves to what was just changed. */
+@Composable
+internal fun SideMenuPreview() {
+  settingsVersion()
+  val scheme = MaterialTheme.colorScheme
+  val motion = MaterialTheme.motionScheme
+  val all = menuItems(NggramDrawerItemsController.KEYS, NggramDrawerItemsController.NAMES, false) + menuItems(NggramDrawerItemsController.TOGGLE_KEYS, NggramDrawerItemsController.TOGGLE_NAMES, true)
+  val keys = all.map { it.key }
+  val list = rememberLazyListState()
+  val isDark = LocalNggramHost.current.isDark
+  val seen = remember { arrayOf(keys) }
+  LaunchedEffect(keys) {
+    val before = seen[0]
+    seen[0] = keys
+    val changed = keys.indices.firstOrNull { keys[it] != before.getOrNull(it) } ?: if (keys.size < before.size) keys.size else return@LaunchedEffect
+    list.animateScrollToItem((changed - 2).coerceIn(0, (keys.size - 1).coerceAtLeast(0)))
+  }
+  Picture(SIDE_MENU_PREVIEW, s(R.string.NggramSideMenuPreview)) {
+    // The chat list behind it
+    Column(Modifier.fillMaxSize().background(scheme.surfaceContainerHighest).padding(top = 20.dp), verticalArrangement = Arrangement.spacedBy(16.dp)) {
+      repeat(7) {
+        Row(Modifier.fillMaxWidth().padding(start = 14.dp, end = 16.dp), verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.End) {
+          Column(verticalArrangement = Arrangement.spacedBy(7.dp), horizontalAlignment = Alignment.End) {
+            Box(Modifier.size(26.dp, 6.dp).background(scheme.outlineVariant, CircleShape))
+            Box(Modifier.size((44 - it % 4 * 7).dp, 6.dp).background(scheme.outlineVariant.copy(alpha = .6f), CircleShape))
+          }
+        }
+      }
+    }
+    val shape = RoundedCornerShape(topEnd = 24.dp, bottomEnd = 24.dp)
+    Column(Modifier.fillMaxHeight().fillMaxWidth(.72f).clip(shape).background(scheme.surfaceContainerLow)) {
+      Row(Modifier.padding(start = 16.dp, top = 12.dp, bottom = 8.dp), verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(10.dp)) {
+        Box(Modifier.size(32.dp), contentAlignment = Alignment.Center) {
+          AvatarShape(1, NggramSettings.instance().avatarCorners(), scheme.primaryContainer)
+          Icon(tgxIcon(R.drawable.baseline_person_24), contentDescription = null, tint = scheme.onPrimaryContainer, modifier = Modifier.size(18.dp))
+        }
+        Text(s(R.string.NggramPreviewYou), style = MaterialTheme.typography.titleMedium, color = scheme.onSurface, maxLines = 1)
+      }
+      LazyColumn(Modifier.weight(1f).fillMaxWidth(), state = list, userScrollEnabled = false) {
+        items(all, key = { it.key }) { item ->
+          Row(
+            Modifier.animateItem(motion.defaultEffectsSpec(), motion.defaultSpatialSpec(), motion.fastEffectsSpec()).fillMaxWidth().from(R.id.btn_nggramDrawerItem, CircleShape, item.key).height(34.dp).padding(horizontal = 16.dp),
+            verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(14.dp)
+          ) {
+            Icon(tgxIcon(NggramDrawerItemsController.iconOf(item.key)), contentDescription = null, tint = scheme.onSurfaceVariant, modifier = Modifier.size(19.dp))
+            Text(item.name, style = MaterialTheme.typography.bodyMedium, color = scheme.onSurface, maxLines = 1, overflow = TextOverflow.Ellipsis, modifier = Modifier.weight(1f))
+            if (item.isSwitch) {
+              val isOn = isOn(item.key, isDark)
+              Box(Modifier.size(24.dp, 14.dp).background(if (isOn) scheme.primary else scheme.surfaceContainerHighest, CircleShape).padding(3.dp), contentAlignment = if (isOn) Alignment.CenterEnd else Alignment.CenterStart) {
+                Box(Modifier.size(8.dp).background(if (isOn) scheme.onPrimary else scheme.outline, CircleShape))
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

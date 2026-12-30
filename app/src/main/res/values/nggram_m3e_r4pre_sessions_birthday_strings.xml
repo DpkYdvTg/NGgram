@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- NGgram Material 3 Expressive: Devices list and the birthday picker (sentence case) -->
+<resources>
+  <string name="NggramM3eR4preSbThisDevice">This device</string>
+  <string name="NggramM3eR4preSbOtherDevices">Other devices</string>
+  <string name="NggramM3eR4preSbActiveDevices">Active devices</string>
+  <string name="NggramM3eR4preSbIncomplete">Incomplete login attempts</string>
+  <string name="NggramM3eR4preSbTerminateAll">Terminate all other sessions</string>
+  <string name="NggramM3eR4preSbSecretChats">Secret chats</string>
+  <string name="NggramM3eR4preSbRemoveBirthday">Remove birthday</string>
+  <string name="NggramM3eR4preSbIncomingCalls">Incoming calls</string>
+  <string name="NggramM3eR4preSbSessionDetails">Session details</string>
+  <string name="NggramM3eR4preSbAttemptDetails">Login attempt details</string>
+  <string name="NggramM3eR4preSbIpAddress">IP address</string>
+  <string name="NggramM3eR4preSbFirstLogin">First login</string>
+  <string name="NggramM3eR4preSbLoginAttempt">Login attempt</string>
+  <string name="NggramM3eR4preSbLastActivity">Last activity</string>
+</resources>

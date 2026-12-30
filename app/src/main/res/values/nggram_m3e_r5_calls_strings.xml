@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <!-- NGgram M3E round 5: calls, audio and pickers (NggramR5Calls). The sentence-case labels replace a Telegram&#160;X
+       title-case string only while the language is Telegram&#160;X's English; a translation keeps its own string. -->
+  <string name="NggramR5CallsOutgoingCall">Outgoing call</string>
+  <string name="NggramR5CallsIncomingCall">Incoming call</string>
+  <string name="NggramR5CallsMissedCall">Missed call</string>
+  <string name="NggramR5CallsCanceledCall">Canceled call</string>
+  <string name="NggramR5CallsDeclinedCall">Declined call</string>
+  <string name="NggramR5CallsSelfDestructTimer">Self-destruct timer</string>
+  <string name="NggramR5CallsShowYear">Show year</string>
+  <string name="NggramR5CallsMiniAppsUnsupported">Mini apps aren\'t supported yet</string>
+  <string name="NggramR5CallsRateTitle">Rate this call</string>
+  <string name="NggramR5CallsStar">%1$d of 5 stars</string>
+  <string name="NggramR5CallsRepeatNotifications">Repeat notifications</string>
+</resources>

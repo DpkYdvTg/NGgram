@@ -1,0 +1,159 @@
+/*
+ * This file is a part of NGgram, a fork of Telegram X
+ *
+ * This program is free software: you can redistribute it and/or modify
+ * it under the terms of the GNU General Public License as published by
+ * the Free Software Foundation, either version 3 of the License, or
+ * (at your option) any later version.
+ *
+ * You should have received a copy of the GNU General Public License
+ * along with this program. If not, see <https://www.gnu.org/licenses/>.
+ */
+package com.dpkydv.nggram.chats;
+
+import android.view.View;
+import android.view.ViewGroup;
+import android.view.ViewTreeObserver;
+import android.widget.FrameLayout;
+
+import androidx.annotation.Nullable;
+
+import org.thunderdog.challegram.data.TGMessage;
+import org.thunderdog.challegram.tool.Screen;
+
+import me.vkryl.android.AnimatorUtils;
+
+/**
+ * As Telegram (ChatSelectionReactionMenuOverlay): while exactly one message is selected, the reactions pill floats
+ * just above it and follows it as the chat scrolls; a reaction there reacts and ends the selection. The overlay takes
+ * no touches outside the pill.
+ */
+public final class NggramSelectionReactions {
+  public interface Host {
+    /** The pill for {@code msg}, or null when it takes no reactions. */
+    @Nullable View newPill (TGMessage msg);
+  }
+
+  private final ViewGroup parent;
+  private final Host host;
+  private @Nullable FrameLayout overlay;
+  private @Nullable View pill;
+  private @Nullable TGMessage message;
+  private final int[] tmp = new int[2], tmp2 = new int[2];
+  private final android.graphics.Rect area = new android.graphics.Rect();
+  private final ViewTreeObserver.OnPreDrawListener follow = () -> {
+    place();
+    return true;
+  };
+  private boolean following;
+
+  public NggramSelectionReactions (ViewGroup parent, Host host) {
+    this.parent = parent;
+    this.host = host;
+  }
+
+  /** The one selected message, or null (none, or more than one). */
+  public void setMessage (@Nullable TGMessage msg) {
+    if (msg != null && msg.isDestroyed()) {
+      msg = null;
+    }
+    if (this.message == msg) {
+      return;
+    }
+    this.message = msg;
+    final View oldPill = pill;
+    pill = null;
+    if (oldPill != null) {
+      oldPill.animate().cancel();
+      oldPill.animate().alpha(0f).scaleX(.8f).scaleY(.8f).setDuration(120L).withEndAction(() -> {
+        if (overlay != null) {
+          overlay.removeView(oldPill);
+        }
+      }).start();
+    }
+    View newPill = msg != null ? host.newPill(msg) : null;
+    if (newPill == null) {
+      setFollowing(false);
+      return;
+    }
+    if (overlay == null) {
+      overlay = new FrameLayout(parent.getContext());
+      overlay.setClipChildren(false);
+      overlay.setLayoutParams(new ViewGroup.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.MATCH_PARENT));
+      parent.addView(overlay);
+    }
+    pill = newPill;
+    final FrameLayout.LayoutParams pillParams = new FrameLayout.LayoutParams(ViewGroup.LayoutParams.WRAP_CONTENT, ViewGroup.LayoutParams.WRAP_CONTENT);
+    pillParams.rightMargin = Screen.dp(12f) * 2; // as wide as the chat less the margins place() keeps: a full strip ran off the edge
+    newPill.setLayoutParams(pillParams);
+    newPill.setAlpha(0f);
+    newPill.setScaleX(.8f);
+    newPill.setScaleY(.8f);
+    overlay.addView(newPill);
+    setFollowing(true);
+    newPill.animate().alpha(1f).scaleX(1f).scaleY(1f).setDuration(180L).setInterpolator(AnimatorUtils.OVERSHOOT_INTERPOLATOR).start();
+  }
+
+  public void destroy () {
+    setMessage(null);
+    setFollowing(false);
+  }
+
+  private void setFollowing (boolean following) {
+    if (this.following == following) {
+      return;
+    }
+    this.following = following;
+    if (following) {
+      parent.getViewTreeObserver().addOnPreDrawListener(follow);
+    } else {
+      parent.getViewTreeObserver().removeOnPreDrawListener(follow);
+    }
+  }
+
+  /**
+   * Above the message, at its side (the bubble's), where the chat's messages show: never over the pinned message, the
+   * selection toolbar or the message box. Hidden while the message is off screen.
+   */
+  private void place () {
+    final View pill = this.pill;
+    final TGMessage msg = this.message;
+    if (pill == null || msg == null || overlay == null) {
+      return;
+    }
+    final View view = msg.findCurrentView();
+    if (view == null || !view.isShown() || view.getWindowToken() == null || pill.getWidth() == 0) {
+      if (pill.getVisibility() != View.INVISIBLE) {
+        pill.setVisibility(View.INVISIBLE);
+      }
+      return;
+    }
+    overlay.getLocationOnScreen(tmp);
+    view.getLocationOnScreen(tmp2);
+    final int margin = Screen.dp(12f), edge = Screen.dp(8f);
+    final org.thunderdog.challegram.ui.MessagesController chat = msg.messagesController();
+    if (chat != null && chat.nggramVisibleMessagesArea(area, true)) {
+      area.offset(-tmp[0], -tmp[1]);
+    } else {
+      area.set(0, 0, overlay.getWidth(), overlay.getHeight());
+    }
+    final int viewLeft = tmp2[0] - tmp[0], viewTop = tmp2[1] - tmp[1];
+    final boolean right = msg.useBubbles() && msg.isOutgoingBubble() != org.thunderdog.challegram.core.Lang.rtl();
+    float x = right ? viewLeft + view.getWidth() - margin - pill.getWidth() : viewLeft + margin;
+    x = Math.max(margin, Math.min(x, overlay.getWidth() - margin - pill.getWidth()));
+    float y = viewTop - pill.getHeight() - Screen.dp(4f);
+    if (y < area.top + edge) {
+      // no room above: under it; a message as tall as the screen has it over its end, above the toolbar
+      y = viewTop + view.getHeight() + Screen.dp(4f);
+    }
+    y = Math.max(area.top + edge, Math.min(y, area.bottom - edge - pill.getHeight()));
+    final boolean visible = viewTop + view.getHeight() > area.top && viewTop < area.bottom;
+    pill.setVisibility(visible ? View.VISIBLE : View.INVISIBLE);
+    pill.setPivotX(right ? pill.getWidth() : 0);
+    pill.setPivotY(pill.getHeight());
+    if (pill.getTranslationX() != x || pill.getTranslationY() != y) {
+      pill.setTranslationX(x);
+      pill.setTranslationY(y);
+    }
+  }
+}

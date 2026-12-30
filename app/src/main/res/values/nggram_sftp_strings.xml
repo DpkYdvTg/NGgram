@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- NGgram: SFTP servers in the attach menu's File tab, see NggramSftp and NggramSftpDialog -->
+<resources>
+  <string name="NggramSftpAdd">An SFTP server</string>
+  <string name="NggramSftpAddTitle">Add an SFTP server</string>
+  <string name="NggramSftpAddInfo">Browse a server and attach its files</string>
+  <string name="NggramSftpEdit">Edit server</string>
+  <string name="NggramSftpHost">Server address</string>
+  <string name="NggramSftpPort">Port</string>
+  <string name="NggramSftpUser">User name</string>
+  <string name="NggramSftpPassword">Password</string>
+  <string name="NggramSftpPasswordKept">Saved: leave empty to keep it</string>
+  <string name="NggramSftpKeyNone">No private key</string>
+  <string name="NggramSftpKeySet">Private key added</string>
+  <string name="NggramSftpKeyChoose">Choose key file</string>
+  <string name="NggramSftpKeyRemove">Remove</string>
+  <string name="NggramSftpKeyInvalid">That isn\'t a private key file (an OpenSSH, RSA or ECDSA key without a passphrase).</string>
+  <string name="NggramSftpFolder">Folder to open</string>
+  <string name="NggramSftpFolderHint">Your home folder</string>
+  <string name="NggramSftpName">Name</string>
+  <string name="NggramSftpNameHint">Shown in the list</string>
+  <string name="NggramSftpTrust">First connection to %1$s.\n\nIts %2$s key fingerprint is\n%3$s\n\nTrust it only if it matches your server\'s.</string>
+  <string name="NggramSftpTrustConfirm">Trust this server</string>
+  <string name="NggramSftpKeyChanged">The server\'s key isn\'t the one you trusted, so NGgram didn\'t connect. If you changed the server, remove it here and add it again.</string>
+  <string name="NggramSftpSignInFailed">Couldn\'t sign in. Check the user name, password or key.</string>
+  <string name="NggramSftpUnreachable">Couldn\'t reach the server. Check the address, port and your connection.</string>
+  <string name="NggramSftpConnected">Connected to %1$s</string>
+  <string name="NggramSftpPasswordRemove">Remove the saved password</string>
+  <string name="NggramSftpNotStored">The password or key couldn\'t be stored securely, so the server wasn\'t saved.</string>
+  <string name="NggramFilesGoTo">Go to path</string>
+  <string name="NggramFilesGoToOpen">Open</string>
+  <string name="NggramFilesGoToServerHint">Folder or file on the server, like /srv/projects</string>
+  <string name="NggramFilesGoToPhoneHint">Folder or file on the phone, like /storage/emulated/0/Download</string>
+  <string name="NggramFilesGoToMissing">Nothing at that path</string>
+</resources>

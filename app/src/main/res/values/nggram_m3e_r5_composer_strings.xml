@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  NGgram M3E round 5, composer overlays and stickers: sentence-case labels used with Expressive design while the
+  language is Telegram&#160;X's own English (see NggramR5Composer.sentence), and new tooltips.
+-->
+<resources>
+  <string name="NggramR5ComposerViewPack">View pack</string>
+  <string name="NggramR5ComposerPasteEmoji">Paste emoji</string>
+  <string name="NggramR5ComposerShareEmoji">Share emoji</string>
+  <string name="NggramR5ComposerAddToFavorites">Add to favorites</string>
+  <string name="NggramR5ComposerRemoveFromFavorites">Remove from favorites</string>
+  <string name="NggramR5ComposerRemoveRecent">Remove from recents</string>
+  <string name="NggramR5ComposerSwitchCamera">Switch camera</string>
+  <string name="NggramR5ComposerViewOnce">View once</string>
+  <string name="NggramR5ComposerDeleteRecording">Delete recording</string>
+</resources>

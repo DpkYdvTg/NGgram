@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <!-- NGgram: service lines for message types Telegram X showed as "Unsupported message" -->
+  <string name="NggramSvcBackground">%1$s set a new chat background</string>
+  <string name="NggramSvcBackgroundOut">You set a new chat background</string>
+  <string name="NggramSvcBackgroundSelf">%1$s set a new background for themselves</string>
+  <string name="NggramSvcSuggestPhoto">%1$s suggests a new profile photo</string>
+  <string name="NggramSvcSuggestPhotoOut">You suggested a new profile photo</string>
+  <string name="NggramSvcSuggestBirthday">%1$s suggests a birthday: %2$s</string>
+  <string name="NggramSvcSuggestBirthdayOut">You suggested a birthday: %1$s</string>
+  <string name="NggramSvcSharedUsers">You shared %1$s</string>
+  <string name="NggramSvcSharedChat">You shared %1$s</string>
+  <string name="NggramSvcPrizeStars">You won %1$s Stars in a giveaway from %2$s</string>
+  <string name="NggramSvcPrizeStarsUnclaimed">%1$s Stars from a giveaway are unclaimed</string>
+  <string name="NggramSvcGiftOffer">%1$s made an offer for %2$s</string>
+  <string name="NggramSvcGiftOfferDeclined">The offer for %1$s was declined</string>
+  <string name="NggramSvcGiftOfferExpired">The offer for %1$s expired</string>
+  <!-- NGgram: offers paid in TON for an upgraded gift; %1$s: the gift, %2$s: the amount -->
+  <string name="NggramSvcTonOffer">You got an offer for %1$s: %2$s TON</string>
+  <string name="NggramSvcTonOfferTap">You got an offer for %1$s: %2$s TON. Tap to answer</string>
+  <string name="NggramSvcTonOfferSent">You offered %2$s TON for %1$s</string>
+  <string name="NggramSvcTonOfferAccepted">The offer for %1$s was accepted: %2$s TON</string>
+  <string name="NggramSvcTonOfferCanceling">The offer for %1$s is being canceled</string>
+  <string name="NggramSvcTonOfferCanceled">The offer for %1$s was canceled</string>
+  <string name="NggramTonOfferTitle">Offer for %1$s</string>
+  <string name="NggramTonOfferUntil">Open until %1$s</string>
+  <string name="NggramTonOfferInfo">Declining the offer returns the %1$s TON to the buyer. To accept it, use the TON wallet in the official Telegram app: NGgram doesn\'t have one.</string>
+  <string name="NggramTonOfferDecline">Decline offer</string>
+  <string name="NggramTonOfferDeclined">Offer declined</string>
+  <!-- NGgram: a link that lets people message someone who charges Stars for messages -->
+  <string name="NggramSvcFreeByLink">%1$s opened your link and can message you for free</string>
+  <string name="NggramSvcFreeByLinkOut">You opened a link that lets you message %1$s for free</string>
+  <string name="NggramPreviewFreeByLink">Messages are free with this link</string>
+  <!-- NGgram: the owner of a bot invited you to it -->
+  <string name="NggramSvcBotInvite">%1$s invited you to this bot</string>
+  <string name="NggramSvcBotInviteUnknown">You were invited to this bot</string>
+  <string name="NggramSvcGiftRefunded">A gift was refunded</string>
+  <string name="NggramSvcStakeDice">%1$s rolled %2$s</string>
+  <string name="NggramSvcPostApproved">The suggested post was approved</string>
+  <string name="NggramSvcPostApprovalFailed">The suggested post couldn\'t be published: not enough funds</string>
+  <string name="NggramSvcPostDeclined">The suggested post was declined</string>
+  <string name="NggramSvcPostDeclinedWhy">The suggested post was declined: %1$s</string>
+  <string name="NggramSvcPostPaid">The suggested post was paid: %1$s</string>
+  <string name="NggramSvcPostRefunded">The suggested post payment was refunded</string>
+  <string name="NggramSvcGiftedTon">%1$s gifted %2$s TON</string>
+  <string name="NggramSvcPaymentBot">Payment received: %1$s</string>
+  <string name="NggramSvcTonConnect">Connection request from %1$s</string>
+  <string name="NggramSvcTonTransfer">%1$s sent %2$s TON</string>
+  <string name="NggramSvcPassport">You sent your Telegram Passport data</string>
+  <string name="NggramNeedsNewerVersion">This message needs a newer version of NGgram</string>
+  <!-- NGgram: checklists -->
+  <string name="NggramChecklistGroup">Group checklist</string>
+  <string name="NggramChecklistDone">%1$d of %2$d done</string>
+  <string name="NggramChecklistDoneBy">Done by %1$s</string>
+  <string name="NggramChecklistAdd">Add a task</string>
+  <string name="NggramChecklistTask">Task</string>
+  <!-- NGgram: paid media -->
+  <string name="NggramPaidUnlock">⭐ Unlock for %1$s</string>
+  <string name="NggramPaidUnlockConfirm">Unlock this post for %1$s Stars?</string>
+  <string name="NggramPaidNoStars">Not enough Stars. Buy Stars in the official Telegram app.</string>
+  <string name="NggramPaidOfficialApp">This post can only be bought in the official Telegram app.</string>
+  <!-- NGgram: Star gifts -->
+  <string name="NggramGiftSent">You sent a gift</string>
+  <string name="NggramGiftFrom">Gift from %1$s</string>
+  <string name="NggramGiftWorth">Worth %1$s Stars</string>
+  <string name="NggramGiftOpenSender">View sender</string>
+  <string name="NggramGiftView">View recipient</string>
+  <string name="NggramGroupCallOfficialApp">Group calls can be joined in the official Telegram app</string>
+  <!-- NGgram: stories in chats -->
+  <string name="NggramStoryFrom">Story from %1$s</string>
+  <string name="NggramStoryMention">%1$s mentioned you in a story</string>
+  <string name="NggramStoryExpired">This story is no longer available</string>
+  <!-- NGgram: Saved Messages tags -->
+  <string name="NggramSavedTagName">Tag name</string>
+  <string name="NggramSavedTagNameHint">Name this tag</string>
+  <!-- NGgram: polls -->
+  <string name="NggramPollAddOption">Add an option</string>
+  <string name="NggramPollOptionHint">Option</string>
+  <string name="NggramPlayEffect">Play effect</string>
+  <!-- NGgram: Star reactions -->
+  <string name="NggramPaidReactionInfo">Send Stars to support this post. Stars can\'t be taken back.</string>
+  <string name="NggramPaidReactionSend">Send %1$d ⭐</string>
+  <!-- NGgram: boosts -->
+  <string name="NggramBoost">Boost</string>
+  <string name="NggramBoostLevel">Level %1$d · %2$d boosts</string>
+  <string name="NggramBoostNext">%1$d more boosts reach level %2$d</string>
+  <string name="NggramBoostYours">You boost this chat</string>
+  <string name="NggramBoostPremium">Boosting needs Telegram Premium</string>
+  <string name="NggramBoostCopyLink">Copy boost link</string>
+  <string name="NggramBoosted">Boosted</string>
+  <!-- NGgram: Telegram Stars -->
+  <string name="NggramStars">Telegram Stars</string>
+  <string name="NggramStarsSummary">Your balance and transactions</string>
+  <string name="NggramStarsBalance">Balance</string>
+  <string name="NggramStarsHistory">Transactions</string>
+  <string name="NggramStarsNone">No transactions yet.</string>
+  <string name="NggramStarsFailed">Your Stars couldn\'t be loaded. Check your connection and open this page again.</string>
+  <string name="NggramStarsInfo">Stars work here for reactions, paid posts, paid messages, gifts and boosts. Withdrawing them is in the official Telegram app.</string>
+  <string name="NggramStarsRefund">Refund: %1$s</string>
+  <!-- NGgram: sending and seeing gifts -->
+  <string name="NggramGiftsSend">Send a gift</string>
+  <string name="NggramGiftsShow">Gifts</string>
+  <string name="NggramGiftsPick">Choose a gift for %1$s</string>
+  <string name="NggramGiftsMessage">Add a message</string>
+  <string name="NggramGiftsMessageHint">Message (optional)</string>
+  <string name="NggramGiftsSendButton">Send gift</string>
+  <string name="NggramGiftsSent">Gift sent</string>
+  <string name="NggramGiftsNone">No gifts are for sale right now</string>
+  <string name="NggramGiftsNoneReceived">%1$s has no gifts yet</string>
+  <string name="NggramGiftsReceived">%1$s · %2$d gifts</string>
+  <!-- NGgram: stories -->
+  <string name="NggramStories">Stories</string>
+  <string name="NggramStoriesNone">No stories right now</string>
+  <string name="NggramShowStories">Show stories</string>
+  <string name="NggramShowStoriesSub">A ring around photos with new stories; tap the photo to watch them</string>
+  <string name="NggramChatCallButtons">Call button in chats</string>
+  <string name="NggramChatCallButtonsSub">Voice and video calls, next to ⋮ in private chats (reopen a chat to see the change)</string>
+  <string name="NggramChatListThumbs">Photo previews</string>
+  <string name="NggramChatListThumbsSub">A small picture of the last photo or video instead of an icon</string>
+  <string name="NggramHideListEmojiStatus">Hide Premium statuses</string>
+  <string name="NggramHideListEmojiStatusSub">No emoji statuses next to names in the chat list</string>
+  <string name="NggramFullScreenCallsNever">Don\'t ask again</string>
+  <!-- NGgram: hidden people -->
+  <string name="NggramShadowBanAdd">Hide someone by username</string>
+  <string name="NggramShadowBanAddSub">Their messages disappear from every chat; they aren\'t blocked or told</string>
+  <string name="NggramShadowBanAddHint">@username</string>
+  <string name="NggramShadowBanHide">Hide</string>
+  <string name="NggramShadowBanNotFound">No one found as @%1$s</string>
+  <string name="NggramShadowBanHidden">%1$s is hidden</string>
+  <string name="NggramShadowBanList">Hidden</string>
+  <string name="NggramShadowBanTapToShow">Tap to show their messages again</string>
+  <string name="NggramShadowBanShowAgain">Show messages from %1$s again?</string>
+  <string name="NggramShadowBanShow">Show again</string>
+</resources>

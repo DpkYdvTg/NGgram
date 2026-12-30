@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- NGgram M3E round 5: dialogs, sheets and the NGgram popups (sentence case) -->
+<resources>
+  <string name="NggramR5SheetsUndo">Undo</string>
+  <string name="NggramR5SheetsCopied">Copied</string>
+  <string name="NggramR5SheetsUnsavedTitle">Discard unsaved changes?</string>
+  <string name="NggramR5SheetsLocationTitle">Allow location access</string>
+  <string name="NggramR5SheetsPrivacyPolicy">Privacy policy</string>
+  <string name="NggramR5SheetsEditHistory">Edit history</string>
+  <string name="NggramR5SheetsCurrent">Current</string>
+  <string name="NggramR5SheetsCopyValue">Copy</string>
+  <string name="NggramR5SheetsIdLabel">ID</string>
+  <string name="NggramR5SheetsChatIdLabel">Chat ID</string>
+  <string name="NggramR5SheetsLinkLabel">Link</string>
+  <string name="NggramR5SheetsUpdateAvailable">Update available</string>
+  <string name="NggramR5SheetsUpdateVersion">NGgram %1$s · %2$s</string>
+  <string name="NggramR5SheetsLater">Later</string>
+  <string name="NggramR5SheetsOpenInBrowser">Open in browser</string>
+</resources>

@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- NGgram: Hidden chats (NggramHiddenChats) -->
+<resources>
+  <string name="NggramHiddenChats">Hidden chats</string>
+  <string name="NggramHiddenChatsIntro">Hide a chat from its menu (long-press it in the chat list, then Hide chat). Hidden chats leave your chat list, folders, search and sharing, and don\'t send notifications. They show only here, after you enter your password. You can also pull down at the top of the Archive.</string>
+  <string name="NggramHiddenChatsEmpty">No hidden chats</string>
+  <string name="NggramHideChat">Hide chat</string>
+  <string name="NggramUnhideChat">Unhide chat</string>
+  <string name="NggramHiddenChatsSetPassword">Set a password for hidden chats</string>
+  <string name="NggramHiddenChatsRepeatPassword">Enter the password again</string>
+  <string name="NggramHiddenChatsEnterPassword">Hidden chats password</string>
+  <string name="NggramHiddenChatsPasswordHint">Password</string>
+  <string name="NggramHiddenChatsPasswordShort">Use at least 4 characters</string>
+  <string name="NggramHiddenChatsPasswordMismatch">The passwords don\'t match</string>
+  <string name="NggramHiddenChatsWrongPassword">Wrong password</string>
+  <string name="NggramHiddenChatsHidden">Chat hidden. Find it in Settings › Privacy and security › Hidden chats</string>
+  <string name="NggramHiddenChatsShown">Chat is back in your chat list</string>
+  <string name="NggramHiddenChatsForgot">Forgot password?</string>
+  <string name="NggramHiddenChatsForgotInfo">The password can\'t be recovered. You can show all hidden chats in your chat list again and remove the password. Nothing is deleted.</string>
+  <string name="NggramHiddenChatsShowAll">Show all chats</string>
+  <string name="NggramHiddenChatsHintTitle">Password hint</string>
+  <string name="NggramHiddenChatsHintPlaceholder">Hint (optional)</string>
+  <string name="NggramHiddenChatsSkip">Skip</string>
+  <string name="NggramHiddenChatsHintIsPassword">The hint can\'t be the password itself</string>
+  <string name="NggramHiddenChatsHintShown">Password (hint: %1$s)</string>
+  <string name="NggramHiddenChatsWrongPasswordHint">Wrong password. Hint: %1$s</string>
+  <string name="NggramHiddenChatsPull">Pull down for hidden chats</string>
+  <string name="NggramHiddenChatsRelease">Release for hidden chats</string>
+  <string name="NggramHiddenChatsFinger">Fingerprint for hidden chats</string>
+  <string name="NggramHiddenChatsFingerSub">Your password still works too</string>
+  <string name="NggramHiddenChatsUsePassword">Use password</string>
+  <string name="NggramHiddenChatsFingerChanged">A fingerprint was added on this phone, so hidden chats ask for your password. You can turn the fingerprint on again in Privacy and security.</string>
+  <string name="NggramHiddenChatsFingerFailed">This phone can\'t use the fingerprint for hidden chats</string>
+</resources>

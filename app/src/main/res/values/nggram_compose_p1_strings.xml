@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <!-- NGgram: Jetpack Compose Material 3 Expressive settings pages (Chat List, Messages, Translation, Side Menu and their pages) -->
+  <!-- Short labels for connected buttons, where the full option names don't fit -->
+  <string name="NggramComposeLongPressQuick">Quick</string>
+  <string name="NggramComposeLongPressCompact">Compact</string>
+  <string name="NggramComposeInlineVideoAuto">Auto (muted)</string>
+  <!-- Accessibility actions of a row that can be reordered -->
+  <string name="NggramComposeMoveUp">Move up</string>
+  <string name="NggramComposeMoveDown">Move down</string>
+</resources>

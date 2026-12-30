@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- NGgram: the user's own topics layout for a forum (group profile → Topics, NggramForums.promptTopicsView) -->
+<resources>
+  <string name="NggramTopicsViewGroup">Group\'s choice (%1$s)</string>
+  <string name="NggramTopicsViewDesc">How this group\'s topics show for you: Tabs above or beside the messages, or List as a list of chats. Only you see this; the group stays the same for everyone else.</string>
+  <string name="NggramTopicsLayoutMenu">Show topics as…</string>
+  <!-- The message box under All in a chat with a bot that has topics -->
+  <string name="NggramBotTopicPlaceholder">Start a new topic</string>
+  <!-- Several topics selected in the topic list; %1$s how many -->
+  <string name="NggramDeleteTopics">Delete topics</string>
+  <string name="NggramDeleteTopicsConfirm">Delete %1$s topics and all their messages?</string>
+  <string name="NggramTopicsViewBotDesc">How this bot\'s topics show for you: Tabs above or beside the messages, or List as a list of chats.</string>
+</resources>

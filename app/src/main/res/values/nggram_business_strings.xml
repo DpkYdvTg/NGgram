@@ -1,0 +1,180 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- NGgram: Telegram Business (included with Premium): quick replies, see NggramQuickReplies and QuickRepliesPage -->
+<resources>
+  <string name="NggramPremiumBusiness">Telegram Business</string>
+  <string name="NggramPremiumBusinessInfo">Quick replies, greeting and away messages, opening hours, location, intro, chat links, chatbots</string>
+  <string name="NggramBusinessInfo">Telegram sends greeting and away messages for you, from your quick replies, in private chats with people.</string>
+  <string name="NggramBusinessNone">None yet</string>
+  <string name="NggramBusinessOn">On</string>
+  <string name="NggramBusinessOff">Off</string>
+  <string name="NggramBusinessSaved">Saved</string>
+  <string name="NggramBusinessSaveFailed">That couldn\'t be saved. Try again later.</string>
+  <string name="NggramBusinessAddMessage">Add a message</string>
+
+  <string name="NggramBusinessRecipients">Recipients</string>
+  <string name="NggramBusinessAllChats">All private chats</string>
+  <string name="NggramBusinessAllChatsInfo">Except the ones picked below</string>
+  <string name="NggramBusinessOnlySelected">Only selected chats</string>
+  <string name="NggramBusinessOnlySelectedInfo">The ones picked below</string>
+  <string name="NggramBusinessExcluded">Excluded chats</string>
+  <string name="NggramBusinessIncluded">Included chats</string>
+  <string name="NggramBusinessExistingChats">Existing chats</string>
+  <string name="NggramBusinessNewChats">New chats</string>
+  <string name="NggramBusinessContacts">Contacts</string>
+  <string name="NggramBusinessNonContacts">Non-contacts</string>
+  <string name="NggramBusinessExcludeChats">Exclude people</string>
+  <string name="NggramBusinessIncludeChats">Add people</string>
+  <string name="NggramBusinessRemoveChat">Remove</string>
+
+  <string name="NggramBusinessGreeting">Greeting message</string>
+  <string name="NggramBusinessGreetingSwitch">Send greeting message</string>
+  <string name="NggramBusinessGreetingInfo">Greet people when they message you for the first time, or after a while without messages.</string>
+  <string name="NggramBusinessGreetingMessage">Greeting message (/hello)</string>
+  <string name="NggramBusinessGreetingNoMessage">Add the greeting message first.</string>
+  <string name="NggramBusinessInactivity">Send after no activity</string>
+  <string name="NggramBusinessInactivityTitle">For</string>
+  <string name="NggramBusinessInactivityInfo">The greeting goes to a chat with no messages for this long.</string>
+
+  <string name="NggramBusinessAway">Away message</string>
+  <string name="NggramBusinessAwaySwitch">Send away message</string>
+  <string name="NggramBusinessAwayInfo">Reply automatically when people message you while you are away.</string>
+  <string name="NggramBusinessAwayMessage">Away message (/away)</string>
+  <string name="NggramBusinessAwayNoMessage">Add the away message first.</string>
+  <string name="NggramBusinessSchedule">When</string>
+  <string name="NggramBusinessScheduleAlways">Always</string>
+  <string name="NggramBusinessScheduleOutside">Outside of opening hours</string>
+  <string name="NggramBusinessScheduleOutsideNoHours">Set your opening hours first</string>
+  <string name="NggramBusinessScheduleCustom">Between two dates</string>
+  <string name="NggramBusinessScheduleStart">From</string>
+  <string name="NggramBusinessScheduleEnd">Until</string>
+  <string name="NggramBusinessOfflineOnly">Only when offline</string>
+  <string name="NggramBusinessOfflineOnlyInfo">Not sent if you were online in the last 10 minutes</string>
+
+  <item name="btn_nggramBusinessClosed" type="id"/>
+  <item name="btn_nggramBusinessAllDay" type="id"/>
+  <item name="btn_nggramBusinessSetHours" type="id"/>
+  <string name="NggramBusinessNotSet">Not set</string>
+  <string name="NggramBusinessRemove">Remove</string>
+  <string name="NggramBusinessHours">Opening hours</string>
+  <string name="NggramBusinessHoursSwitch">Show opening hours</string>
+  <string name="NggramBusinessHoursInfo">Your profile shows when you are open, in Telegram\'s apps. The away message can follow these hours.</string>
+  <string name="NggramBusinessTimeZone">Time zone</string>
+  <string name="NggramBusinessDaysHeader">Days</string>
+  <string name="NggramBusinessClosed">Closed</string>
+  <string name="NggramBusinessOpenAllDay">Open 24 hours</string>
+  <string name="NggramBusinessSetHours">Set hours</string>
+  <string name="NggramBusinessFromTo">%1$s – %2$s</string>
+  <string name="NggramBusinessOpensAt">%1$s: opens at</string>
+  <string name="NggramBusinessClosesAt">%1$s: closes at</string>
+  <string name="NggramBusinessHoursAllClosed">Open at least one day, or turn opening hours off.</string>
+  <string name="NggramBusinessLocation">Location</string>
+  <string name="NggramBusinessAddress">Address</string>
+  <string name="NggramBusinessAddressHint">Street, city</string>
+  <string name="NggramBusinessLocationInfo">Your profile shows this address, in Telegram\'s apps.</string>
+  <string name="NggramBusinessLocationRemove">Remove location</string>
+  <string name="NggramBusinessLocationRemoveInfo">Your address will no longer show on your profile.</string>
+
+  <string name="NggramBusinessIntro">Intro</string>
+  <string name="NggramBusinessIntroTitle">Title</string>
+  <string name="NggramBusinessIntroTitleDefault">No messages here yet…</string>
+  <string name="NggramBusinessIntroMessage">Message</string>
+  <string name="NggramBusinessIntroMessageDefault">Send a message or tap the greeting below.</string>
+  <string name="NggramBusinessIntroInfo">People see this in an empty chat with you, before they write. Empty fields show Telegram\'s own text.</string>
+  <string name="NggramBusinessIntroRemoveSticker">Remove the sticker</string>
+  <string name="NggramBusinessIntroStickerInfo">The intro has a sticker (picked in another app)</string>
+  <string name="NggramBusinessIntroReset">Reset to default</string>
+
+  <string name="NggramBusinessLinks">Chat links</string>
+  <string name="NggramBusinessLinksShort">Links that start a chat with a typed message</string>
+  <string name="NggramBusinessLinksInfo">A link opens a chat with you with your message already typed, ready to send.</string>
+  <string name="NggramBusinessLinksYours">Your links</string>
+  <string name="NggramBusinessLinksEmpty">No chat links yet</string>
+  <string name="NggramBusinessLinksFull">You can have up to %1$d chat links.</string>
+  <string name="NggramBusinessLinkNew">New link</string>
+  <string name="NggramBusinessLinkNewInfo">The message, then a title only you see</string>
+  <string name="NggramBusinessLinkMessage">Message</string>
+  <string name="NggramBusinessLinkMessageHint">What the chat starts with</string>
+  <string name="NggramBusinessLinkTitle">Title</string>
+  <string name="NggramBusinessLinkTitleHint">Only you see it (optional)</string>
+  <string name="NggramBusinessLinkEdit">Edit</string>
+  <string name="NggramBusinessLinkDelete">Delete link</string>
+  <string name="NggramBusinessLinkDeleteInfo">The link will stop working.</string>
+
+  <string name="NggramBusinessBot">Chatbots</string>
+  <string name="NggramBusinessBotShort">A bot that answers in your chats</string>
+  <string name="NggramBusinessBotName">Bot</string>
+  <string name="NggramBusinessBotNone">None</string>
+  <string name="NggramBusinessBotNameHint">Bot username</string>
+  <string name="NggramBusinessBotInfo">A bot made for Telegram Business can answer in your private chats for you, in the chats and with the rights you pick.</string>
+  <string name="NggramBusinessBotNotFound">There is no @%1$s.</string>
+  <string name="NggramBusinessBotCantConnect">@%1$s can\'t be connected: it isn\'t made for Telegram Business.</string>
+  <string name="NggramBusinessBotRights">What the bot may do</string>
+  <string name="NggramBusinessBotDisconnect">Disconnect the bot</string>
+  <string name="NggramBusinessBotDisconnectInfo">The bot will no longer see or answer your chats.</string>
+  <string name="NggramBusinessBotDisconnectConfirm">Disconnect</string>
+  <!-- The bar in a chat the connected bot works in (com.dpkydv.nggram.business.NggramBusinessBotBar) -->
+  <string name="NggramBizBotAnswers">Answers in this chat for you</string>
+  <string name="NggramBizBotReads">Can read this chat</string>
+  <string name="NggramBizBotPaused">Paused in this chat</string>
+  <string name="NggramBizBotPause">Pause</string>
+  <string name="NggramBizBotResume">Resume</string>
+  <string name="NggramBizBotOptions">Bot options</string>
+  <string name="NggramBizBotManage">Manage bot</string>
+  <string name="NggramBizBotRemove">Remove from this chat</string>
+  <string name="NggramBizBotRemoveInfo">%1$s will no longer see or answer this chat. You can add the chat back on Telegram Business, Chatbots.</string>
+  <string name="NggramBotCanReply">Reply to messages</string>
+  <string name="NggramBotCanRead">Mark messages as read</string>
+  <string name="NggramBotCanDeleteSent">Delete its messages</string>
+  <string name="NggramBotCanDeleteAll">Delete any message</string>
+  <string name="NggramBotCanEditName">Edit your name</string>
+  <string name="NggramBotCanEditBio">Edit your bio</string>
+  <string name="NggramBotCanEditPhoto">Edit your profile photo</string>
+  <string name="NggramBotCanEditUsername">Edit your username</string>
+  <string name="NggramBotCanViewGifts">See your gifts and Stars</string>
+  <string name="NggramBotCanSellGifts">Sell your gifts</string>
+  <string name="NggramBotCanGiftSettings">Change your gift settings</string>
+  <string name="NggramBotCanTransferGifts">Transfer and upgrade gifts</string>
+  <string name="NggramBotCanTransferStars">Transfer Stars</string>
+  <string name="NggramBotCanStories">Post and manage stories</string>
+
+  <item name="btn_nggramBusinessHours" type="id"/>
+  <item name="btn_nggramBusinessLocation" type="id"/>
+  <item name="btn_nggramBusinessOpenMap" type="id"/>
+  <string name="NggramBusinessOpen24">Open 24 hours</string>
+  <string name="NggramBusinessOpenUntil">Open now, until %1$s</string>
+  <string name="NggramBusinessClosedOpensAt">Closed, opens at %1$s</string>
+  <string name="NggramBusinessClosedOpensDay">Closed, opens %1$s at %2$s</string>
+  <string name="NggramBusinessOpenMap">Open in maps</string>
+  <string name="NggramBusinessNoMaps">There is no maps app to open it.</string>
+
+  <string name="NggramQuickReplies">Quick replies</string>
+  <string name="NggramQuickRepliesInfo">Save messages under a shortcut and send them in one tap: type / in a chat with a person and pick the shortcut.</string>
+  <string name="NggramQuickRepliesYours">Your quick replies</string>
+  <string name="NggramQuickRepliesEmpty">No quick replies yet</string>
+  <string name="NggramQuickRepliesFull">You can have up to %1$d quick replies.</string>
+  <string name="NggramQuickReplyNew">New quick reply</string>
+  <string name="NggramQuickReplyNewInfo">A shortcut name, then its messages</string>
+  <string name="NggramQuickReplyNameHint">Shortcut, like hello</string>
+  <string name="NggramQuickReplyNameConfirm">Next</string>
+  <string name="NggramQuickReplyNameTaken">You already have /%1$s.</string>
+  <string name="NggramQuickReplyNameInvalid">Use up to 32 letters, digits or underscores (_), without spaces.</string>
+  <string name="NggramQuickReplyMessages">Messages</string>
+  <string name="NggramQuickReplyNoMessages">No messages yet. Add the first one: the quick reply is saved with it.</string>
+  <string name="NggramQuickReplyNotSaved">Not saved</string>
+  <string name="NggramQuickReplyOther">Message</string>
+  <string name="NggramQuickReplyMore">%1$s, and %2$d more</string>
+  <string name="NggramQuickReplyAdd">Add a message</string>
+  <string name="NggramQuickReplyAddInfo">They are sent in this order</string>
+  <string name="NggramQuickReplyAddConfirm">Add</string>
+  <string name="NggramQuickReplyMessageHint">Message</string>
+  <string name="NggramQuickReplyFull">A quick reply holds up to %1$d messages.</string>
+  <string name="NggramQuickReplyEdit">Edit message</string>
+  <string name="NggramQuickReplyMessageOptions">Message options</string>
+  <string name="NggramQuickReplyMessageNumber">Message %1$d of %2$d</string>
+  <string name="NggramQuickReplyUse">In a chat with a person, type /%1$s and tap it to send these messages.</string>
+  <string name="NggramQuickReplyRename">Rename</string>
+  <string name="NggramQuickReplyDelete">Delete quick reply</string>
+  <string name="NggramQuickReplyDeleteInfo">/%1$s and its messages will be deleted.</string>
+  <string name="NggramQuickReplyFailed">That didn\'t work. Try again later.</string>
+  <string name="NggramQuickReplySendFailed">The quick reply couldn\'t be sent.</string>
+</resources>

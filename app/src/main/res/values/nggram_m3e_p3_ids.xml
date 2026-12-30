@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <!-- NGgram M3E stage 2, part 3: chat list, drawer, profile, topics -->
+  <item type="id" name="nggram_m3e_p3_surface" />
+  <item type="id" name="btn_nggramProfileMessage" />
+  <item type="id" name="btn_nggramProfileCall" />
+  <item type="id" name="btn_nggramProfileMute" />
+  <item type="id" name="btn_nggramProfileSearch" />
+  <item type="id" name="btn_nggramProfileShare" />
+  <item type="id" name="btn_nggramProfileDiscuss" />
+</resources>

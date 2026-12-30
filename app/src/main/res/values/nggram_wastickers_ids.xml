@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <!-- NGgram: Add to WhatsApp in the sticker pack sheet's ⋮ (StickersListController, com.dpkydv.nggram.wastickers) -->
+  <item type="id" name="btn_nggramAddToWhatsApp" />
+  <!-- NGgram: which WhatsApp gets the pack, when both are installed (NggramWaStickerExport.start) -->
+  <item type="id" name="btn_nggramWhatsApp" />
+  <item type="id" name="btn_nggramWhatsAppBusiness" />
+</resources>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <!-- NGgram: Undo send (Messages > Message box), see com.dpkydv.nggram.chats.NggramUndoSend -->
+  <item type="id" name="btn_nggramUndoSend" />
+  <item type="id" name="btn_nggramUndoSendNow" />
+  <item type="id" name="btn_nggramUndoSendExclude" />
+  <item type="id" name="btn_nggramUndoSendVoice" />
+  <item type="id" name="btn_nggramUndoSendDiscard" />
+  <!-- Debug builds only: the long-press menu of Send -->
+  <item type="id" name="btn_nggramUndoSendDebugCrashHold" />
+  <item type="id" name="btn_nggramUndoSendDebugCrashSend" />
+  <item type="id" name="btn_nggramUndoSendDebugFailRestore" />
+</resources>

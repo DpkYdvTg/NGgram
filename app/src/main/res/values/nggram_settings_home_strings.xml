@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <!-- NGgram: the main Settings page with Expressive design: quick switches, then a list or cards (Appearance > Settings page) -->
+  <string name="NggramSettingsHome">Settings page</string>
+  <string name="NggramSettingsHomeList">List</string>
+  <string name="NggramSettingsHomeCards">Cards</string>
+  <string name="NggramSettingsHomeInfo">How the first page of Settings looks. Both have quick switches at the top: tap one to turn it on or off, hold it to open its page.</string>
+  <string name="NggramSettingsAccount">Account</string>
+  <string name="NggramQuickGhost">Ghost mode</string>
+  <string name="NggramQuickFrost">Frosted bars</string>
+  <string name="NggramQuickDataSaver">Data saver</string>
+  <string name="NggramQuickFolderTabs">Folder tabs</string>
+  <string name="NggramQuickOpen">Open its page</string>
+  <string name="NggramCardNotifications">Notifications</string>
+  <string name="NggramCardPrivacy">Privacy</string>
+  <string name="NggramCardFolders">Folders</string>
+  <string name="NggramCardData">Data</string>
+  <string name="NggramCardLanguage">Language</string>
+  <string name="NggramCardAppearanceSub">Themes, font, motion</string>
+  <string name="NggramSearchKwSettingsHome">settings look|cards|settings cards|quick switches|quick toggles|settings list|tiles</string>
+</resources>

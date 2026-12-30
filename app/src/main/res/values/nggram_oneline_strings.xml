@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <!-- Chat list view: One line, Two lines (ChatListStyle1), Three lines (ChatListStyle2), Bigger text -->
+  <string name="NggramChatListView">Chat list view</string>
+  <string name="NggramChatListOneLine">One line</string>
+  <string name="NggramChatListBigText">Bigger text</string>
+  <string name="NggramChatListBigTextSub">Larger photos and text with three lines</string>
+  <string name="NggramChatListBigTextOff">Only with three lines</string>
+  <string name="NggramChatListViewInfo">One line fits the most chats on screen. Two and three lines also show the last message.</string>
+  <string name="NggramChatListPreview">A small chat list with your choices</string>
+  <string name="NggramPreviewCommunity">Book club</string>
+  <string name="NggramPreviewCommunityChats">General, Meetups and 2 more</string>
+  <string name="NggramPreviewCommunityOne">Book club: General</string>
+  <string name="NggramPreviewCommunityText">Next one on Friday?</string>
+  <string name="NggramPreviewCommunityTwo">Book club: Meetups</string>
+  <string name="NggramPreviewOther">Leo</string>
+</resources>

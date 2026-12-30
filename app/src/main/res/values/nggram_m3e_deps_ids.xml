@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <!-- NGgram: settings that depend on other settings (NggramSettingDeps) -->
+  <item type="id" name="btn_nggramAutoNightMode" />
+  <item type="id" name="btn_nggramPaneInfo" />
+  <item type="id" name="btn_nggramProxyRulesInfo" />
+</resources>

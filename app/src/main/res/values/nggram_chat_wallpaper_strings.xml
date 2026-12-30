@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- NGgram: a wallpaper for one chat (Telegram's chat background), see MessagesController.nggramPickChatWallpaper -->
+<resources>
+  <item name="btn_nggramChatWallpaper" type="id"/>
+  <item name="btn_nggramChatWallpaperReset" type="id"/>
+  <item name="btn_nggramWallpaperForMe" type="id"/>
+  <item name="btn_nggramWallpaperForBoth" type="id"/>
+  <string name="NggramChatWallpaper">Set wallpaper</string>
+  <string name="NggramChatWallpaperReset">Reset wallpaper</string>
+  <string name="NggramChatWallpaperResetInfo">This chat shows your app wallpaper again.</string>
+  <string name="NggramChatWallpaperAsk">Use this wallpaper in your chat with %1$s?</string>
+  <string name="NggramChatWallpaperForMe">Set for me</string>
+  <string name="NggramChatWallpaperForBoth">Set for me and %1$s</string>
+  <string name="NggramChatWallpaperSet">Wallpaper set</string>
+  <string name="NggramChatWallpaperFailed">The wallpaper couldn\'t be changed. Try again later.</string>
+  <string name="NggramChatWallpaperNoPhoto">Pick one of these wallpapers for a chat.</string>
+</resources>

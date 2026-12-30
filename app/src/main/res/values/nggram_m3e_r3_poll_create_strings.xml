@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <!-- NGgram: the New poll page with Expressive design (CreatePollController, NggramM3PollCreate) -->
+  <string name="NggramM3PollAddOption">Add an option</string>
+  <string name="NggramM3PollRemoveOption">Remove option</string>
+  <string name="NggramM3PollReorderOption">Drag to reorder</string>
+</resources>

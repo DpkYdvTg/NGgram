@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <!-- NGgram: Select text, part of a message's text selected right in its bubble, see com.dpkydv.nggram.chats.NggramTextSelection -->
+
+  <!-- The message menu: starts the selection on the word tapped -->
+  <string name="NggramSelText">Select text</string>
+  <!-- The toolbar over the selection (Copy, Quote, Translate and Share are the app's own words) -->
+  <string name="NggramSelAll">Select all</string>
+  <!-- The snackbar after Copy -->
+  <string name="NggramSelCopied">Copied</string>
+
+  <!-- Settings → NGgram → Chats and messages → Gestures -->
+  <string name="NggramSelTextDrag">Select text by dragging</string>
+  <string name="NggramSelTextDragSub">Hold text and drag; held still, long press works as before</string>
+  <!-- Settings search: other words the setting is found by -->
+  <string name="NggramSearchKwSelectText">select text, text selection, copy part, partial copy, copy a word, highlight text, drag to select</string>
+  <string name="NggramSelForward">Forward</string>
+  <string name="NggramSelMore">More</string>
+  <string name="NggramSelBack">Back</string>
+  <string name="NggramSelShareApps">Share to other apps</string>
+</resources>

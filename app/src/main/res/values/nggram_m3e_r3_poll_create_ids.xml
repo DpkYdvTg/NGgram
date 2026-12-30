@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <!-- NGgram: the New poll page with Expressive design (NggramM3PollCreate): an option row's handle and remove button -->
+  <item type="id" name="nggram_m3e_poll_drag" />
+  <item type="id" name="nggram_m3e_poll_remove" />
+</resources>

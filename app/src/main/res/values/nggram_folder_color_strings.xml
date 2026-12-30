@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- NGgram: a folder's tag color (Telegram Premium), in the folder editor -->
+<resources>
+  <item name="btn_nggramFolderColor" type="id"/>
+  <string name="NggramFolderTagColor">Tag color</string>
+  <string name="NggramFolderTagColorInfo">The tag next to chats in your chat list. Tags show while Folder tags is on (Settings › Premium, Stars and Business).</string>
+  <string name="NggramFolderTagsOffHint">Folder tags are off: turn them on in Settings › Premium, Stars and Business to see this color</string>
+</resources>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- NGgram: the composer's selection toolbar, see InputView -->
+<resources>
+  <item name="btn_nggramTextFormatting" type="id"/>
+  <string name="NggramTextFormatting">Formatting</string>
+</resources>

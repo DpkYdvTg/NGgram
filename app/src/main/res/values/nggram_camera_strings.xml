@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <!-- NGgram Camera X: CameraX with lenses, the phone's camera modes, focus and exposure (com.dpkydv.nggram.camera) -->
+
+  <!-- Camera type, next to Legacy and System -->
+  <string name="NggramCameraTypeX">Camera X</string>
+  <string name="NggramCameraNight">Night</string>
+  <string name="NggramCameraPhoto">Photo</string>
+  <string name="NggramCameraPortrait">Portrait</string>
+  <string name="NggramCameraHdr">HDR</string>
+  <string name="NggramCameraLocked">Focus and exposure locked</string>
+  <string name="NggramCameraNoVideo">%1$s takes photos only. Switch to Photo to record a video.</string>
+  <!-- TalkBack: a lens chip, "0.6× zoom" -->
+  <string name="NggramCameraLensA11y">%1$s zoom</string>
+  <!-- Camera settings, with Camera X: video choices (CameraManagerX.nggramNewVideoCapture) -->
+  <string name="NggramCameraVideo4k">4K video, where the camera can</string>
+  <string name="NggramCameraVideo60">60 fps video, where the camera can</string>
+  <item name="btn_nggramCameraVideo4k" type="id" />
+  <item name="btn_nggramCameraVideo60" type="id" />
+</resources>

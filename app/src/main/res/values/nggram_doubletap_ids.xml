@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <!-- NGgram: Double tap to react (Messages > Gestures, NggramSettings.doubleTapReact) -->
+  <item type="id" name="btn_nggramDoubleTapReact" />
+  <!-- NGgram: Double tap on your messages (btn_nggramDoubleTapReact is Double tap on received messages now) -->
+  <item type="id" name="btn_nggramDoubleTapOwn" />
+  <!-- NGgram: Edit in the Double tap on your messages picker -->
+  <item type="id" name="btn_nggramDoubleTapEdit" />
+  <!-- NGgram: Double tap reaction under it (the account's default reaction, NggramDoubleTapReaction) -->
+  <item type="id" name="btn_nggramDoubleTapReaction" />
+</resources>

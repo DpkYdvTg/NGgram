@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="NggramTopicSearchFrom">Messages from %1$s</string>
+  <string name="NggramTopicSearchTopics">Topics</string>
+  <string name="NggramTopicSearchMessages">Messages</string>
+  <string name="NggramTopicSearchFilter">From: %1$s</string>
+</resources>

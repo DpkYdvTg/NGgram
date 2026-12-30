@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- NGgram: the chat's ⋮ menu, trimmed to what the user wants (com.dpkydv.nggram.chats.NggramChatMenu) -->
+<resources>
+  <string name="NggramChatMenu">Chat menu</string>
+  <string name="NggramChatMenuInfo">Choose what the ⋮ menu in a chat shows, and drag an option by its handle, or hold it, to change the order. You can also hold any option in the menu itself and arrange it right there. Rarely used options wait under More, which opens in the menu. An option still only shows where it applies, like Leave group in groups or Recent Actions for admins.</string>
+  <string name="NggramChatMenuMoreItem">More</string>
+  <string name="NggramChatMenuIcons">Buttons at the top</string>
+  <string name="NggramChatMenuIconsSub">Search, Mute, Translate and Snooze in one row. When you hold a chat: Mute, Pin, Archive and Mark as read</string>
+  <string name="NggramMenuFoldOpen">Open</string>
+  <string name="NggramMenuFoldClosed">Closed</string>
+  <string name="NggramChatMenuMute">Mute or unmute</string>
+  <string name="NggramChatMenuLinked">Linked group or channel</string>
+  <string name="NggramChatMenuLeave">Leave or delete chat</string>
+  <string name="NggramHomeScreen">Add to Home Screen</string>
+  <string name="NggramHomeScreenUnsupported">Your launcher can\'t add shortcuts</string>
+  <string name="NggramEmojiSearch">Search emoji</string>
+  <string name="NggramEmojiSearchNone">No emoji found</string>
+  <string name="NggramEmojiSearchBack">Back to emoji</string>
+  <string name="NggramFullScreenCallsPrompt">Calls can\'t ring while NGgram is closed. Allow full-screen notifications for NGgram so incoming calls ring on the lock screen and over other apps.</string>
+  <string name="NggramFullScreenCallsAllow">Allow full-screen calls</string>
+  <string name="NggramFullScreenCallsLater">Not now</string>
+  <string name="NggramFullScreenCallsRow">Allow full-screen calls</string>
+  <string name="NggramFullScreenCallsRowInfo">Full-screen notifications are off for NGgram, so calls that come while it is closed don\'t ring on the lock screen.</string>
+  <string name="NggramFullScreenCallsPromptReset">NGgram was updated and Android turned off its full-screen notifications, so calls can\'t ring on the lock screen or over other apps. Turn them on again?</string>
+  <string name="NggramFullScreenCallsWarning">Calls can\'t ring full screen</string>
+  <string name="NggramFullScreenCallsWarningHint">Tap to allow full-screen notifications</string>
+  <string name="NggramFullScreenCallsBannerText">Calls that come while NGgram is closed or the screen is locked only show a small notification.</string>
+  <string name="NggramFullScreenCallsBannerTextReset">Android turned off full-screen notifications for NGgram after the update, so calls that come while it is closed or the screen is locked only show a small notification.</string>
+  <string name="NggramFullScreenCallsBannerAction">Allow</string>
+  <string name="NggramFullScreenCallsBannerHide">Don\'t show again</string>
+  <string name="NggramFullScreenCallsBadgeDescription">%1$s, calls can\'t ring full screen</string>
+</resources>

@@ -1,0 +1,5124 @@
+NggramAbout	關於
+NggramAboutBasedOn	以 Telegram X 為基礎
+NggramAboutBasedOnInfo	開放原始碼，GPLv3
+NggramAboutCredits	NGgram 將 AyuGram、NagramX 和 exteraGram 的功能加入 Telegram X，並以 TDLib 建構。與 Telegram 沒有關聯。
+NggramAboutGroup	加入 NGgram 群組
+NggramAboutGroupInfo	取得協助並分享您的想法
+NggramAboutSupport	支持 NGgram
+NggramAboutSupportInfo	加星號、分享、協助翻譯
+NggramAboutUpToDate	已是最新版本
+NggramAboutUpdateAvailable	有可用的更新
+NggramAboutUpdateChecking	正在檢查…
+NggramAboutUpdateReady	可以安裝了
+NggramAboutUpdatesOff	更新已關閉
+NggramAboutVersion	版本
+NggramAccountSwipe	滑動大頭貼切換帳號
+NggramAccountSwipeDone	已切換至 %1$s
+NggramAccountSwipeNext	切換到下一個帳號
+NggramAccountSwipeOff	需要您的大頭貼：「您的個人檔案」已關閉
+NggramAccountSwipePrevious	切換到上一個帳號
+NggramAccountSwipeSub	向上滑到下一個帳號，向下滑到上一個
+NggramAccountSwipeTo	切換至 %1$s
+NggramActivity	互動
+NggramActivityA11yUnread	%1$s，未讀
+NggramActivityAll	全部
+NggramActivityAllChats	所有對話
+NggramActivityAllCleared	已清除互動
+NggramActivityAllTitle	所有互動
+NggramActivityBadge	未讀數字
+NggramActivityBadgeInfo	在導覽列、側邊選單和頂端的「互動」上顯示數量
+NggramActivityBarOff	關閉
+NggramActivityCatchingUp	正在補齊互動 · %1$d / %2$d 個對話
+NggramActivityCaughtUp	全部看完了
+NggramActivityChatHidden	已隱藏 %1$s 的互動
+NggramActivityChatItemsMany	%1$d 則
+NggramActivityChatItemsNew	%1$s · %2$d 則新的
+NggramActivityChatItemsOne	1 則
+NggramActivityChatNoItems	目前沒有內容
+NggramActivityChatShown	已重新顯示 %1$s 的互動
+NggramActivityChatUnavailable	無法使用此對話
+NggramActivityChats	對話
+NggramActivityChatsEmpty	還沒有任何對話有互動
+NggramActivityChatsHeader	有互動的對話
+NggramActivityChatsHint	長按對話即可永久隱藏它的互動。
+NggramActivityChatsTitle	顯示這些對話的互動
+NggramActivityChooseChats	選擇對話
+NggramActivityClear	清除
+NggramActivityClearAll	清除互動
+NggramActivityClearAllButton	清除
+NggramActivityClearAllConfirm	要清除互動嗎？
+NggramActivityClearAllInfo	移除保存在這部裝置上的列表。訊息仍會留在各自的對話中。
+NggramActivityClearRead	清除已讀項目
+NggramActivityCleared	已清除
+NggramActivityClearedMany	已清除 %1$d 則
+NggramActivityClearedOne	已清除 1 則
+NggramActivityCouldNotUpdate	無法更新
+NggramActivityDebugFlood	模擬 Telegram 等待（2 分鐘）
+NggramActivityDebugThrow	模擬收集器錯誤
+NggramActivityDebugThrowInfo	每次更新時互動都會失敗，但對話應該仍會更新。
+NggramActivityDeleted	已刪除的訊息
+NggramActivityEarlier	更早
+NggramActivityEmpty	還沒有互動
+NggramActivityEmptyMentions	沒有提及
+NggramActivityEmptyReactions	沒有表情回應
+NggramActivityEmptyReplies	沒有回覆
+NggramActivityEmptyText	所有群組中對您的提及、回覆與表情回應，都會顯示在這裡。
+NggramActivityGhostNote	幽靈模式已開啟。從這裡開啟互動不會送出已讀回條。
+NggramActivityHeader	在對話列表頂端
+NggramActivityHeaderInfo	導覽列沒有「互動」時，在對話列表上方顯示鈴鐺
+NggramActivityHiddenChats	排除的對話
+NggramActivityHiddenCountMany	%1$d 個對話
+NggramActivityHiddenCountOne	1 個對話
+NggramActivityHiddenEmpty	沒有排除的對話
+NggramActivityHideChat	隱藏 %1$s 的互動
+NggramActivityIncludeDiscussion	頻道留言
+NggramActivityIncludeDiscussionInfo	您在頻道貼文下留言所收到的回覆，以及「回覆」對話
+NggramActivityIncludeMuted	已靜音的對話
+NggramActivityIncludeMutedInfo	也包括您設為靜音的對話。仍會通知您的提及一律顯示。
+NggramActivityIncludeReactions	表情回應
+NggramActivityIncludeReactionsInfo	別人對您訊息的表情回應，也包括私人對話
+NggramActivityLocalNote	互動只保存在這部裝置上，不會包含在備份中。
+NggramActivityLookBack	尋找較早的提及
+NggramActivityLookBackInfo	只執行一次：在您最活躍的 30 個群組中尋找最近一個月的提及，每分鐘處理幾個對話
+NggramActivityMarkAllButton	標示為已讀
+NggramActivityMarkAllConfirm	要全部標示為已讀嗎？
+NggramActivityMarkAllMentions	將所有提及標示為已讀
+NggramActivityMarkAllMixedMany	其中 %1$d 個處於幽靈模式，只會在這部裝置上標示為已讀。
+NggramActivityMarkAllMixedOne	其中 1 個處於幽靈模式，只會在這部裝置上標示為已讀。
+NggramActivityMarkAllReactions	將所有表情回應標示為已讀
+NggramActivityMarkAllRead	全部標示為已讀
+NggramActivityMarkAllReplies	將所有回覆標示為已讀
+NggramActivityMarkAllTextMany	%1$d 個對話中的提及、回覆與表情回應會在您所有的裝置上標示為已讀。
+NggramActivityMarkAllTextOne	1 個對話中的提及、回覆與表情回應會在您所有的裝置上標示為已讀。
+NggramActivityMarkAllTogether	Telegram 會將提及和回覆一起標示為已讀。
+NggramActivityMarkLeftMany	還有 %1$d 個對話未讀。再點一下即可標示。
+NggramActivityMarkLeftOne	還有 1 個對話未讀。再點一下即可標示。
+NggramActivityMarkPartialMany	Telegram 要求稍候。伺服器上還有 %1$d 個對話未讀。
+NggramActivityMarkPartialOne	Telegram 要求稍候。伺服器上還有 1 個對話未讀。
+NggramActivityMarkRead	標示為已讀
+NggramActivityMarkUnread	標示為未讀
+NggramActivityMarked	已標示為已讀
+NggramActivityMarking	正在標示 %1$d 個對話…
+NggramActivityMentioned	提及了您：%1$s
+NggramActivityMentions	提及
+NggramActivityMessageDeleted	這則訊息已刪除
+NggramActivityNavBar	在導覽列
+NggramActivityNavBarInfo	在「導覽列」頁面可和其他分頁一起開啟它的分頁；側邊選單有「互動」時，側邊導覽列也會有。對話列表上方的鈴鐺在「對話列表 › 頂端按鈕」中設定。
+NggramActivityNavBarTab	一個分頁
+NggramActivityNeedsOn	請先開啟「互動」
+NggramActivityNew	互動，%1$d 則新的
+NggramActivityNewPillMany	↑ %1$d 則新的
+NggramActivityNewPillOne	↑ 1 則新的
+NggramActivityNothingRead	沒有已讀項目
+NggramActivityOff	互動已關閉
+NggramActivityOffline	正在等待網路
+NggramActivityOneAndOther	%1$s 和另外 %2$d 人
+NggramActivityOneAndOthers	%1$s 和另外 %2$d 人
+NggramActivityOnlyThisChat	只看這個對話
+NggramActivityOpen	在對話中開啟
+NggramActivityOpenChat	開啟對話
+NggramActivityPaused	Telegram 要求稍候，將在 %1$s後繼續。
+NggramActivityPreview	依您的選擇顯示的互動頁面
+NggramActivityReacted	對您的訊息回應了 %1$s
+NggramActivityReactions	表情回應
+NggramActivityReadLocally	只在這部裝置上標示為已讀（幽靈模式）
+NggramActivityReplied	回覆：%1$s
+NggramActivityReplies	回覆
+NggramActivitySection	互動與提醒
+NggramActivitySectionSummary	提及、回覆、已延後的對話
+NggramActivitySettings	互動設定
+NggramActivityShow	顯示互動
+NggramActivityShowAllChats	顯示所有對話
+NggramActivityShowInfo	提及、回覆與表情回應集中在一處
+NggramActivitySomeone	某人
+NggramActivityThisWeek	本週
+NggramActivityTryAgainIn	請在 %1$s後再試
+NggramActivityTurnOn	開啟
+NggramActivityTwo	%1$s 和 %2$s
+NggramActivityTwoAndOther	%1$s、%2$s 和另外 %3$d 人
+NggramActivityTwoAndOthers	%1$s、%2$s 和另外 %3$d 人
+NggramActivityUnhide	重新顯示互動
+NggramActivityUnread	未讀
+NggramActivityUnreadOnly	只看未讀
+NggramActivityUpdated	已更新
+NggramActivityUpdating	正在更新
+NggramActivityWhereInfo	在「導覽列」頁面可和其他分頁一起開啟它的分頁。對話列表上方的鈴鐺在「對話列表 › 頂端按鈕」中設定。
+NggramActivityYou	您：%1$s
+NggramAddBotAllRights	所有管理員權限
+NggramAddBotAllRightsInfo	您可以授予的所有權限。關閉時：機器人要求的權限
+NggramAddBotAsAdmin	以管理員身分加入
+NggramAddBotAsAdminInfo	群組也適用。頻道一律會以管理員身分加入機器人
+NggramAddBotChats	群組與頻道
+NggramAddBotDoneMany	已加入 %1$d 個對話
+NggramAddBotDoneOne	已加入 %1$s
+NggramAddBotEmpty	沒有您可以新增成員或管理員的群組或頻道。
+NggramAddBotEmptyChannels	這個機器人無法加入群組，也沒有您可以新增管理員的頻道。
+NggramAddBotMemberOnly	%1$s：以成員身分加入（您無法在那裡新增管理員）
+NggramAddBotTitle	加入群組或頻道
+NggramAddFilter	新增過濾器
+NggramAddPeopleHint	新增使用者
+NggramAddedToCommunity	已加入社群
+NggramAddedToCommunityNamed	已加入 %1$s 社群
+NggramAiAlwaysFailed	無法改寫，因此已照原文傳送
+NggramAiAlwaysOff	停止在這個對話中改寫
+NggramAiAlwaysOn	在這個對話中一律使用這種風格
+NggramAiAlwaysStarted	您在這裡傳送的訊息會先以「%1$s」風格改寫
+NggramAiAlwaysStopped	這裡的訊息會恢復照您寫的內容傳送
+NggramAiChooseStyle	選擇風格
+NggramAiEditor	AI 編輯器
+NggramAiEditorInfo	使用 Telegram AI 校正、改寫或翻譯您輸入的內容。在您按下傳送前，不會送出任何內容。
+NggramAiEmojify	加入表情符號
+NggramAiEmptyText	請先輸入訊息
+NggramAiFix	校正錯字與文法
+NggramAiFixTitle	校正後的文字
+NggramAiLimitPremium	已達每日 AI 使用上限，請稍後再試。
+NggramAiLimitText	您已用完今天的免費 AI 文字修改次數。請明天再試，或訂閱 **Telegram Premium** 以大幅提高上限。
+NggramAiLimitTitle	已達每日上限
+NggramAiNothingToFix	沒有發現錯誤
+NggramAiStyle	以特定風格改寫
+NggramAiSummarizing	正在產生摘要…
+NggramAiSummaryLimitText	您已用完今天的免費 AI 摘要次數。請明天再試，或訂閱 **Telegram Premium** 以無限次使用摘要。
+NggramAiSummaryTitle	AI 摘要
+NggramAiSummaryTitleIn	AI 摘要，%1$s
+NggramAiTools	Telegram AI 工具
+NggramAiToolsInfo	「摘要」會出現在訊息選單中；長按傳送按鈕可校正或改寫您的文字。私密對話無法使用。
+NggramAiToolsSub	摘要、校正、改寫
+NggramAiTranslate	翻譯成…
+NggramAiTranslatedTo	已翻譯成%1$s
+NggramAiWorking	正在處理您的文字…
+NggramAlbumPreview	預覽並重新排序
+NggramAlbumRemove	從相簿中移除
+NggramAllAlerts	通知
+NggramAllAlerts1	互動
+NggramAllAlerts1Text	所有提及、回覆和表情回應集中在一處
+NggramAllAlerts2	關鍵字提醒
+NggramAllAlerts2Text	NGgram 執行時，已靜音對話中出現您的關鍵字也會通知
+NggramAllAlerts3	報平安
+NggramAllAlerts3Text	如果您沒有準時報平安，對方會收到警示
+NggramAllAlerts4	不靠 Google
+NggramAllAlerts4Text	透過 ntfy 或其他 UnifiedPush 應用程式
+NggramAllAlerts5	通知圖示
+NggramAllAlerts5Text	NGgram 或 Telegram X 的圖示
+NggramAllAlerts6	通話
+NggramAllAlerts6Text	全螢幕、支援視訊，撥打前會先詢問
+NggramAllChats	對話列表與資料夾
+NggramAllChats1	相片預覽
+NggramAllChats10	滑動切換
+NggramAllChats10Text	沿著導覽列滑動，頁面就會跟著移動
+NggramAllChats11	切換帳號
+NggramAllChats11Text	在導覽列的大頭貼上滑動，或長按後向上滑
+NggramAllChats12	側邊選單
+NggramAllChats12Text	您的選項，您的順序
+NggramAllChats13	為他人取自己的名稱
+NggramAllChats13Text	只有您看得到。在對話的 ⋮ 選單中選擇「在本機重新命名」
+NggramAllChats1Text	開啟對話前就能看到最後一張相片、影片或 GIF
+NggramAllChats2	一行、兩行或三行
+NggramAllChats2Text	一行可以在螢幕上容納最多對話
+NggramAllChats3	向左滑動對話
+NggramAllChats3Text	封存、標示為已讀、置頂、靜音或刪除
+NggramAllChats4	偷看對話
+NggramAllChats4Text	長按大頭貼。預覽會保持開啟，方便您捲動查看
+NggramAllChats5	起始資料夾
+NggramAllChats5Text	開啟 NGgram 時顯示的資料夾
+NggramAllChats6	只留資料夾
+NggramAllChats6Text	「所有對話」可以隱藏
+NggramAllChats7	資料夾圖示與標籤
+NggramAllChats7Text	每個資料夾一個圖示，對話旁顯示標籤（標籤：Telegram Premium）
+NggramAllChats8	頂端按鈕
+NggramAllChats8Text	選擇頂端要放什麼
+NggramAllChats9	底部的導覽列
+NggramAllChats9Text	選擇分頁和順序。長按其中的「設定」可開啟它的選單
+NggramAllChatsLabel	顯示「所有對話」文字
+NggramAllChatsLabelHidden	「所有對話」已隱藏
+NggramAllChatsLabelIcons	資料夾分頁只顯示圖示
+NggramAllChatsLabelNoTabs	資料夾分頁已隱藏
+NggramAllChatsLabelSub	取代圖示
+NggramAllDrive	XDrive
+NggramAllDrive1	把「儲存的訊息」當雲端硬碟
+NggramAllDrive1Text	將您的相片、檔案、筆記和歌曲放進資料夾
+NggramAllDrive2	由 AI 分類
+NggramAllDrive2Text	「用 AI 整理」會建議資料夾，適用於支援 Gemini Nano 的手機，或使用您自己的金鑰
+NggramAllDrive3	新項目自動分類
+NggramAllDrive3Text	收據、程式碼和地點會直接放進對應的資料夾
+NggramAllDrive4	遮住密碼
+NggramAllDrive4Text	看起來像登入資訊的筆記，不會在列表中顯示文字
+NggramAllDrive5	播放您的音樂
+NggramAllDrive5Text	點一首歌，其他歌曲會接著播放
+NggramAllGroups	群組與頻道
+NggramAllGroups1	話題以分頁或列表顯示
+NggramAllGroups10	@all
+NggramAllGroups10Text	在群組中輸入 @all。如果您有置頂權限，所有人都會收到通知，否則是最活躍的 100 人
+NggramAllGroups11	建議的貼文
+NggramAllGroups11Text	核准或拒絕讀者向您頻道建議的內容
+NggramAllGroups1Text	在頂端或側邊。有話題的機器人也適用
+NggramAllGroups2	ID 與日期
+NggramAllGroups2Text	帳號建立的時間（估計），以及對方加入的時間
+NggramAllGroups3	一次處理多個話題
+NggramAllGroups3Text	長按其中一個並選擇「選取」，再一起靜音、關閉或刪除
+NggramAllGroups4	社群
+NggramAllGroups4Text	建立社群：在您擁有的群組或頻道的編輯頁面中選擇「社群」
+NggramAllGroups5	動態消息
+NggramAllGroups5Text	您頻道的貼文，或依您的興趣從整個 Telegram 推薦（可能需要 Telegram Premium）
+NggramAllGroups6	下一個頻道
+NggramAllGroups6Text	在頻道底部上拉，前往下一個未讀頻道
+NggramAllGroups7	清靜的頻道
+NggramAllGroups7Text	可以隱藏貼文下的表情回應
+NggramAllGroups8	投票與待辦清單
+NggramAllGroups8Text	測驗，以及頻道中依國家限制的投票。待辦清單需要 Telegram Premium
+NggramAllGroups9	加入請求
+NggramAllGroups9Text	查看是誰提出請求，包括對方的 ID 和共同群組
+NggramAllLanguage	語言
+NggramAllLanguage1	用您的語言聊天
+NggramAllLanguage1Text	訊息一收到就會翻譯
+NggramAllLanguage2	七種翻譯服務
+NggramAllLanguage2Text	Telegram、Google、Microsoft 或 Yandex；也可以用自己的金鑰使用 DeepL、Gemini 或其他 AI
+NggramAllLanguage3	您會的語言
+NggramAllLanguage3Text	這些語言會保持原樣
+NggramAllLanguage4	顯示的位置
+NggramAllLanguage4Text	在訊息中或在視窗中
+NggramAllLook	外觀
+NggramAllLook1	一種顏色就夠了
+NggramAllLook10	應用程式圖示
+NggramAllLook10Text	霓虹、復古、像素、摺紙等等
+NggramAllLook11	圖示包
+NggramAllLook11Text	讓 NGgram 裡的所有圖示換個樣子
+NggramAllLook12	字型
+NggramAllLook12Text	Google Sans，或手機自己的字型
+NggramAllLook13	介面大小
+NggramAllLook13Text	讓所有內容變小或變大
+NggramAllLook14	名稱與個人檔案顏色
+NggramAllLook14Text	您專屬的顏色，別人也看得到（部分需要 Telegram Premium）
+NggramAllLook15	觸覺回饋
+NggramAllLook15Text	手指下的輕微震動
+NggramAllLook16	節慶外觀
+NggramAllLook16Text	十二月有雪花和帽子，一月有煙火
+NggramAllLook1Text	選一種顏色，NGgram 就會產生其他所有顏色
+NggramAllLook2	Material You
+NggramAllLook2Text	從桌布取色
+NggramAllLook3	對話樣式
+NggramAllLook3Text	背景、大小、氣泡和大頭貼都在同一頁
+NggramAllLook4	毛玻璃效果
+NggramAllLook4Text	您的對話會透過工具列和選單隱約顯現
+NggramAllLook5	有造型的大頭貼
+NggramAllLook5Text	餅乾、四葉草、愛心，或每個對話都不一樣
+NggramAllLook6	卡片式設定
+NggramAllLook6Text	也可以用列表顯示，頂端都有快速開關
+NggramAllLook7	載入圖形
+NggramAllLook7Text	花朵、餅乾、愛心，或來點驚喜
+NggramAllLook8	純黑
+NggramAllLook8Text	適合 OLED 螢幕，也有夜藍可選
+NggramAllLook9	主題包
+NggramAllLook9Text	Nord、Dracula、Catppuccin、Sakura 等等，並附有背景
+NggramAllLost	什麼都不會遺失
+NggramAllLost1	保留已刪除的訊息
+NggramAllLost10	匯出對話
+NggramAllLost10Text	在對話的 ⋮ 選單中。與 Telegram Desktop 相同：可閱讀的頁面，並附上相片和檔案
+NggramAllLost1Text	留在對話中並附上垃圾桶圖示，相片和影片也是
+NggramAllLost2	每一次編輯的版本
+NggramAllLost2Text	查看訊息先前的內容
+NggramAllLost3	限看一次的媒體
+NggramAllLost3Text	開啟時會將副本存到圖庫
+NggramAllLost4	隱藏了也能看上次上線
+NggramAllLost4Text	NGgram 最後一次看到對方上線的時間
+NggramAllLost5	書籤
+NggramAllLost5Text	將任何訊息加入書籤，在同一個列表中找回
+NggramAllLost6	提醒我
+NggramAllLost6Text	長按訊息，選擇何時再提醒您
+NggramAllLost7	延後對話
+NggramAllLost7Text	它會在專屬的一列中等待，時間到了再回來
+NggramAllLost8	草稿與排程
+NggramAllLost8Text	所有對話中您寫到一半或已排程的內容
+NggramAllLost9	依對話分類的儲存訊息
+NggramAllLost9Text	依訊息來源的對話分類
+NggramAllMedia	相片、影片與相機
+NggramAllMedia1	相片編輯器
+NggramAllMedia10	在對話中縮放
+NggramAllMedia10Text	用兩指縮放相片，不必開啟
+NggramAllMedia11	訊息中的影片
+NggramAllMedia11Text	附有進度列和聲音按鈕
+NggramAllMedia12	各處的檔案
+NggramAllMedia12Text	伺服器（SFTP）、Drive 或 OneDrive，在附件選單的「檔案」分頁中
+NggramAllMedia13	您的附件選單
+NggramAllMedia13Text	長按分頁並拖曳。中間的分頁會最先開啟
+NggramAllMedia1Text	裁切、色彩、繪圖、文字和貼圖，並可復原
+NggramAllMedia2	去背
+NggramAllMedia2Text	相片編輯器中的魔術棒和背景橡皮擦
+NggramAllMedia3	模糊與馬賽克
+NggramAllMedia3Text	用來遮住臉孔和號碼，在相片編輯器中
+NggramAllMedia4	HD 相片
+NggramAllMedia4Text	最高 2560 px，而非 1280
+NggramAllMedia5	全新相機
+NggramAllMedia5Text	支援變焦、夜拍和 HDR（視手機而定）
+NggramAllMedia6	4K 影片
+NggramAllMedia6Text	以及每秒 60 格（相機支援時）
+NggramAllMedia7	發布限時動態
+NggramAllMedia7Text	從側邊選單或分享面板
+NggramAllMedia8	就是那一刻
+NggramAllMedia8Text	暫停影片，在它的 ⋮ 選單中複製或儲存畫面
+NggramAllMedia9	相片大小隨您調整
+NggramAllMedia9Text	在相片格狀檢視中用兩指縮放，讓縮圖變大或變小
+NggramAllMessages	訊息與選單
+NggramAllMessages1	長按、滑動、放開
+NggramAllMessages10	秒數
+NggramAllMessages10Text	顯示在訊息時間中
+NggramAllMessages11	不附傳送者轉傳
+NggramAllMessages11Text	也可以不附說明文字
+NggramAllMessages12	摘要
+NggramAllMessages12Text	由 Telegram 的 AI 將長訊息濃縮成幾行。每天有幾次免費額度
+NggramAllMessages13	尋找並刪除
+NggramAllMessages13Text	在對話的 ⋮ 選單中。依使用者或字詞尋找訊息，並在您有權限時為所有人刪除
+NggramAllMessages14	長篇貼文
+NggramAllMessages14Text	標題、表格、引言和按鈕，直接顯示在對話中
+NggramAllMessages1Text	長按對話、連結或分頁，選單就會在您的手指下開啟：滑到要用的選項上
+NggramAllMessages2	選單由您安排
+NggramAllMessages2Text	在開啟的選單中長按選項，即可移動或隱藏
+NggramAllMessages3	精簡選單
+NggramAllMessages3Text	最常用的在頂端，其餘收在「更多」中
+NggramAllMessages4	將訊息變成圖片
+NggramAllMessages4Text	在訊息選單中選擇「更多」，再選「以圖片分享」。可以不顯示名稱和時間
+NggramAllMessages5	滑動訊息
+NggramAllMessages5Text	向左或向右：回覆、表情回應、儲存、複製等等
+NggramAllMessages6	點兩下送出表情回應
+NggramAllMessages6Text	使用您選擇的表情回應
+NggramAllMessages7	拖曳選取文字
+NggramAllMessages7Text	直接在對話中長按一個字並拖曳
+NggramAllMessages8	訊息工具
+NggramAllMessages8Text	重複、私下回覆、儲存、複製相片等等
+NggramAllMessages9	詳細資訊
+NggramAllMessages9Text	點訊息的時間，查看日期和 ID
+NggramAllMore	連線與備份
+NggramAllMore1	下載加速
+NggramAllMore1Text	您開啟的內容優先下載
+NggramAllMore2	最快的代理伺服器
+NggramAllMore2Text	逐一檢查，選用最快的一個
+NggramAllMore3	代理伺服器列表
+NggramAllMore3Text	一個連結就能加入許多代理伺服器並保持更新，也支援網頁代理
+NggramAllMore4	自動關閉代理伺服器
+NggramAllMore4Text	使用 VPN、Wi-Fi 或行動數據時
+NggramAllMore5	設定備份
+NggramAllMore5Text	存在「儲存的訊息」中，換新手機時就能使用
+NggramAllMore6	應用程式內更新
+NggramAllMore6Text	穩定版，安裝前可先查看新功能
+NggramAllMore7	找到任何設定
+NggramAllMore7Text	設定中的搜尋涵蓋所有項目，包括 Telegram X 的設定
+NggramAllMore8	設定的連結
+NggramAllMore8Text	長按任一列並傳送它的連結，點一下即可開啟
+NggramAllPlus	星星、Premium 與 Business
+NggramAllPlus1	星星與禮物
+NggramAllPlus1Text	購買星星，展示、升級或轉送您的禮物
+NggramAllPlus2	Premium 功能總覽
+NggramAllPlus2Text	它增加了什麼，以及在 NGgram 的哪裡
+NggramAllPlus3	付費相片與影片
+NggramAllPlus3Text	在允許的頻道中：加入附件，長按傳送按鈕，選擇「設定價格」
+NggramAllPlus4	商務工具
+NggramAllPlus4Text	問候與離開訊息、快速回覆、營業時間和對話連結（Telegram Premium）
+NggramAllPlus5	迷你應用程式
+NggramAllPlus5Text	經您允許後可使用您的位置和指紋
+NggramAllPrivacy	幽靈模式與隱私
+NggramAllPrivacy1	幽靈模式
+NggramAllPrivacy10	沒有贊助訊息
+NggramAllPrivacy10Text	頻道中沒有廣告
+NggramAllPrivacy11	隱藏您的電話號碼
+NggramAllPrivacy11Text	在設定、側邊選單和您的個人檔案中
+NggramAllPrivacy12	乾淨連結
+NggramAllPrivacy12Text	移除連結中追蹤您的部分
+NggramAllPrivacy13	隨處都能截圖
+NggramAllPrivacy13Text	受保護的對話也可以
+NggramAllPrivacy14	什麼都能儲存
+NggramAllPrivacy14Text	受保護對話的相片、影片和文字也可以
+NggramAllPrivacy15	不讓系統偷看
+NggramAllPrivacy15Text	Android 的智慧功能無法讀取您的對話
+NggramAllPrivacy1Text	閱讀、輸入和上線都不會被看見
+NggramAllPrivacy2	各帳號的幽靈模式
+NggramAllPrivacy2Text	可以只在一個帳號開啟，其他帳號關閉
+NggramAllPrivacy3	回覆時保持離線
+NggramAllPrivacy3Text	訊息約 20 秒後送出，沒有人會看到您上線
+NggramAllPrivacy4	悄悄看限時動態
+NggramAllPrivacy4Text	您不會出現在觀看者名單中
+NggramAllPrivacy5	快速設定中的幽靈模式
+NggramAllPrivacy5Text	將 NGgram 的方塊加入手機的快速設定，在那裡直接切換
+NggramAllPrivacy6	隱藏的對話
+NggramAllPrivacy6Text	以密碼保護。在對話列表頂端下拉兩次即可開啟
+NggramAllPrivacy7	字詞過濾
+NggramAllPrivacy7Text	包含您所選字詞的訊息會隱藏
+NggramAllPrivacy8	隱藏的使用者
+NggramAllPrivacy8Text	您不會看到他們在群組中寫的內容，他們也不會知道
+NggramAllPrivacy9	已封鎖的使用者
+NggramAllPrivacy9Text	他們在群組中的訊息也會隱藏
+NggramAllShown	全部顯示
+NggramAllSound	音樂與語音
+NggramAllSound1	歌詞
+NggramAllSound1Text	在播放器中隨歌曲同步顯示
+NggramAllSound2	跟著唱
+NggramAllSound2Text	歌詞翻譯，以及發音方式
+NggramAllSound3	語音轉文字
+NggramAllSound3Text	由 Telegram（每週有幾次免費額度）、您的手機，或使用您金鑰的 Gemini 處理
+NggramAllSound4	即時字幕
+NggramAllSound4Text	語音訊息播放到哪裡，文字就顯示到哪裡
+NggramAllSound5	個人檔案音樂
+NggramAllSound5Text	加入歌曲，也可以播放別人的歌曲
+NggramAllSound6	完整儲存歌曲
+NggramAllSound6Text	附上演出者和歌名，讓您的音樂應用程式能夠辨識
+NggramAllStickers	貼圖與表情符號
+NggramAllStickers1	自己的貼圖包
+NggramAllStickers1Text	用您的相片和去背圖片製作
+NggramAllStickers2	把臉變成表情符號
+NggramAllStickers2Text	用圖片製作表情符號包。傳送給他人需要 Telegram Premium
+NggramAllStickers3	不顯示來源的貼圖
+NggramAllStickers3Text	沒有人看得到貼圖來自哪裡
+NggramAllStickers4	GIF 變貼圖
+NggramAllStickers4Text	長按 GIF，再選「以貼圖傳送」
+NggramAllStickers5	儲存貼圖包
+NggramAllStickers5Text	在它的 ⋮ 選單中可存成 ZIP，或加入 WhatsApp
+NggramAllStickers6	表情符號樣式
+NggramAllStickers6Text	讓所有表情符號換個樣子
+NggramAllStickers7	滑動瀏覽表情符號
+NggramAllStickers7Text	向左或向右滑到下一個類別
+NggramAllStickers8	不顯示時間的貼圖
+NggramAllStickers8Text	時間會在兩秒後淡出
+NggramAllThemes	所有主題和主題編輯器
+NggramAllWide	大螢幕
+NggramAllWide1	雙欄
+NggramAllWide1Text	左邊是對話列表，右邊是開啟的對話
+NggramAllWide2	自訂寬度
+NggramAllWide2Text	拖曳兩欄之間的控點
+NggramAllWide3	側邊導覽列
+NggramAllWide3Text	導覽列會移到側邊
+NggramAllWide4	半開使用
+NggramAllWide4Text	用於影片、通話和相機
+NggramAllWide5	並排開啟連結
+NggramAllWide5Text	以分割畫面顯示在對話旁邊
+NggramAllWide6	拖放
+NggramAllWide6Text	在 NGgram 和其他應用程式之間拖放相片、檔案和文字
+NggramAllWrite	撰寫與傳送
+NggramAllWrite1	快速結果
+NggramAllWrite10	長按傳送最近項目
+NggramAllWrite10Text	長按附件或表情符號按鈕，再滑到最近的相片或貼圖上
+NggramAllWrite11	程式碼區塊
+NggramAllWrite11Text	附有語言名稱和顏色。長訊息可以改以檔案傳送
+NggramAllWrite12	字詞的表情符號
+NggramAllWrite12Text	輸入「愛」，點一下就能用上它的表情符號
+NggramAllWrite13	您的輸入框
+NggramAllWrite13Text	大小和按鈕都由您決定
+NggramAllWrite14	真正有用的預覽
+NggramAllWrite14Text	X、Instagram、TikTok 和 Reddit 的連結會顯示裡面的內容
+NggramAllWrite15	以其他帳號轉傳
+NggramAllWrite15Text	在分享面板中點您的大頭貼，再選擇帳號
+NggramAllWrite16	在其他對話中回覆
+NggramAllWrite16Text	在訊息選單中選擇「更多」，再選「在其他對話中回覆」
+NggramAllWrite1Text	輸入 =12*7、5 km in miles、100 usd in eur 或 time in Tokyo
+NggramAllWrite2	取消傳送
+NggramAllWrite2Text	文字、檔案和音樂會先等一下再送出
+NggramAllWrite3	轉盤排程
+NggramAllWrite3Text	長按傳送按鈕，往旁邊滑動，再從圓環上選擇時間
+NggramAllWrite4	重複訊息
+NggramAllWrite4Text	長按傳送按鈕，選擇排程，再選「重複排程」：每天、每週或每月（Telegram Premium）
+NggramAllWrite5	校正與改寫
+NggramAllWrite5Text	長按傳送按鈕，讓 Telegram 的 AI 校正或改寫您的文字。每天有幾次免費額度
+NggramAllWrite6	語音輸入
+NggramAllWrite6Text	長按麥克風說話，就會轉為文字（Telegram Premium）
+NggramAllWrite7	點一下即可錄製
+NggramAllWrite7Text	不必再一直按著麥克風
+NggramAllWrite8	修剪語音訊息
+NggramAllWrite8Text	停止錄音，再拖曳波形的兩端（Android 10 以上版本）
+NggramAllWrite9	輸入框中的圖片
+NggramAllWrite9Text	將相片加入訊息，看過完整樣子再傳送
+NggramAllowScreenshots	允許螢幕截圖
+NggramAllowScreenshotsSub	在受保護的對話中
+NggramAppIcon	應用程式圖示
+NggramAppIconChanged	應用程式圖示會在幾秒後變更。您可能需要重新將它加到主畫面。
+NggramAppIconFailed	無法變更應用程式圖示
+NggramAppSize	介面大小
+NggramAppSizeDefault	%1$s（預設）
+NggramAppSizeInfo	讓整個 NGgram 變小或變大：文字、圖示和列表。訊息文字的大小在「對話樣式」中另外設定。NGgram 會重新啟動以套用新的大小。
+NggramAppSizeRestartText	NGgram 會以 %1$s 重新啟動。
+NggramAppearance	外觀
+NggramAppearanceSummary	Expressive 設計、色彩、字型、圖示
+NggramArchiveHeader	封存
+NggramArchiveHidden	隱藏
+NggramArchiveHiddenSub	這個帳號：下拉對話列表即可顯示
+NggramArchiveHiddenValue	隱藏（下拉顯示）
+NggramArchiveMode	對話列表中的封存對話
+NggramArchiveModeInfo	套用於這個帳號。隱藏時，從頂端下拉對話列表，看到「放開以顯示封存的對話」時放開即可。
+NggramArchivePinned	置頂
+NggramArchivePinnedSub	這個帳號：顯示在對話列表第一列
+NggramArchivePreview	留在封存或移回的對話
+NggramArchivePullDown	下拉顯示封存的對話
+NggramArchivePullRelease	放開以顯示封存的對話
+NggramArrangeDown	下移
+NggramArrangeReset	重設
+NggramArrangeUp	上移
+NggramArticle	文章
+NggramArticleHint	撰寫長訊息：標題、清單、引言、程式碼、表格…
+NggramArticleOpen	以文章撰寫
+NggramAttachBotAdd	要將 %1$s 加入附件選單嗎？
+NggramAttachBotAddButton	加入並開啟
+NggramAttachBotAddWrite	要將 %1$s 加入附件選單嗎？它也會獲准傳送訊息給您。
+NggramAttachTabs	附件選單分頁
+NggramAttachTabsInfo	附件選單底部分頁的順序。也可以在附件選單中長按分頁，把它拖到別的位置。選單開啟時會顯示中間的分頁。
+NggramAttachTabsPreview	分頁依您的順序排列的附件選單
+NggramAuthorHidden	隱藏身分的作者
+NggramAutoNightMode	夜間模式
+NggramAvatarArch	拱門
+NggramAvatarAtLast	大頭貼在最後一則訊息旁
+NggramAvatarBlossom	綻放
+NggramAvatarBurst	星芒
+NggramAvatarClover	四葉草
+NggramAvatarCookie	餅乾
+NggramAvatarCorners	大頭貼形狀
+NggramAvatarCornersCircle	圓形
+NggramAvatarCornersRounded	圓角
+NggramAvatarCornersSquare	方形
+NggramAvatarCornersSquircle	圓角方形
+NggramAvatarCornersTheme	主題預設
+NggramAvatarFlower	花朵
+NggramAvatarGem	寶石
+NggramAvatarGhost	幽靈
+NggramAvatarHeart	愛心
+NggramAvatarHexagon	六邊形
+NggramAvatarInline	大頭貼在氣泡中的名稱旁
+NggramAvatarMixed	各不相同
+NggramAvatarPentagon	五邊形
+NggramAvatarPixels	像素
+NggramAvatarRing	圓環
+NggramAvatarSearchMessages	搜尋訊息
+NggramAvatarSendMessage	傳送訊息
+NggramAvatarSlanted	傾斜
+NggramAvatarSquircle	應用程式圖示
+NggramAvatarSun	太陽
+NggramAvatarTileMixed	混合
+NggramAvatarTileSoft	圓角方形
+NggramAvatarTileTheme	依主題
+NggramAvatarTint	大頭貼套用主題顏色
+NggramAvatarTintSub	就像 Android 的主題式應用程式圖示
+NggramAvatarTwoCircles	雙圓
+NggramBackup	備份與重設
+NggramBackupExportFailed	無法建立備份檔案
+NggramBackupImportConfirm	要匯入 %1$s 中的 NGgram 設定嗎？它們會取代您目前的 NGgram 設定，NGgram 也會重新啟動。
+NggramBackupInfo	匯出會將所有 NGgram 設定（包括本機名稱、過濾器和隱藏的使用者）存成 Download/NGgram 中的 .nggram 檔案，您可以將它傳送到任何地方，例如「儲存的訊息」或雲端硬碟。要還原時，請點「匯入設定」並選擇檔案，或在對話中點該檔案。
+NggramBackupNotABackup	這不是 NGgram 設定備份
+NggramBackupSavedTo	已儲存到 %1$s
+NggramBackupSummary	匯出、匯入、重設
+NggramBirthdaySuggest	建議生日
+NggramBirthdaySuggestButton	建議
+NggramBirthdaySuggestSent	已送出生日建議
+NggramBirthdaySuggestTitle	為 %1$s 建議生日
+NggramBirthdayTodayShort	今天
+NggramBirthdaysHide	今天不再顯示
+NggramBirthdaysSoon	🎂 即將過生日：%1$s
+NggramBirthdaysTitle	生日
+NggramBirthdaysToday	🎂 今天生日：%1$s
+NggramBizBotAnswers	在這個對話中代您回覆
+NggramBizBotManage	管理機器人
+NggramBizBotOptions	機器人選項
+NggramBizBotPause	暫停
+NggramBizBotPaused	已在這個對話中暫停
+NggramBizBotReads	可以讀取這個對話
+NggramBizBotRemove	從這個對話移除
+NggramBizBotRemoveInfo	%1$s 將無法再查看或回覆這個對話。您可以在「Telegram Business」的「聊天機器人」中重新加入對話。
+NggramBizBotResume	繼續
+NggramBlockContentCapture	防止內容擷取
+NggramBlockContentCaptureSub	Android 的智慧功能無法讀取您的對話
+NggramBookmark	加入書籤
+NggramBookmarkMedia	媒體
+NggramBookmarkRemoved	已移除書籤
+NggramBookmarkUnavailable	訊息已無法查看
+NggramBookmarked	已加入書籤
+NggramBookmarks	書籤
+NggramBookmarksEmpty	還沒有書籤。長按訊息並選擇「加入書籤」，就會保存在這裡。
+NggramBookmarksInfo	書籤只保存在這部裝置上。長按即可移除。
+NggramBoost	加成
+NggramBoostCopyLink	複製加成連結
+NggramBoostHigh	高
+NggramBoostLevel	等級 %1$d · %2$d 個加成
+NggramBoostLow	低
+NggramBoostMax	最高
+NggramBoostMedium	中
+NggramBoostNext	再 %1$d 個加成即可達到等級 %2$d
+NggramBoostPremium	加成需要 Telegram Premium
+NggramBoostStrength	強度
+NggramBoostYours	您正在為這個對話加成
+NggramBoosted	已加成
+NggramBotButtonCallbackCopied	回呼資料已複製到剪貼簿
+NggramBotButtonCopyCallback	複製回呼資料
+NggramBotButtonCopyCallbackBase64	複製回呼資料（Base64）
+NggramBotButtonCopyQuery	複製內嵌查詢
+NggramBotButtonCopyText	複製按鈕文字
+NggramBotButtonCopyUserId	複製使用者 ID
+NggramBotButtonCopyValue	複製「%1$s」
+NggramBotButtonIcons	機器人按鈕使用 Material 圖示
+NggramBotButtonIconsSub	機器人按鈕開頭的常見表情符號（例如 ✏️、➡️ 或 ❌）會顯示為圖示
+NggramBotCanDeleteAll	刪除任何訊息
+NggramBotCanDeleteSent	刪除自己傳送的訊息
+NggramBotCanEditBio	編輯您的自我介紹
+NggramBotCanEditName	編輯您的名稱
+NggramBotCanEditPhoto	編輯您的大頭貼
+NggramBotCanEditUsername	編輯您的使用者名稱
+NggramBotCanGiftSettings	變更您的禮物設定
+NggramBotCanRead	將訊息標示為已讀
+NggramBotCanReply	回覆訊息
+NggramBotCanSellGifts	出售您的禮物
+NggramBotCanStories	發布和管理限時動態
+NggramBotCanTransferGifts	轉移和升級禮物
+NggramBotCanTransferStars	轉移星星
+NggramBotCanViewGifts	查看您的禮物和星星
+NggramBotTopicPlaceholder	開始新話題
+NggramBottomNavOption	導覽列
+NggramBottomNavOptionSub	在手機和外螢幕的底部
+NggramBottomNavSaved	儲存的訊息
+NggramBubbleCorners	氣泡圓角
+NggramBubbleMergedCorners	氣泡之間的圓角
+NggramBubbleTail	氣泡尾巴
+NggramBubblesChannels	頻道中的氣泡
+NggramBubblesChats	對話中的氣泡
+NggramBusinessAddMessage	新增訊息
+NggramBusinessAddress	地址
+NggramBusinessAddressHint	街道、城市
+NggramBusinessAllChats	所有私人對話
+NggramBusinessAllChatsInfo	下方選取的除外
+NggramBusinessAway	離開訊息
+NggramBusinessAwayInfo	您不在時，自動回覆傳訊息給您的人。
+NggramBusinessAwayMessage	離開訊息（/away）
+NggramBusinessAwayNoMessage	請先新增離開訊息。
+NggramBusinessAwaySwitch	傳送離開訊息
+NggramBusinessBot	聊天機器人
+NggramBusinessBotCantConnect	無法連結 @%1$s：它不是為 Telegram Business 打造的。
+NggramBusinessBotDisconnect	中斷機器人連結
+NggramBusinessBotDisconnectConfirm	中斷連結
+NggramBusinessBotDisconnectInfo	機器人將無法再查看或回覆您的對話。
+NggramBusinessBotInfo	專為 Telegram Business 打造的機器人，可以在您選擇的私人對話中，以您給予的權限代您回覆。
+NggramBusinessBotName	機器人
+NggramBusinessBotNameHint	機器人的使用者名稱
+NggramBusinessBotNone	無
+NggramBusinessBotNotFound	找不到 @%1$s。
+NggramBusinessBotRights	機器人可以做什麼
+NggramBusinessBotShort	在您的對話中回覆的機器人
+NggramBusinessClosed	休息
+NggramBusinessClosedOpensAt	休息中，%1$s 開始營業
+NggramBusinessClosedOpensDay	休息中，%1$s %2$s 開始營業
+NggramBusinessClosesAt	%1$s：結束營業時間
+NggramBusinessContacts	聯絡人
+NggramBusinessDaysHeader	營業日
+NggramBusinessExcludeChats	排除使用者
+NggramBusinessExcluded	排除的對話
+NggramBusinessExistingChats	現有對話
+NggramBusinessGreeting	問候訊息
+NggramBusinessGreetingInfo	當有人第一次傳訊息給您，或久未聯絡後再次傳訊息時，向對方問候。
+NggramBusinessGreetingMessage	問候訊息（/hello）
+NggramBusinessGreetingNoMessage	請先新增問候訊息。
+NggramBusinessGreetingSwitch	傳送問候訊息
+NggramBusinessHours	營業時間
+NggramBusinessHoursAllClosed	請至少設定一天營業，或關閉營業時間。
+NggramBusinessHoursInfo	您的個人檔案會在 Telegram 的應用程式中顯示營業時間。離開訊息也可以依照這些時間傳送。
+NggramBusinessHoursSwitch	顯示營業時間
+NggramBusinessInactivity	多久沒有訊息後傳送
+NggramBusinessInactivityInfo	對話超過這段時間沒有訊息時，就會傳送問候訊息。
+NggramBusinessInactivityTitle	期間
+NggramBusinessIncludeChats	新增使用者
+NggramBusinessIncluded	包含的對話
+NggramBusinessInfo	Telegram 會在您與他人的私人對話中，使用您的快速回覆代您傳送問候與離開訊息。
+NggramBusinessIntro	開場介紹
+NggramBusinessIntroInfo	對方開始傳訊息前，會在與您的空白對話中看到這段內容。留空的欄位會顯示 Telegram 的預設文字。
+NggramBusinessIntroMessage	訊息
+NggramBusinessIntroMessageDefault	傳送訊息，或點選下方的問候貼圖。
+NggramBusinessIntroRemoveSticker	移除貼圖
+NggramBusinessIntroReset	重設為預設值
+NggramBusinessIntroStickerInfo	開場介紹有一張貼圖（在其他應用程式中選取）
+NggramBusinessIntroTitle	標題
+NggramBusinessIntroTitleDefault	這裡還沒有訊息…
+NggramBusinessLinkDelete	刪除連結
+NggramBusinessLinkDeleteInfo	這個連結將會失效。
+NggramBusinessLinkEdit	編輯
+NggramBusinessLinkMessage	訊息
+NggramBusinessLinkMessageHint	對話開頭的內容
+NggramBusinessLinkNew	新連結
+NggramBusinessLinkNewInfo	先輸入訊息，再輸入只有您看得到的標題
+NggramBusinessLinkTitle	標題
+NggramBusinessLinkTitleHint	只有您看得到（選填）
+NggramBusinessLinks	對話連結
+NggramBusinessLinksEmpty	還沒有對話連結
+NggramBusinessLinksFull	最多可以有 %1$d 個對話連結。
+NggramBusinessLinksInfo	連結會開啟與您的對話，並預先填好您設定的訊息，隨時可以傳送。
+NggramBusinessLinksShort	點開就能開始對話並帶入訊息的連結
+NggramBusinessLinksYours	您的連結
+NggramBusinessLocation	位置
+NggramBusinessLocationInfo	您的個人檔案會在 Telegram 的應用程式中顯示這個地址。
+NggramBusinessLocationRemove	移除位置
+NggramBusinessLocationRemoveInfo	您的地址將不再顯示於個人檔案。
+NggramBusinessNewChats	新對話
+NggramBusinessNoMaps	沒有可以開啟它的地圖應用程式。
+NggramBusinessNonContacts	非聯絡人
+NggramBusinessNone	還沒有
+NggramBusinessNotSet	未設定
+NggramBusinessOff	關閉
+NggramBusinessOfflineOnly	僅在離線時
+NggramBusinessOfflineOnlyInfo	如果您在過去 10 分鐘內上線過，就不會傳送
+NggramBusinessOn	開啟
+NggramBusinessOnlySelected	僅選取的對話
+NggramBusinessOnlySelectedInfo	下方選取的對話
+NggramBusinessOpen24	24 小時營業
+NggramBusinessOpenAllDay	24 小時營業
+NggramBusinessOpenMap	在地圖中開啟
+NggramBusinessOpenUntil	營業中，至 %1$s
+NggramBusinessOpensAt	%1$s：開始營業時間
+NggramBusinessRecipients	收件對象
+NggramBusinessRemove	移除
+NggramBusinessRemoveChat	移除
+NggramBusinessSaveFailed	無法儲存，請稍後再試。
+NggramBusinessSaved	已儲存
+NggramBusinessSchedule	時間
+NggramBusinessScheduleAlways	一律傳送
+NggramBusinessScheduleCustom	兩個日期之間
+NggramBusinessScheduleEnd	結束
+NggramBusinessScheduleOutside	營業時間以外
+NggramBusinessScheduleOutsideNoHours	請先設定營業時間
+NggramBusinessScheduleStart	開始
+NggramBusinessSetHours	設定時間
+NggramBusinessTimeZone	時區
+NggramCallsPreview	一通來電
+NggramCameraHdr	HDR
+NggramCameraLensA11y	%1$s 變焦
+NggramCameraLocked	已鎖定對焦與曝光
+NggramCameraNight	夜拍
+NggramCameraNoVideo	「%1$s」只能拍照。請切換到「相片」來錄影。
+NggramCameraPhoto	相片
+NggramCameraPortrait	人像
+NggramCameraTypeX	Camera X
+NggramCameraVideo4k	4K 影片（相機支援時）
+NggramCameraVideo60	60 fps 影片（相機支援時）
+NggramCaptionHideEmoji	隱藏表情符號
+NggramCaptionKeyboard	鍵盤
+NggramCardAppearanceSub	主題、字型、動態效果
+NggramCardData	資料
+NggramCardFolders	資料夾
+NggramCardLanguage	語言
+NggramCardNotifications	通知
+NggramCardPrivacy	隱私
+NggramChannelForwardButton	頻道貼文的轉傳按鈕
+NggramChannelForwardButtonSub	每則貼文旁的圓形按鈕，轉傳時不附傳送者名稱
+NggramChatActionsOrder	對話動作的順序
+NggramChatActionsOrderInfo	長按對話時，對話預覽和快速動作中各動作的顯示順序。拖曳動作的控點或長按動作即可移動。對話不適用的動作不會顯示。
+NggramChatCallButtons	對話中的通話按鈕
+NggramChatCallButtonsSub	語音和視訊通話，在私人對話的 ⋮ 旁（重新開啟對話才會看到變更）
+NggramChatFabsAvatarShape	對話按鈕配合大頭貼
+NggramChatFabsAvatarShapeSub	對話中的捲動、提及和其他浮動按鈕
+NggramChatHistory	已刪除和已編輯的訊息
+NggramChatList	對話列表
+NggramChatListBigText	較大的文字
+NggramChatListBigTextOff	僅適用於三行
+NggramChatListBigTextSub	三行時使用較大的大頭貼和文字
+NggramChatListFoldersInfo	只顯示主要的對話列表。資料夾不會變更，並會留在您的其他裝置上。
+NggramChatListOneLine	一行
+NggramChatListPreview	依您的選擇顯示的小型對話列表
+NggramChatListSummary	檢視方式、導覽、封存、長按
+NggramChatListThumbs	相片預覽
+NggramChatListThumbsSub	以最後一張相片或影片的小圖取代圖示
+NggramChatListView	對話列表檢視方式
+NggramChatListViewInfo	一行可以在螢幕上容納最多對話。兩行和三行也會顯示最後一則訊息。
+NggramChatLongPress	長按對話
+NggramChatLongPressCompact	精簡
+NggramChatLongPressNeedsPreviews	請先開啟「對話預覽」
+NggramChatLongPressPreview	預覽
+NggramChatLongPressQuick	快速
+NggramChatLongPressSelect	選取
+NggramChatLongPressSelectLong	選取對話（長按大頭貼可預覽）
+NggramChatMenu	對話選單
+NggramChatMenuIcons	頂端的按鈕
+NggramChatMenuIconsSub	搜尋、靜音、翻譯和延後排成一列。長按對話時則是靜音、置頂、封存和標示為已讀
+NggramChatMenuInfo	選擇對話的 ⋮ 選單要顯示哪些選項，拖曳選項的控點或長按選項即可變更順序。也可以在選單中長按任一選項，直接在那裡調整。少用的選項會收在「更多」中，在選單裡就能展開。選項仍然只在適用時顯示，例如群組中的「離開群組」，或管理員才有的「近期操作」。
+NggramChatMenuLeave	離開或刪除對話
+NggramChatMenuLinked	連結的群組或頻道
+NggramChatMenuMoreItem	更多
+NggramChatMenuMute	靜音或取消靜音
+NggramChatMenus	對話中的選單
+NggramChatMenusPreview	開啟訊息選單的對話
+NggramChatMenusSub	訊息、對話和個人檔案選單，通話按鈕，Telegram AI
+NggramChatOptions	媒體、連結與相機
+NggramChatOptionsSub	播放、語音與影片訊息、音樂、瀏覽器
+NggramChatPreviewsSub	在任何列表中長按對話，不必開啟就能查看內容。「長按對話」需要這項功能。
+NggramChatStyle	對話樣式
+NggramChatStyleSub	背景、大小、氣泡、大頭貼、時間
+NggramChatSwipe	向左滑動對話
+NggramChatSwipeArchive	封存
+NggramChatSwipeArchived	對話已封存
+NggramChatSwipeDelete	刪除
+NggramChatSwipeFolders	前往下一個資料夾
+NggramChatSwipeInfo	設定動作後，向左滑動對話就不會再切換到下一個資料夾或分頁，請改用點選的方式。向右滑動仍可返回。
+NggramChatSwipeMute	靜音或取消靜音
+NggramChatSwipePin	置頂或取消置頂
+NggramChatSwipeRead	標示為已讀或未讀
+NggramChatSwipeUnarchived	對話已移回對話列表
+NggramChatTheme	對話主題
+NggramChatThemeFailed	無法變更對話主題。
+NggramChatThemeGifts	來自您的禮物
+NggramChatThemeInfo	雙方都會在這個對話中看到此主題。
+NggramChatThemeNone	目前沒有可用的對話主題。
+NggramChatThemeOff	無主題
+NggramChatWallpaper	設定背景
+NggramChatWallpaperAsk	要在與 %1$s 的對話中使用這個背景嗎？
+NggramChatWallpaperFailed	無法變更背景，請稍後再試。
+NggramChatWallpaperForBoth	為我和 %1$s 設定
+NggramChatWallpaperForMe	只為我設定
+NggramChatWallpaperNoPhoto	請從這些背景中選一個用於對話。
+NggramChatWallpaperReset	重設背景
+NggramChatWallpaperResetInfo	這個對話會恢復顯示應用程式的背景。
+NggramChatWallpaperSet	背景已設定
+NggramChats	對話
+NggramCheckIn	報平安
+NggramCheckInActive	報平安進行中
+NggramCheckInAdd15	加 15 分鐘
+NggramCheckInAdd15Short	加 15 分鐘
+NggramCheckInAdd60	加 1 小時
+NggramCheckInAddFailed	未能延長時間，請再試一次。
+NggramCheckInAddNeedsConnection	延長時間需要連線。
+NggramCheckInAlertBattery	電量：%1$d%%
+NggramCheckInAlertBatteryCharging	電量：%1$d%%（充電中）
+NggramCheckInAlertDest	對方正前往 %1$s，預計 %2$s 前到達，但還沒有到達或報平安。
+NggramCheckInAlertLabel	報平安自動警示
+NggramCheckInAlertLocation	最後的已知位置（%1$s，誤差約 %2$s）：%3$s
+NggramCheckInAlertLocationCoarse	最後的已知位置（%1$s，大略範圍）：%2$s
+NggramCheckInAlertNoLocation	位置：無法取得
+NggramCheckInAlertOff	手機於 %1$s 關機
+NggramCheckInAlertSentText	%1$s 已收到您的報平安警示。點「我很平安」告訴對方您沒事。
+NggramCheckInAlertSentTitle	報平安警示已送出
+NggramCheckInAlertTimer	對方預計 %1$s 前回來，但還沒有確認平安。
+NggramCheckInAlertTitle	%1$s 還沒有報平安。
+NggramCheckInAlertTitleMe	我還沒有報平安。
+NggramCheckInAlertUpdated	更新於 %1$s
+NggramCheckInAreYouOk	您還好嗎？
+NggramCheckInArrivalNeedsLocation	偵測到達需要位置存取權
+NggramCheckInArriveOpt	到達某地時結束…
+NggramCheckInArrivedText	已告知 %1$s 您平安。
+NggramCheckInArrivedTitle	您已到達 %1$s
+NggramCheckInBackBy	%1$s 前回來
+NggramCheckInBackByTime	在指定時間前回來…
+NggramCheckInCancel	取消報平安
+NggramCheckInCancelText	%1$s 不會收到警示，但會看到「報平安已取消。」
+NggramCheckInCancelTitle	要取消報平安嗎？
+NggramCheckInCantStart	無法開始報平安
+NggramCheckInChannelReminders	報平安提醒
+NggramCheckInChannelStatus	報平安狀態
+NggramCheckInClose	關閉
+NggramCheckInClosingInfo	正在結束報平安…上線後就會完成。如果 NGgram 在 %1$s 前無法連上 Telegram，%2$s 仍會收到警示。
+NggramCheckInClosingText	上線後就會完成。如果 NGgram 在 %1$s 前無法連上 Telegram，%2$s 仍會收到警示。
+NggramCheckInConflict	您與 %1$s 已經有進行中的報平安。請先結束，再開始新的。
+NggramCheckInContentsBattery	您的電量
+NggramCheckInContentsBoth	您最後的已知位置與電量
+NggramCheckInContentsLocation	您最後的已知位置
+NggramCheckInContentsNone	您尚未報平安的說明
+NggramCheckInDebug2m	2 分鐘（偵錯）
+NggramCheckInDeletedAccount	這個帳號已刪除。
+NggramCheckInDidntStart	報平安未能開始：%1$s
+NggramCheckInDidntStartText	無法排定警示。
+NggramCheckInDidntStartTitle	報平安未能開始
+NggramCheckInEnded	報平安已結束
+NggramCheckInEndedDeleted	它的警示已從「排程訊息」中刪除。
+NggramCheckInEndedNoAccess	您無法再於 %1$s 傳送訊息。
+NggramCheckInEnding	正在結束報平安…
+NggramCheckInExplainer	讓 %1$s 知道您已到達目的地。如果您沒有準時結束報平安，Telegram 會將您現在排定的訊息傳送給對方，並附上您最後的已知位置與電量，即使您的手機關機或遺失也一樣。\n\n您的位置保存在 Telegram 伺服器上的這則排程訊息中，大約每 5 分鐘更新一次；只有在警示送出後，%1$s 才看得到。您的其他裝置會在「排程訊息」中顯示它。%1$s 是否會聽到提示，取決於對方的通知設定。\n\n報平安會盡力運作，但並非緊急救援服務。如果您有危險，請撥打當地的緊急電話。
+NggramCheckInFiredInfo	您的警示已於 %1$s 送出。
+NggramCheckInFollowUp	持續更新已送出的警示
+NggramCheckInFollowUpNeeds	需要開啟「包含我的位置」
+NggramCheckInFollowUpSub	送出後一小時內，警示中的位置會持續更新
+NggramCheckInGhostNote	幽靈模式：更新警示時，您可能會顯示為上線。
+NggramCheckInGrace	警示延遲
+NggramCheckInGraceSub	超過回來時間多久後送出警示
+NggramCheckInHeader	報平安
+NggramCheckInHeaderInfo	如果到時您還沒有點「我很平安」，%1$s 會在 %2$s後自動收到一則訊息，內容包含%3$s。
+NggramCheckInImSafe	我很平安
+NggramCheckInIncludeBattery	包含電量
+NggramCheckInIncludeLocation	包含我的位置
+NggramCheckInInfo	從對話的 ⋮ 選單開始報平安。它會盡力運作，但並非緊急救援服務：警示是一則 Telegram 排程訊息，聯絡人能否聽到提示取決於對方的通知設定。
+NggramCheckInKeep	保留
+NggramCheckInLastCall	2 分鐘後送出警示。如果您沒事，請點「我很平安」。
+NggramCheckInLocationOff	這次報平安的位置功能已關閉
+NggramCheckInLocationServicesOff	這部手機的定位功能已關閉。
+NggramCheckInLocationSub	警示中會附上您最後的已知位置
+NggramCheckInLogoutText	您給 %1$s 的報平安警示仍在 Telegram 上排定。如果您平安，請在其他裝置上從「排程訊息」中刪除它。
+NggramCheckInManage	管理報平安
+NggramCheckInManageArmed	%1$s 前回來。如果您沒有結束報平安，%2$s 會在 %3$s 收到警示，內容包含%4$s。
+NggramCheckInManageDest	前往 %1$s，%2$s。
+NggramCheckInManageDestNoDistance	前往 %1$s。
+NggramCheckInManagePaused	位置更新已暫停。
+NggramCheckInManageStarting	正在設定報平安…Telegram 確認警示後就會開始。
+NggramCheckInMax24h	報平安最長不能超過 24 小時。
+NggramCheckInMin15	報平安至少需要 15 分鐘
+NggramCheckInMinShort	%1$d 分鐘
+NggramCheckInMsgArrived	我已到達 %1$s。報平安已結束。
+NggramCheckInMsgArrivedAfter	我已到達 %1$s，現在很平安。
+NggramCheckInMsgCancelled	報平安已取消。
+NggramCheckInMsgCorrection	我很平安。上面的報平安警示是誤傳的。
+NggramCheckInMsgFalseAlarm	我很平安。剛才的報平安警示是誤報。
+NggramCheckInMsgSafe	我很平安。報平安已結束。
+NggramCheckInMsgStart	報平安：我在路上，預計 %1$s 前回來。如果我到 %2$s 還沒有報平安，您會自動收到一則訊息，%3$s。
+NggramCheckInMsgStartDest	報平安：我正前往 %1$s，預計 %2$s 前到達。如果我到 %3$s 還沒有到達或報平安，您會自動收到一則訊息，%4$s。
+NggramCheckInNeedsConnection	報平安需要連線才能排定警示。
+NggramCheckInNoDestination	不設定目的地，直接開始報平安嗎？
+NggramCheckInNoNotifications	通知已關閉，因此不會詢問您是否平安。
+NggramCheckInNotNow	暫時不要
+NggramCheckInOffline	您已離線。警示仍在 Telegram 上排定。
+NggramCheckInOngoingDest	前往 %1$s · %2$s · %3$s 送出警示
+NggramCheckInOngoingDestNoDistance	前往 %1$s · %2$s 送出警示
+NggramCheckInOngoingText	%1$s 前回來 · %2$s 送出警示
+NggramCheckInOpenChat	開啟對話
+NggramCheckInPageSub	從對話中啟動的安全計時器
+NggramCheckInPaid	傳訊息給 %1$s 需要星星，因此報平安無法排定警示。
+NggramCheckInPaused	位置更新已暫停。開啟 NGgram 即可繼續。
+NggramCheckInPickerTitle	回來時間
+NggramCheckInPinnedPlace	地圖上標示的地點
+NggramCheckInPreview	報平安和它可能送出的警示
+NggramCheckInPromptDest	您還沒有到達 %1$s。您向 %2$s 的報平安將在 %3$s 送出警示。
+NggramCheckInPromptText	您向 %1$s 的報平安將在 %2$s 送出警示。
+NggramCheckInRadius	到達範圍
+NggramCheckInRestricted	%1$s 只接受聯絡人或 Premium 使用者的訊息。
+NggramCheckInSettingUp	正在設定報平安…
+NggramCheckInStart	開始
+NggramCheckInStarted	報平安已開始 · %1$s 前回來
+NggramCheckInTailBattery	附上我的電量
+NggramCheckInTailBoth	附上我最後的已知位置與電量
+NggramCheckInTailLocation	附上我最後的已知位置
+NggramCheckInTailNone	告訴您我還沒有報平安
+NggramCheckInTimer	預設時間
+NggramCheckInTooLate	來不及延長時間了：警示正在送出。
+NggramCheckInTooMany	這個對話的排程訊息太多了。
+NggramCheckInUnavailable	這個對話無法使用報平安。
+NggramCheckInUseLocation	使用這個位置
+NggramCheckInWith	向 %1$s 報平安
+NggramCheckedByDefault	預設勾選
+NggramChecklist	待辦清單
+NggramChecklistAdd	新增待辦事項
+NggramChecklistDiscard	捨棄待辦清單
+NggramChecklistDiscardPrompt	要捨棄這份待辦清單嗎？
+NggramChecklistDone	已完成 %1$d / %2$d
+NggramChecklistDoneBy	由 %1$s 完成
+NggramChecklistGroup	群組待辦清單
+NggramChecklistNew	新增待辦清單
+NggramChecklistOthersAdd	其他人可以新增待辦事項
+NggramChecklistOthersMark	其他人可以將待辦事項標示為完成
+NggramChecklistTask	待辦事項
+NggramChecklistTaskNumber	待辦事項 %1$d
+NggramChecklistTasks	待辦事項
+NggramChecklistTitle	標題
+NggramChecklistTitleEmpty	請為待辦清單命名
+NggramChristmas	聖誕節
+NggramChristmasColors	聖誕色彩
+NggramChristmasColorsSub	紅色、綠色和金色。1 月 1 日換成新年色彩
+NggramChristmasThemes	聖誕主題
+NggramChristmasThemesSub	一款淺色、一款深色，各有專屬背景
+NggramCleanLinks	乾淨連結
+NggramCleanLinksSub	移除追蹤參數
+NggramClearFromCache	從快取中清除
+NggramClearShadowBans	取消隱藏所有人
+NggramClearShadowBansConfirm	要取消隱藏所有人嗎？他們的訊息會重新顯示在每個對話中。
+NggramClearedFromCache	已從快取中移除
+NggramCloseTopic	關閉話題
+NggramCloudBackup	備份到「儲存的訊息」
+NggramCloudBackupCaption	NGgram 設定備份 %1$s，來自 %2$s。NGgram 會更新這個檔案；請保留它，以便在新手機上還原您的設定。
+NggramCloudBackupDone	設定已備份到「儲存的訊息」
+NggramCloudBackupFailed	無法備份或還原設定，請再試一次。
+NggramCloudBackupHeader	在您的 Telegram 雲端
+NggramCloudBackupInfo	NGgram 會在「儲存的訊息」中保留一個名為「NGgram settings」的檔案，並在您變更設定後離開應用程式時更新。在新手機登入時，NGgram 會找到它並詢問是否還原您的設定。
+NggramCloudBackupLast	上次備份：%1$s，來自 %2$s
+NggramCloudBackupNever	這部手機還沒有備份過
+NggramCloudBackupNow	立即備份
+NggramCloudBackupSub	讓 NGgram 設定的副本保持最新
+NggramCloudRestore	還原設定
+NggramCloudRestoreInfo	您的 NGgram 設定在「儲存的訊息」中（備份時間：%1$s）。要在這部手機上還原嗎？
+NggramCloudRestoreNone	「儲存的訊息」中還沒有 NGgram 設定備份。
+NggramCloudRestoreNotNow	暫時不要
+NggramCloudRestoreRow	從「儲存的訊息」還原
+NggramCodeBlockLanguage	程式語言
+NggramCodeBlockNone	無語言
+NggramCodeBlockOther	其他語言…
+NggramCodeBlockOtherHint	例如 lua、dart 或 haskell
+NggramColorBlue	藍色
+NggramColorCyan	青色
+NggramColorGreen	綠色
+NggramColorNumber	顏色 %1$d
+NggramColorOlive	橄欖色
+NggramColorOrange	橘色
+NggramColorPink	粉紅色
+NggramColorPurple	紫色
+NggramColorRed	紅色
+NggramColorSky	天藍色
+NggramColorTeal	藍綠色
+NggramColorViolet	紫羅蘭色
+NggramColorYellow	黃色
+NggramColorsClassicThemes	經典外觀有自己的色彩主題。關閉 Expressive 設計後就會恢復。
+NggramColorsCustom	自訂
+NggramColorsCustomInfo	Expressive 設計會以 Google 的 Material 3 Expressive 調色盤，從您選擇的顏色產生所有色彩，而不使用桌布的顏色。
+NggramColorsHue	色相
+NggramColorsHueValue	%1$d 度
+NggramColorsMore	更多顏色
+NggramColorsMoreInfo	風格決定整套配色的鮮豔程度。
+NggramColorsMoreSub	任何色相，並有即時預覽
+NggramColorsNeedsExpressive	自訂色彩屬於 Expressive 設計的功能。請先開啟它再選擇顏色。
+NggramColorsNight	色彩與夜間模式
+NggramColorsNightSub	色彩來源、夜間模式、純黑
+NggramColorsNightSubClassic	主題，以及何時切換為深色
+NggramColorsOff	需要 Expressive 設計
+NggramColorsPicked	您的顏色
+NggramColorsPreview	預覽
+NggramColorsPreviewPrimary	主要
+NggramColorsPreviewSecondary	次要
+NggramColorsPreviewTertiary	第三
+NggramColorsSeed	顏色
+NggramColorsSource	色彩來源
+NggramColorsStyle	風格
+NggramColorsStyleExpressive	活潑
+NggramColorsStyleFruitSalad	水果沙拉
+NggramColorsStyleMonochrome	單色
+NggramColorsStyleNeutral	中性
+NggramColorsStyleRainbow	彩虹
+NggramColorsStyleTonalSpot	柔和色調
+NggramColorsStyleVibrant	鮮豔
+NggramColorsWallpaper	桌布
+NggramColorsWallpaperInfo	Expressive 設計會從桌布取色。「自訂」則以您選擇的顏色產生整套色彩，與 Android 16 的做法相同。
+NggramCommunity	社群
+NggramCommunityAcceptAll	全部加入
+NggramCommunityAcceptAllConfirm	要將所有建議的對話加入社群嗎？請求數：%1$s
+NggramCommunityActionAdded	%1$s 將這個對話加入了 %2$s 社群
+NggramCommunityActionAddedYou	您將這個對話加入了 %1$s 社群
+NggramCommunityActionRemoved	%1$s 將這個對話從社群移除
+NggramCommunityActionRemovedYou	您將這個對話從社群移除
+NggramCommunityAdd	加入社群
+NggramCommunityAddAdmin	新增管理員
+NggramCommunityAddChat	將對話加入社群
+NggramCommunityAddEmpty	您沒有其他群組或頻道可以加入社群。只有您擁有的群組和頻道才能加入。
+NggramCommunityAddInfo	要將 %1$s 加入 %2$s 嗎？它的成員將能找到社群中的其他對話。誰看得到它，之後無法變更。
+NggramCommunityAddListInfo	您擁有的群組和頻道。點一下即可加入社群。
+NggramCommunityAddRequestInfo	要請求將 %1$s 加入 %2$s 嗎？由社群的管理員決定。誰看得到它，之後無法變更。
+NggramCommunityAddToInfo	這個對話要加入哪個社群？
+NggramCommunityAdmin	管理員
+NggramCommunityAdminRights	管理員權限
+NggramCommunityAdmins	管理員
+NggramCommunityAdminsInfo	管理員協助經營社群。點一下即可查看對方的權限。
+NggramCommunityAskChats	您可以請求加入的對話
+NggramCommunityBan	在社群中封鎖
+NggramCommunityBanInfo	要在 %2$s 中封鎖 %1$s 嗎？對方會從社群的所有對話中移除，且無法再回來。
+NggramCommunityBanOwnerInfo	要在 %2$s 中封鎖 %1$s 嗎？對方會從社群的所有對話中移除，且無法再回來。對方擁有的對話也會離開社群：%3$s。
+NggramCommunityBanned	已在社群中封鎖
+NggramCommunityChangePhoto	變更社群相片
+NggramCommunityChatAdded	已加入社群
+NggramCommunityChatInfo	社群將相關的群組、頻道和機器人集中在一起，讓成員可以找到並加入。
+NggramCommunityChatRemoved	已從社群移除
+NggramCommunityChatsIn	您所在的對話
+NggramCommunityCreate	建立
+NggramCommunityDecline	拒絕
+NggramCommunityDeclineAll	全部拒絕
+NggramCommunityDeclineAllConfirm	要拒絕所有請求嗎？請求數：%1$s
+NggramCommunityDeclined	已拒絕請求
+NggramCommunityDelete	刪除社群
+NggramCommunityDeleteConfirm	要為所有人刪除 %1$s 社群嗎？
+NggramCommunityDemote	移除管理員身分
+NggramCommunityDemoteConfirm	要移除 %1$s 在 %2$s 的管理員身分嗎？
+NggramCommunityEmpty	這個社群中還沒有您看得到的對話。
+NggramCommunityFull	這個社群已沒有空間加入更多對話
+NggramCommunityHiddenChats	對成員隱藏
+NggramCommunityJoinChats	您可以加入的對話
+NggramCommunityLoading	正在載入社群…
+NggramCommunityMergeLocal	只會變更這部裝置上的對話列表。
+NggramCommunityMuteAll	全部靜音
+NggramCommunityName	社群名稱
+NggramCommunityNameHint	名稱
+NggramCommunityNew	新增社群
+NggramCommunityNone	未加入社群
+NggramCommunityOwner	擁有者
+NggramCommunityPartial	Telegram 沒有傳送這個社群的對話列表，因此這裡顯示的是 NGgram 曾在其中看到的對話。
+NggramCommunityPartialError	Telegram 沒有傳送這個社群的對話列表（%1$s），因此這裡顯示的是 NGgram 曾在其中看到的對話。
+NggramCommunityReadAll	全部標示為已讀
+NggramCommunityRemoveChat	從社群移除
+NggramCommunityRemoveConfirm	要將 %1$s 從 %2$s 移除嗎？對話和其中的訊息都會保留。
+NggramCommunityRemoved	已移除的使用者
+NggramCommunityRemovedBy	由 %1$s 移除
+NggramCommunityRemovedEmpty	這個社群沒有封鎖任何人。
+NggramCommunityRemovedInfo	他們無法加入社群的任何對話。點一下即可解除封鎖。
+NggramCommunityRequestSent	已將請求傳送給社群的管理員
+NggramCommunityRequests	待處理的請求
+NggramCommunityRequestsCount	待處理的請求（%1$s）
+NggramCommunityRequestsEmpty	目前沒有請求。有人想將對話加入社群時，會顯示在這裡。
+NggramCommunityRequestsInfo	其他人想加入社群的對話。點一下即可決定。
+NggramCommunityRightBan	封鎖使用者
+NggramCommunityRightChats	新增和移除對話
+NggramCommunityRightInfo	變更名稱和相片
+NggramCommunityRightPromote	新增管理員
+NggramCommunityRightsHeader	對方可以做什麼？
+NggramCommunityRightsInfo	您只能授予自己擁有的權限。
+NggramCommunitySearchHint	搜尋對話
+NggramCommunitySendRequest	傳送請求
+NggramCommunityShowOne	顯示為一個對話
+NggramCommunityShowSeparate	顯示為個別對話
+NggramCommunitySuggestedBy	由 %1$s 建議
+NggramCommunitySuggestedByHidden	由 %1$s 建議，對成員隱藏
+NggramCommunityUnban	解除封鎖
+NggramCommunityUnbanned	已解除封鎖
+NggramCommunityUnmuteAll	全部取消靜音
+NggramCommunityViewBot	查看機器人
+NggramCommunityViewChannel	查看頻道
+NggramCommunityViewChats	您可以查看的對話
+NggramCommunityViewGroup	查看群組
+NggramCommunityViewProfile	查看個人檔案
+NggramCommunityVisibility	誰可以在社群中看到它？
+NggramCommunityVisibleAll	社群中的所有人
+NggramCommunityVisibleHidden	僅限它的成員和管理員
+NggramCommunityWhoCanAdd	誰可以新增對話
+NggramComposeBack	返回
+NggramComposeInlineVideoAuto	自動（靜音）
+NggramComposeLongPressCompact	精簡
+NggramComposeLongPressQuick	快速
+NggramComposeMoveDown	下移
+NggramComposeMoveUp	上移
+NggramComposeOpenClassic	開啟經典頁面
+NggramComposeStubInfo	這個頁面還沒有重新設計。經典頁面有它的所有設定。
+NggramComposeTgx	Telegram X 頁面的新外觀
+NggramComposeTgxSub	隱私、資料、通知、主題
+NggramComposerSize	輸入框大小
+NggramComposerSizeComfortable	舒適
+NggramComposerSizeCompact	精簡
+NggramComposerSizeInfo	較高的輸入框搭配較大的文字，更容易點選。
+NggramComposerSizeLarge	大
+NggramConfirmBlockUser	要封鎖 %1$s 嗎？
+NggramConfirmClearCallHistory	要清除通話紀錄嗎？
+NggramConfirmClearDrawing	要清除繪圖嗎？
+NggramConfirmClearDrawingCutoutText	您畫的所有內容都會移除，去除的背景也會恢復。
+NggramConfirmClearDrawingText	您畫的所有內容都會移除。
+NggramConfirmClearHistory	要清除歷史紀錄嗎？
+NggramConfirmClearRecentEmoji	要清除最近的表情符號嗎？
+NggramConfirmClearRecentReactions	要清除最近的表情回應嗎？
+NggramConfirmClearRecentStatuses	要清除最近的狀態嗎？
+NggramConfirmClearRecentStickers	要清除最近的貼圖嗎？
+NggramConfirmClearRecentText	它們會從「最近」區段中移除。
+NggramConfirmClearXHistories	要清除 %1$s 個對話的歷史紀錄嗎？
+NggramConfirmDeleteChat	要刪除對話嗎？
+NggramConfirmDeleteForEveryoneMany	這些訊息會為對話中的所有人刪除。
+NggramConfirmDeleteForEveryoneOne	這則訊息會為對話中的所有人刪除。
+NggramConfirmDeleteForMeAndXMany	這些訊息會為您和 %1$s 刪除。
+NggramConfirmDeleteForMeAndXOne	這則訊息會為您和 %1$s 刪除。
+NggramConfirmDeleteForMeMany	這些訊息只會為您刪除。
+NggramConfirmDeleteForMeOne	這則訊息只會為您刪除。
+NggramConfirmDeleteMessage	要刪除訊息嗎？
+NggramConfirmDeleteReminder	要刪除提醒嗎？
+NggramConfirmDeleteReminderText	您將不會收到提醒。
+NggramConfirmDeleteScheduled	要刪除排程訊息嗎？
+NggramConfirmDeleteScheduledMany	這些訊息將不會傳送。
+NggramConfirmDeleteScheduledOne	這則訊息將不會傳送。
+NggramConfirmDeleteXChats	要刪除 %1$s 個對話嗎？
+NggramConfirmDeleteXReminders	要刪除 %1$s 則提醒嗎？
+NggramConfirmDeleteXScheduled	要刪除 %1$s 則排程訊息嗎？
+NggramConfirmDismissAdmin	要移除 %1$s 的管理員身分嗎？
+NggramConfirmDismissAdminText	對方會失去在這個對話中的所有管理員權限。
+NggramConfirmLeaveChannel	要離開頻道嗎？
+NggramConfirmLeaveGroup	要離開群組嗎？
+NggramConfirmLogOut	要登出嗎？
+NggramConfirmRemoveMember	要移除 %1$s 嗎？
+NggramConfirmRemoveMemberText	對方不會加入新群組。
+NggramConfirmReportSpam	要檢舉垃圾訊息嗎？
+NggramConfirmResendMany	這些訊息會再傳送一次。
+NggramConfirmResendMessage	要重新傳送訊息嗎？
+NggramConfirmResendOne	這則訊息會再傳送一次。
+NggramConfirmResendXMessages	要重新傳送 %1$s 則訊息嗎？
+NggramConfirmRevokeLink	要撤銷連結嗎？
+NggramConfirmTerminateLoginAttempt	要終止這次登入嘗試嗎？
+NggramConfirmTerminateLoginAttemptText	該裝置將無法登入。
+NggramConfirmTerminateSession	要終止這個工作階段嗎？
+NggramConfirmTerminateSessionText	該裝置會登出您的帳號。
+NggramConfirmUnpinMessage	要取消置頂訊息嗎？
+NggramConfirmUnpinMessageText	它會從置頂訊息中移除。
+NggramConfirmUnpinMessagesText	它們會從置頂訊息中移除。
+NggramConnectionStatusExpressive	Expressive 設計會在應用程式中顯示狀態
+NggramConnectionStatusStart	狀態顯示在左側
+NggramConnectionStatusStartSub	開頭顯示「正在連線…」
+NggramContactsAllow	NGgram 還無法讀取您的聯絡人。點一下即可允許存取。
+NggramCopiedUserId	已複製使用者 ID
+NggramCopyChatId	複製 %1$s
+NggramCopyFrame	複製這個畫面
+NggramCopyMessageId	複製訊息 ID
+NggramCopyPhoto	複製相片
+NggramCopyUserId	複製使用者 ID
+NggramCreate	建立
+NggramCreateTopic	建立話題
+NggramCreatedOn	建立於 %1$s
+NggramCrossAccountNothing	這裡沒有可以複製到 %1$s 的內容
+NggramCrossAccountPreparing	正在準備從 %1$s 傳送檔案…
+NggramCrossAccountSent	已從 %2$s 傳送給 %1$s
+NggramCrossAccountSentChats	已從 %2$s 傳送到 %1$d 個對話
+NggramCrossAccountSentChatsSkipped	已從 %2$s 傳送到 %1$d 個對話。有 %3$d 則無法複製，已略過
+NggramCrossAccountSentSkipped	已從 %2$s 傳送給 %1$s。有 %3$d 則無法複製，已略過
+NggramCrossAccountSwitch	從其他帳號傳送
+NggramCutoutAddToPack	加入我的貼圖包
+NggramCutoutFailed	無法去背
+NggramCutoutInfo	去背圖片的背景是透明的，相片格式無法保留
+NggramCutoutInfoNoTransparency	這裡無法使用透明背景，因此去背圖片會放在白色背景上
+NggramCutoutNothingLeft	相片已經什麼都不剩：全部都被去除了
+NggramCutoutPreparing	正在去背…
+NggramCutoutSave	將 PNG 儲存到圖庫
+NggramCutoutSaveAll	將所有 PNG 儲存到圖庫
+NggramCutoutSaved	已將 PNG 儲存到圖庫
+NggramCutoutSendFile	以 PNG 檔案傳送
+NggramCutoutSendFiles	以 PNG 檔案傳送
+NggramCutoutSendPhoto	以白底相片傳送
+NggramCutoutSendSticker	以貼圖傳送
+NggramCutoutSendStickerNoCaption	以貼圖傳送，不含說明文字
+NggramCutoutUsePhoto	使用白色背景
+NggramDataPreview	各種連線會自動載入的內容
+NggramDeleteAllPosts	刪除所有貼文
+NggramDeleteAllPostsConfirm	要為所有人刪除 %1$s 中的每則貼文嗎？訂閱者會看到空白的頻道。此操作無法復原。
+NggramDeleteForEveryone	為所有人刪除
+NggramDeleteMyMessages	刪除我的訊息
+NggramDeleteMyMessagesConfirm	要為所有人刪除您在 %1$s 中的所有訊息嗎？此操作無法復原。
+NggramDeleteTopic	刪除話題
+NggramDeleteTopicConfirm	確定要刪除 %1$s 嗎？
+NggramDeleteTopics	刪除話題
+NggramDeleteTopicsConfirm	要刪除 %1$s 個話題和其中的所有訊息嗎？
+NggramDeletedAllPosts	已刪除 %1$s 則貼文
+NggramDeletedMyMessages	已刪除 %1$s 則訊息
+NggramDeletedSign	已刪除
+NggramDeletingAllPosts	正在刪除所有貼文…
+NggramDeletingMyMessages	正在刪除您的訊息…
+NggramDetailsChat	對話
+NggramDetailsDuration	長度
+NggramDetailsEdited	編輯時間
+NggramDetailsFileName	檔案名稱
+NggramDetailsFilePath	儲存位置
+NggramDetailsFileSize	檔案大小
+NggramDetailsForwardedFrom	轉傳自
+NggramDetailsForwards	轉傳次數
+NggramDetailsInfo	點任一列即可複製。
+NggramDetailsMessageId	訊息 ID
+NggramDetailsMimeType	MIME 類型
+NggramDetailsOriginallySent	原始傳送時間
+NggramDetailsRead	已讀時間
+NggramDetailsRepeats	重複
+NggramDetailsResolution	解析度
+NggramDetailsScheduledFor	排程時間
+NggramDetailsSender	傳送者
+NggramDetailsSent	傳送時間
+NggramDetailsTopicId	話題 ID
+NggramDetailsViews	觀看次數
+NggramDeveloper	開發者
+NggramDialAt	%1$s
+NggramDialCancel	放開即可取消
+NggramDialCustom	選擇時間
+NggramDialCustomSub	任何日期和時間
+NggramDialInHour	1 小時後
+NggramDialInHours	%1$s 小時後
+NggramDialInMinutes	%1$s 分鐘後
+NggramDialThisMorning	今天早上
+NggramDialToday	今天 %1$s
+NggramDialTomorrow	明天 %1$s
+NggramDialTomorrowMorning	明天早上
+NggramDictate	語音輸入
+NggramDictateDetecting	正在偵測…
+NggramDictateFailed	語音輸入失敗：%1$s
+NggramDictateHold	語音輸入（長按麥克風，Premium）
+NggramDictateListening	正在聆聽…說完後再點一下麥克風
+NggramDictateListeningShort	正在聆聽…
+NggramDictatePremium	語音輸入是 Telegram Premium 的功能
+NggramDictateRecognizing	正在將您說的話轉為文字…
+NggramDictateRecognizingShort	即將完成…
+NggramDictateTooLong	有一段太長，無法轉為文字
+NggramDisableSharing	停用分享
+NggramDisableSharingInfo	您和 %1$s 都將無法轉傳、儲存或複製這個對話中的訊息、相片和影片，也無法截圖。
+NggramDisableSharingTitle	要停用這個對話的分享嗎？
+NggramDoubleTapOwn	點兩下自己的訊息
+NggramDoubleTapReact	點兩下送出表情回應
+NggramDoubleTapReactSub	點訊息兩下即可送出表情回應；點一下開啟選單則會稍慢一點
+NggramDoubleTapReaction	點兩下的表情回應
+NggramDoubleTapReactionCustom	%1$s，自訂表情符號
+NggramDoubleTapReactionCustomEmoji	自訂表情符號
+NggramDoubleTapReactionInfo	點訊息兩下會送出這個表情回應，再點兩下即可收回。這是您在 Telegram 的預設表情回應，因此其他裝置上的官方應用程式也會使用它。對話不允許使用時，會改為送出您的快速表情回應。
+NggramDoubleTapReactionOff	請先將點兩下的動作設為「表情回應」
+NggramDoubleTapReceived	點兩下收到的訊息
+NggramDownloadBoost	下載加速
+NggramDownloadBoostHigh	高：與「中」相同，此外您點選的檔案也會優先於正在播放的音樂和影片。影片會預先載入 1 分鐘。
+NggramDownloadBoostInfo	變更檔案下載的先後順序，以及影片預先載入的長度。無法讓單一檔案下載得更快。
+NggramDownloadBoostLow	低：您點選的檔案會優先於自動下載。您開啟的影片會預先載入 20 秒（不加速時為 10 秒）。
+NggramDownloadBoostMax	最高：與「高」相同，此外您開啟的影片會在觀看時完整下載。
+NggramDownloadBoostMedium	中：與「低」相同，此外影片、檔案和音樂的自動下載會等對話相片和大頭貼完成後再進行。影片會預先載入 30 秒。
+NggramDownloadBoostOff	關閉：下載方式與 Telegram X 相同。
+NggramDownloadBoostSub	優先處理進行中的下載
+NggramDrafts	草稿與排程
+NggramDraftsAlbum	相簿（%1$d 個項目）
+NggramDraftsChangeTime	變更時間
+NggramDraftsDeleteAll	刪除所有草稿
+NggramDraftsDeleteAllConfirm	要刪除列表中的所有草稿嗎？排程訊息會保留。
+NggramDraftsDeleteDraft	刪除草稿
+NggramDraftsDeleteDraftConfirm	要刪除這份草稿嗎？
+NggramDraftsDeleteScheduled	刪除訊息
+NggramDraftsDeleteScheduledConfirm	要刪除這則訊息嗎？它將不會傳送。
+NggramDraftsDeleted	草稿已刪除
+NggramDraftsEmpty	沒有草稿或排程訊息
+NggramDraftsEmptyHint	所有對話中寫到一半還沒傳送的訊息，以及等待傳送時間的訊息，都會顯示在這裡。
+NggramDraftsHeader	草稿
+NggramDraftsLooking	正在查看您的對話…
+NggramDraftsOnline	上線時
+NggramDraftsOpen	開啟對話
+NggramDraftsProcessing	準備完成時
+NggramDraftsScheduled	已排程
+NggramDraftsSendNow	立即傳送
+NggramDraftsVideo	影片訊息
+NggramDraftsVoice	語音訊息
+NggramDragDrop	允許拖放
+NggramDragDropInfo	從其他應用程式將相片、影片、檔案或文字拖放到對話中，或列表裡的對話上，即可傳送。在媒體檢視器中，長按相片或影片，再把它拖到其他應用程式。
+NggramDragDropSub	相片、影片、檔案、文字
+NggramDropFailed	無法讀取這個檔案
+NggramDropHere	拖放到這裡即可傳送
+NggramDropSendTo	要傳送給 %1$s 嗎？
+NggramEarpieceVideo	以聽筒播放影片訊息
+NggramEarpieceVoice	以聽筒播放語音訊息
+NggramEditHistory	編輯紀錄
+NggramEditHistoryEmpty	沒有保存先前的版本
+NggramEditTopic	編輯話題
+NggramEditorAddSticker	新增貼圖或表情符號
+NggramEditorAddText	新增文字
+NggramEditorAdjust	調整
+NggramEditorAlignCenter	置中
+NggramEditorAlignLeft	靠左
+NggramEditorAlignRight	靠右
+NggramEditorAnimatedAsStill	GIF 和動態貼圖在這裡會以靜態圖片加入
+NggramEditorArrow	箭頭
+NggramEditorBlur	模糊
+NggramEditorBlurHint	塗抹要模糊的地方
+NggramEditorBrightness	亮度
+NggramEditorCrop	裁切
+NggramEditorCutout	去背
+NggramEditorCutoutBackgroundEraser	背景橡皮擦
+NggramEditorCutoutBackgroundEraserHint	讓筆刷中心保持在背景上
+NggramEditorCutoutErase	擦除
+NggramEditorCutoutEraseHint	塗抹要移除的地方
+NggramEditorCutoutGlobal	全域（整張相片）
+NggramEditorCutoutGlobalOff	魔術棒只會移除您點選的區域
+NggramEditorCutoutGlobalOn	魔術棒會移除整張相片中的該顏色
+NggramEditorCutoutInvert	反轉
+NggramEditorCutoutRestore	還原
+NggramEditorCutoutRestoreHint	塗抹要恢復的地方
+NggramEditorCutoutSoft	柔化邊緣
+NggramEditorCutoutSoftOff	已關閉柔化邊緣
+NggramEditorCutoutSoftOn	已開啟柔化邊緣
+NggramEditorCutoutTolerance	容差
+NggramEditorCutoutWand	魔術棒
+NggramEditorCutoutWandGlobalHint	點一下顏色即可從整張相片移除
+NggramEditorCutoutWandHint	點一下背景即可移除
+NggramEditorDiscard	要離開而不儲存這裡的變更嗎？
+NggramEditorDraw	繪圖
+NggramEditorEditText	編輯文字
+NggramEditorEllipse	橢圓形
+NggramEditorEllipseFilled	實心橢圓形
+NggramEditorEraser	橡皮擦
+NggramEditorEraserHint	觸碰筆跡即可擦除
+NggramEditorFontMono	等寬
+NggramEditorFontMonoFull	等寬字型
+NggramEditorFontRounded	圓體
+NggramEditorFontSans	黑體
+NggramEditorFontSerif	襯線體
+NggramEditorGifFailed	無法製作 GIF，因此已改以相片傳送
+NggramEditorHue	顏色
+NggramEditorMarker	麥克筆
+NggramEditorMirror	鏡像
+NggramEditorNeon	霓虹
+NggramEditorOwnColor	自訂顏色
+NggramEditorPen	畫筆
+NggramEditorPixelate	馬賽克
+NggramEditorPixelateHint	塗抹要打馬賽克的地方
+NggramEditorQuality	畫質
+NggramEditorRectangle	矩形
+NggramEditorRectangleFilled	實心矩形
+NggramEditorRedo	重做
+NggramEditorRotate	旋轉
+NggramEditorSentAsStill	已以相片傳送：GIF 和動態貼圖會保持靜止
+NggramEditorShapes	形狀
+NggramEditorSize	筆刷大小
+NggramEditorSticker	貼圖
+NggramEditorStickerFailed	無法載入這張貼圖
+NggramEditorStraighten	拉直
+NggramEditorStrength	強度
+NggramEditorStyleBubble	背景
+NggramEditorStyleOutline	外框
+NggramEditorStylePlain	一般
+NggramEditorText	文字
+NggramEditorTextAlign	對齊方式：%1$s
+NggramEditorTextColor	文字顏色
+NggramEditorTextHint	輸入文字
+NggramEditorTextStyle	文字樣式：%1$s
+NggramEditorTrash	拖曳到這裡刪除
+NggramEditorUndo	復原
+NggramEffectsNone	目前沒有可傳送的特效
+NggramEmoji	表情符號樣式
+NggramEmojiAvatar	使用表情符號
+NggramEmojiAvatarFailed	無法設定大頭貼，請稍後再試。
+NggramEmojiAvatarPremium	這個表情符號需要 Telegram Premium。
+NggramEmojiAvatarSave	設為大頭貼
+NggramEmojiAvatarSet	大頭貼已設定
+NggramEmojiAvatarTitle	表情符號大頭貼
+NggramEmojiCategorySwipe	滑動切換表情符號類別
+NggramEmojiCategorySwipeSub	在表情符號面板上向左或向右滑動，切換到下一個或上一個類別
+NggramEmojiPackAdded	已加入 %1$d 個表情符號
+NggramEmojiPackAdding	正在加入表情符號…
+NggramEmojiPackCount	%1$d 個表情符號
+NggramEmojiPackEmoji	它們代表的表情符號
+NggramEmojiPackEmojiHint	無法顯示自訂表情符號時會改為顯示它
+NggramEmojiPackMade	您的表情符號包已完成
+NggramEmojiPackNew	新增表情符號包
+NggramEmojiPackNewSub	用自己的圖片製作自訂表情符號
+NggramEmojiPackPreparing	正在將您的圖片製成表情符號…
+NggramEmojiSearch	搜尋表情符號
+NggramEmojiSearchBack	返回表情符號
+NggramEmojiSearchNone	找不到表情符號
+NggramEmojiSize	表情符號大小
+NggramEmojiSystem	系統
+NggramEmojiSystemHint	手機的表情符號
+NggramEnableSharing	啟用分享
+NggramEnableSharingInfo	您和 %1$s 將可以重新轉傳、儲存和複製訊息。如果是 %1$s 停用了分享，Telegram 會先詢問對方。
+NggramEnableSharingTitle	要啟用這個對話的分享嗎？
+NggramEnterToSend	按 Enter 傳送
+NggramEnterToSendAuto	自動
+NggramEnterToSendInfo	「自動」會在實體鍵盤上以 Enter 傳送，在螢幕鍵盤上則換行。Shift+Enter 一律換行，Ctrl+Enter 一律傳送。
+NggramExportAnyText	任何訊息
+NggramExportBusy	正在匯出另一個對話
+NggramExportCancelConfirm	要停止匯出 %1$s 嗎？目前已匯出的內容會刪除。
+NggramExportCancelExport	取消匯出
+NggramExportCanceled	已取消匯出
+NggramExportChannelDone	已完成的對話匯出
+NggramExportChannelProgress	對話匯出
+NggramExportChat	匯出對話
+NggramExportContaining	包含文字
+NggramExportContainingHint	要尋找的字詞。* 代表任意字母：good* 可找到 good 和 goodbye
+NggramExportDone	對話已匯出
+NggramExportEveryone	所有人
+NggramExportFailed	無法匯出這個對話
+NggramExportFailedNamed	無法匯出 %1$s
+NggramExportFinishing	正在完成 .zip…
+NggramExportFrom	開始日期
+NggramExportHideProgress	隱藏進度
+NggramExportIndexing	正在讀取紀錄 · %1$s
+NggramExportKeepGoing	繼續匯出
+NggramExportKeepOpen	匯出完成前請讓 NGgram 保持開啟：Android 不允許它在背景執行。
+NggramExportLegacyLimit	部分媒體已略過：.zip 已達到這個 Android 版本的上限
+NggramExportLowSpace	部分媒體已略過：儲存空間即將用盡
+NggramExportMediaInfo	即使已開啟數據節省模式或關閉自動下載，仍會下載勾選的媒體。超過大小限制的檔案會略過。
+NggramExportMediaProgress	媒體 %1$s / %2$s
+NggramExportMediaUnavailable	部分媒體無法下載
+NggramExportNoApp	沒有應用程式可以開啟這個檔案
+NggramExportNoPeople	找不到任何人
+NggramExportNoSpace	空間不足：需要 %1$s，可用 %2$s
+NggramExportOneAtATime	一次只能匯出一個對話。取消目前的匯出才能開始另一個。
+NggramExportOnlyTopic	僅限這個話題
+NggramExportOptionsInfo	將訊息匯出為 HTML 和 JSON，與 Telegram Desktop 相同，並存成 Download/NGgram 中的一個 .zip 檔案。
+NggramExportPartial	Android 的背景作業時間限制中止了匯出。目前已匯出的內容已儲存。
+NggramExportPartialTitle	對話已部分匯出
+NggramExportProtected	這個對話不允許儲存內容，因此無法匯出
+NggramExportRunning	正在匯出 %1$s
+NggramExportSavedDownloads	已儲存在 Download/NGgram
+NggramExportSavedIn	已儲存在 %1$s
+NggramExportSearchPeople	名稱或使用者名稱，留空則列出成員
+NggramExportSendersMore	%1$s 和另外 %2$d 人
+NggramExportSentBy	傳送者
+NggramExportSettings	匯出設定
+NggramExportSettingsSub	儲存備份檔案並分享
+NggramExportShareSubject	%1$s · 對話匯出
+NggramExportShowProgress	顯示進度
+NggramExportSizeLimit	大小限制
+NggramExportStart	匯出
+NggramExportStarted	正在匯出…對話較長時可能需要一點時間
+NggramExportStatusInfo	離開對話或 NGgram 後仍會繼續。通知會顯示目前進度。
+NggramExportStoppedEarly	Android 的背景作業時間限制在寫入任何內容前就中止了匯出。請開啟 NGgram 再試一次。
+NggramExportTill	結束日期
+NggramExportWaitFlood	Telegram 要求等待 %1$s
+NggramExportWaitNetwork	正在等待網路
+NggramExportWriting	%1$s / %2$s 則訊息
+NggramExpressive	Expressive 設計
+NggramExpressiveInfo	色彩、形狀、動態效果和列表都採用 Material 3 Expressive。關閉時：使用經典外觀。應用程式會重新啟動以套用變更。
+NggramExpressiveNote	應用程式會重新啟動以套用。
+NggramExpressiveNoteClassic	包含自訂色彩。應用程式會重新啟動以套用。
+NggramExpressiveSub	Material 3 Expressive 外觀
+NggramExpressiveThemesNote	Expressive 設計使用桌布的色彩。關閉後才會套用主題。
+NggramFabNewChat	新對話
+NggramFabNewStory	新增限時動態
+NggramFactCheck	事實查核
+NggramFailureMessageText	發生錯誤，無法顯示這則訊息。請複製下方的詳細資訊，私下傳給 NGgram 管理員。可以在 @NGgramTD 的 Support 詢問該傳給誰。謝謝您！
+NggramFeed	動態消息
+NggramFeedAgeHours	%1$d 時
+NggramFeedAgeMinutes	%1$d 分
+NggramFeedAgeNow	剛剛
+NggramFeedCompact	顯示精簡貼文
+NggramFeedEmpty	還沒有貼文。對話列表中頻道的貼文會顯示在這裡。
+NggramFeedEmptyForYou	還沒有推薦內容。先選擇一些興趣吧。
+NggramFeedEnd	您頻道的貼文都看完了
+NggramFeedEndForYou	目前就這些了。晚點再回來看看。
+NggramFeedExpand	顯示完整貼文
+NggramFeedFolders	「追蹤中」的頻道來源
+NggramFeedFoldersAll	所有頻道
+NggramFeedFoldersInfo	「追蹤中」會顯示您所選資料夾中的頻道。
+NggramFeedFollowing	追蹤中
+NggramFeedForYou	為您推薦
+NggramFeedHiddenFromChats	這個頻道現在只會顯示在動態消息中
+NggramFeedHideChannel	從動態消息中隱藏這個頻道
+NggramFeedInteresting	感興趣
+NggramFeedInterests	興趣
+NggramFeedInterestsError	無法儲存您的興趣，請再試一次。
+NggramFeedInterestsHint	這些主題的貼文會出現在「為您推薦」中。
+NggramFeedInterestsInfo	選擇您喜歡的內容。「為您推薦」會依此從整個 Telegram 推薦貼文。
+NggramFeedInterestsSaved	興趣已儲存
+NggramFeedJoinOnlyFeed	加入，只在動態消息中顯示
+NggramFeedJoined	已加入。這個頻道只會顯示在動態消息中。
+NggramFeedMoreLikeThis	更多類似內容
+NggramFeedNeedPremium	這個帳號需要 Telegram Premium 才能使用動態消息。「追蹤中」仍會顯示您的頻道。
+NggramFeedNewPosts	新貼文
+NggramFeedNewPostsCount	%1$d 則新貼文
+NggramFeedNoInterests	還沒有可選擇的興趣
+NggramFeedNotInterested	不感興趣
+NggramFeedNotedLess	「為您推薦」不會再出現這個頻道
+NggramFeedNotedMore	知道了，會顯示更多類似貼文
+NggramFeedNothingFound	找不到結果
+NggramFeedOnlyInFeed	只在動態消息中顯示
+NggramFeedOpenChannel	開啟頻道
+NggramFeedPickInterests	選擇您的興趣，獲得更合適的貼文
+NggramFeedSaveInterests	儲存興趣（%1$d）
+NggramFeedSearch	搜尋動態消息
+NggramFeedSearchHint	主題或字詞
+NggramFeedSettings	動態消息設定
+NggramFeedShowInChats	重新顯示在對話列表中
+NggramFeedShownInChats	頻道已回到您的對話列表
+NggramFeedUnavailable	這個帳號還無法使用動態消息。「追蹤中」仍會顯示您的頻道。
+NggramFeedViews	%1$s 次觀看
+NggramFeedWhatInterests	您對什麼感興趣？
+NggramFileTooBig	%1$s 的大小是 %2$s。Telegram 最多可傳送 %3$s 的檔案，因此沒有傳送。
+NggramFileTooBigPremium	%1$s 的大小是 %2$s。Telegram 最多可傳送 %3$s 的檔案，使用 Premium 則為 %4$s，因此沒有傳送。
+NggramFilesAddFolder	其他應用程式的資料夾
+NggramFilesAddFolderInfo	來自 OneDrive、檔案管理員等等
+NggramFilesAddStorage	新增儲存空間
+NggramFilesAddStorageInfo	SFTP 伺服器，或 OneDrive、檔案管理員等的資料夾…
+NggramFilesArrange	調整列表
+NggramFilesConnecting	正在連線到 %1$s…
+NggramFilesFolderUnavailable	目前無法開啟這個資料夾。它的應用程式可能已登出或離線。
+NggramFilesGoTo	前往路徑
+NggramFilesGoToMissing	這個路徑沒有任何內容
+NggramFilesGoToOpen	開啟
+NggramFilesGoToPhoneHint	手機上的資料夾或檔案，例如 /storage/emulated/0/Download
+NggramFilesGoToServerHint	伺服器上的資料夾或檔案，例如 /srv/projects
+NggramFilesLoading	正在載入…
+NggramFilesOpening	正在開啟 %1$s…
+NggramFilesOtherApps	其他應用程式
+NggramFilesOtherAppsInfo	Drive、OneDrive、Dropbox、檔案管理員…
+NggramFilesPinned	置頂的資料夾
+NggramFilesUnpin	從列表中移除
+NggramFilesUp	返回
+NggramFilterCount	%1$d 個過濾器
+NggramFilterCountOne	1 個過濾器
+NggramFilterHint	字詞、片語或規則運算式
+NggramFilterWords	字詞與模式
+NggramFilters	過濾器
+NggramFiltersInfo	包含指定字詞或模式的訊息會隱藏。您自己的訊息永遠不會隱藏。
+NggramFiltersPreview	套用您過濾器的幾則訊息
+NggramFiltersSummary	字詞、使用者、贊助訊息、已封鎖
+NggramFindDelete	尋找並刪除
+NggramFindDeleteConfirm	找到 %1$s。要為所有人刪除嗎？此操作無法復原。
+NggramFindDeleteDelete	刪除 %1$s
+NggramFindDeleteDeleting	正在刪除…
+NggramFindDeleteDone	已刪除 %1$s
+NggramFindDeleteDonePartly	%1$s。%2$s 無法刪除
+NggramFindDeleteFind	尋找
+NggramFindDeleteInfo	尋找特定使用者的訊息，或包含特定字詞的訊息，並為所有人全部刪除。在群組中刪除他人的訊息需要刪除訊息的權限。
+NggramFindDeleteNeedFilter	請先選擇使用者或輸入字詞
+NggramFindDeleteNone	找不到訊息
+NggramFindDeleteSearching	正在搜尋…
+NggramFindDeleteSearchingAll	正在搜尋整個對話，可能需要一點時間…
+NggramFindDeleteShow	顯示最新的一則
+NggramFireworks	煙火
+NggramFireworksInfo	開啟「減少動態效果」或手機的省電模式時，煙火會停止。
+NggramFireworksSub	在對話列表和側邊選單的頂端，到 1 月 7 日為止
+NggramFixLinkPreviews	修正連結預覽
+NggramFixLinkPreviewsInfo	您傳送的 X、Instagram、TikTok、Reddit、Bluesky 和 Pixiv 連結，會從適合內嵌的鏡像網站取得預覽。連結本身不會改變。
+NggramFixLinkPreviewsSub	適用於 X、Instagram、TikTok
+NggramFoldHingeSplit	在摺疊處分欄
+NggramFoldHingeSplitSub	像書本一樣半開時
+NggramFoldInfo	像書本一樣半開時，對話列表和對話會以摺疊處為界。立著半開時，影片、通話和相機顯示在摺疊處上方，按鈕則在下方。
+NggramFoldTabletop	使用桌上模式
+NggramFoldTabletopSub	媒體、通話和相機
+NggramFolderChatNotAllowed	無法將這個對話放入該資料夾。
+NggramFolderError	無法變更資料夾：%1$s
+NggramFolderFull	這個資料夾的對話數已達 Telegram 的上限（%1$d 個）。請先從中移除一個對話。
+NggramFolderFullPremium	這個資料夾的對話數已達 Telegram 的上限（%1$d 個）。請先從中移除一個對話，或訂閱 Telegram Premium 以提高上限。
+NggramFolderHiddenMark	%1$s（在 NGgram 中隱藏）
+NggramFolderHide	在 NGgram 中隱藏
+NggramFolderShow	在 NGgram 中顯示
+NggramFolderTabAll	全部
+NggramFolderTagColor	標籤顏色
+NggramFolderTagColorInfo	對話列表中顯示在對話旁的標籤。開啟「資料夾標籤」後才會顯示（設定 › Premium、星星與 Business）。
+NggramFolderTagsOffHint	資料夾標籤已關閉：請在「設定 › Premium、星星與 Business」中開啟，才能看到這個顏色
+NggramFoldersAllHidden	所有資料夾分頁都已隱藏。關閉「隱藏資料夾分頁」即可選擇要顯示哪些。
+NggramFoldersPreview	您的資料夾分頁和下方的對話
+NggramFont	字型
+NggramFontAdd	新增字型
+NggramFontAddNoPicker	您的手機沒有可以選取檔案的應用程式
+NggramFontAddNone	裡面沒有 NGgram 可以使用的字型。支援 TTF 和 OTF 檔案，也可以放在 ZIP 中。
+NggramFontAddSub	TTF 或 OTF 檔案，或包含它們的 ZIP
+NggramFontAdded	已新增 %1$s
+NggramFontFlex	Google Sans Flex
+NggramFontInfo	NGgram 會重新啟動以套用新字型。Google Sans 沒有的文字（例如中文、西里爾文、希臘文或阿拉伯文）會使用系統字型。
+NggramFontPreview	天地玄黃，宇宙洪荒 AaBbCc 123
+NggramFontRemove	移除 %1$s
+NggramFontRemoveInfo	它的檔案會從 NGgram 刪除。您隨時可以重新新增。
+NggramFontRemoveOne	移除字型
+NggramFontRestartText	NGgram 會重新啟動以使用 %1$s。
+NggramFontRounded	Google Sans Rounded
+NggramFontSystem	系統
+NggramFontTileFlex	Flex
+NggramFontTileRounded	Rounded
+NggramForwardWithoutAuthor	不附傳送者轉傳
+NggramFrameCopied	畫面已複製為相片
+NggramFrameFailed	無法使用這個畫面，請試試其他畫面
+NggramFrostedBars	毛玻璃效果
+NggramFrostedBarsInfo	新功能，仍在試驗中。手機省電時，工具列會變成不透明。
+NggramFrostedBarsSub	工具列、選單和輸入框會透出後方模糊的內容
+NggramFullScreenCallsAllow	允許全螢幕來電
+NggramFullScreenCallsBadgeDescription	%1$s，來電無法以全螢幕響鈴
+NggramFullScreenCallsBannerAction	允許
+NggramFullScreenCallsBannerHide	不再顯示
+NggramFullScreenCallsBannerText	NGgram 關閉或螢幕鎖定時，來電只會顯示小型通知。
+NggramFullScreenCallsBannerTextReset	更新後，Android 關閉了 NGgram 的全螢幕通知，因此 NGgram 關閉或螢幕鎖定時，來電只會顯示小型通知。
+NggramFullScreenCallsLater	暫時不要
+NggramFullScreenCallsNever	不再詢問
+NggramFullScreenCallsPrompt	NGgram 關閉時，來電無法響鈴。請允許 NGgram 使用全螢幕通知，來電才能在鎖定畫面和其他應用程式上方響鈴。
+NggramFullScreenCallsPromptReset	NGgram 更新後，Android 關閉了它的全螢幕通知，因此來電無法在鎖定畫面或其他應用程式上方響鈴。要重新開啟嗎？
+NggramFullScreenCallsRow	允許全螢幕來電
+NggramFullScreenCallsRowInfo	NGgram 的全螢幕通知已關閉，因此 NGgram 關閉時的來電不會在鎖定畫面上響鈴。
+NggramFullScreenCallsWarning	來電無法以全螢幕響鈴
+NggramFullScreenCallsWarningHint	點一下即可允許全螢幕通知
+NggramFwdCantHideAll	這些訊息無法複製，因此一律會顯示傳送者
+NggramFwdCantHideOne	這則訊息無法複製，因此一律會顯示傳送者
+NggramFwdHideCaptions	隱藏說明文字
+NggramFwdHideSender	隱藏傳送者
+NggramFwdOneKeepsSender	有 1 則無法複製，會顯示傳送者
+NggramFwdPreview	預覽：%1$s
+NggramFwdPreviewCaptionHidden	已隱藏說明文字
+NggramFwdPreviewMore	還有 %1$d 則
+NggramFwdPreviewNoSender	送達時不會顯示傳送者名稱
+NggramFwdQuoteCantReply	這則訊息無法在其他對話中引用
+NggramFwdQuoteGone	訊息已刪除，因此無法引用
+NggramFwdQuoteNeedsComment	請寫一則訊息搭配引言
+NggramFwdQuoteNotOriginal	只能引用訊息的原始文字
+NggramFwdQuotePreviewQuote	引用 %1$s：%2$s
+NggramFwdQuoteSecretSource	引言無法離開私密對話
+NggramFwdQuoteSecretTarget	私密對話無法接收來自其他對話的引言
+NggramFwdQuoteTextOnly	僅限文字
+NggramFwdQuoteWithSender	附上傳送者
+NggramFwdRemember	您上次的選擇
+NggramFwdSetting	轉傳時的傳送者
+NggramFwdSettingInfo	轉傳面板開啟時的預設方式。「隱藏傳送者」會以副本傳送，不顯示「轉傳自」；無法複製的訊息一律會顯示傳送者。轉傳選取的文字時也以相同方式開始，可選「附上傳送者」或「僅限文字」。
+NggramFwdShowSender	顯示傳送者
+NggramFwdSomeKeepSender	有 %1$d 則無法複製，會顯示傳送者
+NggramFwdSwipe	不附傳送者
+NggramFwdWithoutSender	不附傳送者轉傳
+NggramGeneralTopic	一般
+NggramGesturesPreview	可以試用手勢的小型對話
+NggramGesturesSub	滑動和點兩下訊息
+NggramGesturesTry	滑動或點兩下訊息試試
+NggramGesturesTryHold	滑動、點兩下，或長按並拖曳
+NggramGhostAskStories	觀看限時動態前先詢問
+NggramGhostAskStoriesOff	開啟「不標示限時動態為已看」時不適用
+NggramGhostAskStoriesSub	開啟新的限時動態前，選擇是否讓發布者看到您的觀看紀錄
+NggramGhostDontRead	隱藏已讀狀態
+NggramGhostDontReadStories	不標示限時動態為已看
+NggramGhostDontReadStoriesSub	您不會出現在觀看者名單中
+NggramGhostDontReadSub	對傳送者而言，訊息仍是未讀
+NggramGhostDontType	隱藏輸入狀態
+NggramGhostDontTypeSub	輸入和錄製狀態
+NggramGhostExcludeChat	幽靈模式：在這裡正常顯示已讀
+NggramGhostExcludedHint	這個對話的幽靈模式已關閉
+NggramGhostIncludeChat	幽靈模式：在這個對話中使用
+NggramGhostIncludedHint	這個對話的幽靈模式已開啟
+NggramGhostLocalRead	在本機清除未讀
+NggramGhostLocalReadSub	未讀數字只會在這裡清除
+NggramGhostMode	幽靈模式
+NggramGhostModeInfo	幽靈模式會開啟「隱藏已讀狀態」、「不標示限時動態為已看」、「隱藏輸入狀態」和「隱藏上線狀態」。頻道沒有已讀回條，會正常標示為已讀。
+NggramGhostModeSub	隱藏已讀、輸入和上線狀態
+NggramGhostModeToggle	幽靈模式
+NggramGhostOffline	隱藏上線狀態
+NggramGhostOfflineSub	顯示為離線
+NggramGhostPreview	您做了什麼，以及對方看到什麼
+NggramGhostReadOnSend	傳送時標示為已讀
+NggramGhostReadOnSendSub	回覆時對方會看到已讀
+NggramGhostScheduleSend	以排程方式傳送
+NggramGhostScheduleSendSub	傳送時保持離線
+NggramGhostScheduledHint	幽靈模式：約 20 秒後傳送
+NggramGhostSilent	無聲傳送
+NggramGhostSilentOff	需要開啟上方任一幽靈模式選項
+NggramGhostSilentSub	沒有通知音效
+NggramGhostSummaryOn	開啟 · %1$s
+NggramGhostSummaryOnline	上線狀態
+NggramGhostSummaryReading	已讀
+NggramGhostSummaryStories	限時動態
+NggramGhostSummaryTyping	輸入狀態
+NggramGhostThisAccount	在這個帳號使用
+NggramGhostThisAccountSub	關閉後，%1$s 會照常顯示已讀、輸入中和上線。您的其他帳號仍會使用幽靈模式。
+NggramGhostTypingForStickers	選貼圖時顯示輸入中
+NggramGhostTypingForStickersOff	開啟「隱藏輸入狀態」時不適用
+NggramGhostTypingForStickersSub	取代「正在選擇貼圖」
+NggramGifStickerFailed	無法將這個 GIF 製成貼圖
+NggramGifStickerMaking	正在製作貼圖…
+NggramGiftFrom	%1$s 送的禮物
+NggramGiftHidden	已從您的個人檔案隱藏
+NggramGiftHide	從我的個人檔案隱藏
+NggramGiftNew	新
+NggramGiftOpenSender	查看傳送者
+NggramGiftSell	轉換為 ⭐ %1$d
+NggramGiftSellConfirm	要將這份禮物轉換為 ⭐ %1$d 嗎？禮物將會消失。
+NggramGiftSent	您送出了一份禮物
+NggramGiftShow	顯示在我的個人檔案
+NggramGiftShown	已顯示在您的個人檔案
+NggramGiftSold	已轉換為星星
+NggramGiftTransfer	轉移
+NggramGiftTransferConfirm	要將這份禮物轉移給 %1$s 嗎？
+NggramGiftTransferHint	收件人的使用者名稱
+NggramGiftTransferPaid	以 ⭐ %1$d 轉移
+NggramGiftTransferred	禮物已轉移
+NggramGiftUpgrade	以 ⭐ %1$d 升級
+NggramGiftUpgradeConfirm	要將這份禮物升級為獨特收藏品嗎？
+NggramGiftUpgradeFree	升級（已付款）
+NggramGiftUpgraded	禮物已升級
+NggramGiftView	查看收件人
+NggramGiftWorth	價值 %1$s 顆星星
+NggramGiftsAcceptChannels	來自頻道的禮物
+NggramGiftsAcceptLimited	限量禮物
+NggramGiftsAcceptPremium	Telegram Premium
+NggramGiftsAcceptUnlimited	無限量禮物
+NggramGiftsAcceptUpgraded	獨特禮物
+NggramGiftsMessage	新增訊息
+NggramGiftsMessageHint	訊息（選填）
+NggramGiftsNone	目前沒有可購買的禮物
+NggramGiftsNoneReceived	%1$s 還沒有禮物
+NggramGiftsPick	為 %1$s 選擇禮物
+NggramGiftsReceived	%1$s · %2$d 份禮物
+NggramGiftsSend	傳送禮物
+NggramGiftsSendButton	傳送禮物
+NggramGiftsSent	禮物已傳送
+NggramGiftsShow	禮物
+NggramGoToFirstMessage	前往第一則訊息
+NggramGreetingSend	傳送問候貼圖
+NggramGreetingText	傳送訊息，或點選下方的問候貼圖。
+NggramGreetingTitle	這裡還沒有訊息
+NggramGroupCall	群組通話
+NggramGroupCallOfficialApp	群組通話可在官方 Telegram 應用程式中加入
+NggramGroupCallOngoing	進行中
+NggramGroupsProfiles	群組、頻道與個人檔案
+NggramGroupsProfilesPreview	依您的選擇顯示的頻道貼文和個人檔案
+NggramGroupsProfilesSub	頻道表情回應、下一個頻道、加入請求、ID
+NggramGuide	認識 NGgram
+NggramGuideAll	NGgram 的所有功能
+NggramGuideAllInfo	點大部分的項目會開啟該功能，其他的則會說明它在哪裡。
+NggramGuideBack	返回
+NggramGuideChats	讓對話井然有序
+NggramGuideChats1	向左滑動對話
+NggramGuideChats1Text	封存、標示為已讀、置頂、靜音或刪除，由您選擇。
+NggramGuideChats2	以密碼保護
+NggramGuideChats2Text	從對話的選單中隱藏它。在對話列表頂端下拉兩次，即可開啟隱藏的對話。
+NggramGuideChats3	從您想要的地方開始
+NggramGuideChats3Text	「起始資料夾」是啟動 NGgram 時開啟的資料夾。
+NggramGuideDialMessage	生日快樂！
+NggramGuideDone	完成
+NggramGuideFeatures	%1$d 項功能
+NggramGuideGhost	悄悄讀訊息，不被發現
+NggramGuideGhost1	幽靈模式
+NggramGuideGhost1Text	別人看不到您已讀訊息、正在輸入或上線。可以全部開啟，也可以只開啟您需要的。
+NggramGuideGhost2	這個對話除外
+NggramGuideGhost2Text	想讓某人看到您已讀？對話的 ⋮ 選單中有「幽靈模式：在這裡正常顯示已讀」。
+NggramGuideGhost3	回覆時保持離線
+NggramGuideGhost3Text	開啟「以排程方式傳送」後，您的回覆會在約 20 秒後送出，沒有人會看到您上線。
+NggramGuideGhost4	限時動態也可以
+NggramGuideGhost4Text	觀看限時動態，不會出現在觀看者名單中。
+NggramGuideInfo	簡短的導覽，下方則是 NGgram 的所有功能。點一下就能直接前往。
+NggramGuideLater	什麼都不會遺失
+NggramGuideLater1	提醒我
+NggramGuideLater1Text	長按訊息並選擇「提醒我」，或從對話的選單中延後對話。時間到了，它們就會回來。
+NggramGuideLater2	書籤
+NggramGuideLater2Text	將任何訊息加入書籤，在同一個列表中找回。
+NggramGuideLater3	刪除了，也還在
+NggramGuideLater3Text	「保存的紀錄」會將已刪除的訊息留在對話中並附上垃圾桶圖示，也會保留編輯過訊息的每個版本。
+NggramGuideLook	打造您的風格
+NggramGuideLook1	一種顏色就夠了
+NggramGuideLook1Text	將「色彩來源」設為「自訂」，選擇顏色和風格，NGgram 就會產生其他所有顏色。「單色」只留下黑、白、灰。
+NggramGuideLook2	卡片式設定
+NggramGuideLook2Text	「設定」首頁可以是列表或彩色卡片。兩種方式的頂端都有快速開關。
+NggramGuideLook3	連等待都有造型
+NggramGuideLook3Text	花朵、餅乾、愛心，或來點驚喜：選擇載入時的動態圖形。
+NggramGuideLook4	相襯的圖示
+NggramGuideLook4Text	為主畫面上的 NGgram 換一個圖示。
+NggramGuideLook5	有造型的大頭貼
+NggramGuideLook5Text	大頭貼可以是餅乾、四葉草、太陽或愛心，也可以每個對話都不一樣。
+NggramGuideMenus	長按、滑動、放開
+NggramGuideMenus1	一氣呵成
+NggramGuideMenus1Text	長按連結，或底部導覽列的分頁。選單會在您的手指下開啟：滑到選項上再放開。
+NggramGuideMenus2	您的選單，您的順序
+NggramGuideMenus2Text	在開啟的選單中長按選項，把它拖到想要的位置，或點它的眼睛圖示來隱藏。
+NggramGuideMenus3	精簡選單
+NggramGuideMenus3Text	最常用的選項並排在頂端，其餘收在「更多」中。
+NggramGuideMenus4	導覽列也有選單
+NggramGuideMenus4Text	長按底部導覽列的「設定」，即可調整分頁。
+NggramGuideNext	下一步
+NggramGuideShow	帶我去
+NggramGuideStep	第 %1$d 步，共 %2$d 步
+NggramGuideSteps	%1$d 個步驟
+NggramGuideStepsOne	1 個步驟
+NggramGuideWide	空間加倍
+NggramGuideWide1	並排顯示
+NggramGuideWide1Text	在平板電腦或展開的摺疊手機上，對話列表留在左邊，開啟的對話在右邊。
+NggramGuideWide2	拖放
+NggramGuideWide2Text	從其他應用程式將相片、檔案或文字拖放到對話上即可傳送。也可以長按開啟的相片，把它拖出去。
+NggramGuideWrite	少打字，說更多
+NggramGuideWrite1	問問輸入框
+NggramGuideWrite1Text	輸入 =12*7、5 km in miles、100 usd in eur 或 time in Tokyo。答案會顯示在輸入框上方，點一下即可使用。
+NggramGuideWrite2	反悔還來得及
+NggramGuideWrite2Text	開啟「取消傳送」後，訊息會先等一下再送出。等待多久由您決定。
+NggramGuideWrite3	更清晰的相片
+NggramGuideWrite3Text	以 HD 傳送相片：最高 2560 px，而非 1280。
+NggramGuideWrite4	將訊息變成圖片
+NggramGuideWrite4Text	長按訊息並選擇「以圖片分享」。可以不顯示名稱和時間。
+NggramGuideWrite5	用轉盤排程
+NggramGuideWrite5Text	長按傳送按鈕並往旁邊滑動，就會開啟時間圓環。指向想要的時間再放開。滑回按鈕則不會傳送。
+NggramHaptics	觸覺回饋
+NggramHapticsSub	依照手機的觸控回饋設定
+NggramHashtagPublicPosts	公開貼文
+NggramHashtagYourChats	您的對話
+NggramHdAllOff	所有選取的相片都會以標準畫質傳送
+NggramHdAllOn	所有選取的相片都會以 HD 傳送
+NggramHdThisOff	這張相片會以標準畫質傳送
+NggramHdThisOn	這張相片會以 HD 傳送
+NggramHeaderActivity	互動
+NggramHeaderActivityInfo	導覽列沒有「互動」時顯示鈴鐺，有新的提及、回覆和表情回應時會出現圓點
+NggramHeaderAutoTranslate	自動翻譯
+NggramHeaderButtons	頂端按鈕
+NggramHeaderButtonsInfo	對話列表頂端、資料夾分頁旁的按鈕。隱藏用不到的按鈕，分頁就會有更多空間。
+NggramHeaderCamera	相機
+NggramHeaderDefaults	預設值
+NggramHeaderDevice	這部裝置
+NggramHeaderDisplay	顯示
+NggramHeaderDragDrop	拖放
+NggramHeaderFoldables	摺疊裝置
+NggramHeaderFolderBehaviour	行為
+NggramHeaderFolders	資料夾
+NggramHeaderForwardDelete	轉傳與刪除
+NggramHeaderGestures	手勢
+NggramHeaderGhost	幽靈模式
+NggramHeaderGhostInfo	幽靈模式開啟時顯示。點一下即可前往幽靈模式的設定。
+NggramHeaderGroupsChannels	群組與頻道
+NggramHeaderHide	隱藏
+NggramHeaderInMessageMenu	在訊息選單中
+NggramHeaderInclude	包含
+NggramHeaderLastSeen	上次上線
+NggramHeaderLinks	連結
+NggramHeaderLock	鎖定
+NggramHeaderLockInfo	設定鎖定密碼後才會顯示。沒有這個按鈕時，NGgram 只會依「自動鎖定」上鎖。
+NggramHeaderMessagesAvatars	訊息與大頭貼
+NggramHeaderMoreNote	⋮ 按鈕會保留：側邊選單隱藏時，其中的項目會移到這裡。
+NggramHeaderMusic	音樂
+NggramHeaderNavigation	導覽
+NggramHeaderOnlineStatus	上線狀態
+NggramHeaderPeople	使用者
+NggramHeaderPlayback	播放
+NggramHeaderProfiles	個人檔案
+NggramHeaderReading	已讀
+NggramHeaderSaving	保存
+NggramHeaderScreen	螢幕
+NggramHeaderSearch	搜尋
+NggramHeaderSearchInfo	對話、使用者和訊息。在鍵盤上按 Ctrl+F 也能搜尋。
+NggramHeaderSending	傳送
+NggramHeaderService	服務
+NggramHeaderStyle	樣式
+NggramHeaderTelegramAi	Telegram AI
+NggramHeaderTheme	主題
+NggramHeaderTwoPanes	雙欄
+NggramHeaderTyping	輸入狀態
+NggramHeaderView	檢視方式
+NggramHeaderVoiceVideo	語音與影片訊息
+NggramHeaderWhereItShows	顯示位置
+NggramHeaderWords	字詞
+NggramHiddenChats	隱藏的對話
+NggramHiddenChatsEmpty	沒有隱藏的對話
+NggramHiddenChatsEnterPassword	「隱藏的對話」密碼
+NggramHiddenChatsFinger	以指紋開啟隱藏的對話
+NggramHiddenChatsFingerChanged	這部手機新增了指紋，因此隱藏的對話需要輸入密碼。您可以在「隱私與安全性」中重新開啟指紋。
+NggramHiddenChatsFingerFailed	這部手機無法以指紋開啟隱藏的對話
+NggramHiddenChatsFingerSub	仍然可以使用密碼
+NggramHiddenChatsForgot	忘記密碼？
+NggramHiddenChatsForgotInfo	密碼無法復原。您可以將所有隱藏的對話重新顯示在對話列表中並移除密碼。不會刪除任何內容。
+NggramHiddenChatsHidden	對話已隱藏。可在「設定 › 隱私與安全性 › 隱藏的對話」中找到
+NggramHiddenChatsHintIsPassword	提示不能是密碼本身
+NggramHiddenChatsHintPlaceholder	提示（選填）
+NggramHiddenChatsHintShown	密碼（提示：%1$s）
+NggramHiddenChatsHintTitle	密碼提示
+NggramHiddenChatsIntro	從對話的選單中隱藏它（在對話列表中長按，再選「隱藏對話」）。隱藏的對話不會出現在對話列表、資料夾、搜尋和分享中，也不會傳送通知。只有在這裡輸入密碼後才會顯示。您也可以在封存的對話頂端下拉。
+NggramHiddenChatsPasswordHint	密碼
+NggramHiddenChatsPasswordMismatch	密碼不一致
+NggramHiddenChatsPasswordShort	請至少使用 4 個字元
+NggramHiddenChatsPull	下拉顯示隱藏的對話
+NggramHiddenChatsRelease	放開以顯示隱藏的對話
+NggramHiddenChatsRepeatPassword	再次輸入密碼
+NggramHiddenChatsSetPassword	為隱藏的對話設定密碼
+NggramHiddenChatsShowAll	顯示所有對話
+NggramHiddenChatsShown	對話已回到對話列表
+NggramHiddenChatsSkip	略過
+NggramHiddenChatsUsePassword	使用密碼
+NggramHiddenChatsWrongPassword	密碼錯誤
+NggramHiddenChatsWrongPasswordHint	密碼錯誤。提示：%1$s
+NggramHiddenCount	已隱藏 %1$d 個
+NggramHiddenMessage	已隱藏的訊息
+NggramHideAllChats	隱藏「所有對話」
+NggramHideAllChatsInfo	要重新顯示「所有對話」，請長按任一資料夾分頁
+NggramHideAllChatsNeedFolder	請先顯示其他資料夾分頁
+NggramHideAllChatsNoFolder	需要有其他資料夾分頁
+NggramHideAllChatsSub	改為開啟第一個資料夾
+NggramHideBlocked	已封鎖使用者的訊息
+NggramHideBlockedSub	在群組中
+NggramHideChat	隱藏對話
+NggramHideFab	隱藏新對話按鈕
+NggramHideFabSub	從側邊選單開始新對話
+NggramHideFolders	隱藏資料夾分頁
+NggramHideFoldersInfo	這裡只顯示主要的對話列表，不顯示資料夾分頁。您的資料夾不會變更或刪除：仍會留在您的帳號和其他裝置上，例如電腦版 Telegram。點下方資料夾旁的眼睛圖示，可以只在 NGgram 中隱藏該資料夾。
+NggramHideFoldersSub	資料夾仍會留在您的帳號中
+NggramHideGeneralTopic	隱藏「一般」話題
+NggramHideListEmojiStatus	隱藏 Premium 狀態
+NggramHideListEmojiStatusSub	對話列表的名稱旁不顯示表情符號狀態
+NggramHideMediaTime	隱藏貼圖和 GIF 上的時間
+NggramHideMediaTimeSub	2 秒後隱藏，表情符號也適用。點一下即可再次看到時間
+NggramHidePhone	隱藏電話號碼
+NggramHidePhoneSub	在設定、側邊選單和您的個人檔案中
+NggramHideSponsored	贊助訊息
+NggramHideSponsoredSub	在頻道中
+NggramHistory	保存的紀錄
+NggramHistoryClear	清除已刪除和已編輯的訊息
+NggramHistoryClearConfirm	要從這部裝置移除 NGgram 為這個對話保存的已刪除和已編輯訊息嗎？對話本身不會改變。
+NggramHistoryCount	訊息：%1$d
+NggramHistoryDeletedAt	刪除於 %1$s
+NggramHistoryEditedTimes	已編輯（%1$d 次）
+NggramHistoryEmpty	還沒有保存任何已刪除或已編輯的訊息
+NggramHistoryFadeDeleted	淡化已刪除的訊息
+NggramHistoryFadeDeletedSub	已刪除的訊息以半透明顯示，與其他訊息區隔
+NggramHistoryInfo	只有在開啟保存功能期間收到的訊息才能找回。
+NggramHistoryOpenMedia	開啟保存的媒體
+NggramHistoryPreview	包含一則已刪除和一則已編輯訊息的小型對話
+NggramHistoryPreviousVersions	先前的版本：
+NggramHistoryRedDeleted	以紅色顯示已刪除的訊息
+NggramHistoryRedDeletedSub	關閉時只顯示垃圾桶圖示
+NggramHistoryRetention	保留未變更的訊息
+NggramHistoryRetentionInfo	從未刪除或編輯過的訊息，NGgram 會保留其副本多久。已刪除和已編輯的訊息會一直保留到您清除為止。
+NggramHistorySaveDeleted	保存已刪除的訊息
+NggramHistorySaveEdits	保存編輯紀錄
+NggramHistorySaveMedia	保存媒體
+NggramHistorySaveMediaSub	已刪除訊息的媒體
+NggramHistorySettingsInfo	副本只保存在這部裝置上。未變更的訊息會在上述時間後移除；已刪除和已編輯的訊息會保留到您清除為止。
+NggramHistorySummary	已刪除和已編輯的訊息、上次上線
+NggramHistoryView	已刪除和已編輯
+NggramHistoryViewSub	依對話瀏覽
+NggramHoldQuickSend	長按傳送最近項目
+NggramHoldQuickSendInfo	長按附件按鈕可顯示最新的相片，長按表情符號按鈕可顯示最近的貼圖。滑到其中一個上再放開即可傳送，停留在上面則可先看大圖
+NggramHoldQuickSendPhotos	最近的相片
+NggramHoldQuickSendStickers	最近的貼圖
+NggramHoliday	節慶外觀
+NggramHolidayPreview	節慶預覽
+NggramHolidayPreviewAfter	節慶過後
+NggramHolidayPreviewInfo	NGgram 會當作今天就是那一天，直到您關閉它。
+NggramHolidayPreviewToday	今天的日期
+NggramHolidaySub	雪花、帽子和節慶色彩
+NggramHomeScreen	加到主畫面
+NggramHomeScreenUnsupported	您的主畫面無法新增捷徑
+NggramHub	NGgram
+NggramIconAqua	極光
+NggramIconClassic	經典
+NggramIconColors	色彩
+NggramIconDefault	NGgram
+NggramIconEmerald	翡翠
+NggramIconGold	金色
+NggramIconLight	單色
+NggramIconMono	午夜
+NggramIconNeon	霓虹
+NggramIconNight	夜晚
+NggramIconOrigami	摺紙
+NggramIconPack	圖示包
+NggramIconPackApply	使用 %1$s 並重新啟動
+NggramIconPackClassic	經典
+NggramIconPackClassicInfo	原本的實心圖示
+NggramIconPackDuotone	NGgram Duotone
+NggramIconPackDuotoneInfo	NGgram 自製的線條，搭配柔和的色彩填滿
+NggramIconPackInfo	NGgram 會重新啟動以更換所有圖示。圖示包中沒有的圖示會維持經典外觀。
+NggramIconPackLine	NGgram Line
+NggramIconPackLineInfo	NGgram 自製的圓潤線條
+NggramIconPackMingCute	MingCute
+NggramIconPackMingCuteInfo	柔和可愛的外框 · MingCute Design, Apache 2.0
+NggramIconPackPhosphor	Phosphor
+NggramIconPackPhosphorInfo	親切的粗線條 · Phosphor Icons, MIT
+NggramIconPackPixel	Pixel
+NggramIconPackPixelInfo	8 位元像素風 · Pixelarticons by Gerrit Halfmann, MIT
+NggramIconPackSolar	Solar
+NggramIconPackSolarInfo	粗線雙色調，exteraGram 的風格 · 480 Design, CC BY 4.0
+NggramIconPixel	像素
+NggramIconRetro	復古
+NggramIconRose	玫瑰
+NggramIconStardust	星塵
+NggramIconStyles	風格
+NggramIconSunset	日落
+NggramIconThemeToggle	一併變更主題
+NggramIconThemeToggleInfo	選擇圖示時，也會切換到搭配的主題
+NggramIconThemes	應用程式圖示主題
+NggramIconTurbo	渦輪
+NggramIconViolet	玻璃
+NggramImportDone	設定已匯入，正在重新啟動…
+NggramImportFailed	剪貼簿中沒有匯出的 NGgram 設定
+NggramImportSettings	匯入設定
+NggramImportSettingsSub	從備份檔案
+NggramInboxByPerson	依使用者顯示
+NggramInboxCharge	向對方收取訊息費用
+NggramInboxDelete	刪除所有訊息
+NggramInboxDeleteConfirm	要刪除與 %1$s 的所有訊息嗎？雙方的訊息都會刪除。
+NggramInboxEmpty	還沒有訊息
+NggramInboxEmptyHint	每位傳訊息給您頻道的人都會在這裡有一列，訊息則在各自的對話中。
+NggramInboxFree	讓對方免費傳訊息
+NggramInboxLoading	正在載入…
+NggramInboxMerged	全部顯示在同一個對話
+NggramInboxMore	顯示更多
+NggramInboxNew	%1$s 則新的
+NggramInboxRetry	無法載入，請再試一次
+NggramInboxSubtitle	傳給您頻道的訊息
+NggramInboxTo	給 %1$s
+NggramInlineVideo	在對話中播放影片
+NggramInlineVideoInfo	影片會在訊息中播放，並附有進度列和聲音按鈕，點影片則會以全螢幕開啟（選擇「點一下時」，第一次點會在這裡播放）。自動播放會依照「自動播放 GIF」、「數據節省模式」和媒體自動下載的設定（使用 Wi-Fi 時也是）。
+NggramInlineVideoInfoNoAutoplay	影片會在訊息中播放，並附有進度列和聲音按鈕。目前已關閉「自動播放 GIF」，因此影片不會自動播放，點一下會以全螢幕開啟。若要點一下就在這裡播放，請將「開始播放」設為「點一下時」。
+NggramInlineVideoStart	開始播放
+NggramInlineVideoStartAuto	自動（靜音）
+NggramInlineVideoStartTap	點一下時
+NggramInlineVideoSub	直接在訊息中
+NggramInputAttachTyping	輸入時顯示附件按鈕
+NggramInputAttachTypingInfo	輸入文字時，讓附件按鈕留在傳送按鈕旁
+NggramInputButtons	輸入框按鈕
+NggramInputButtonsInfo	選擇輸入框要顯示哪些按鈕。保留的按鈕仍然只在適用時出現，例如與機器人對話時的機器人指令。
+NggramInputButtonsNote	沒有機器人指令按鈕時，輸入 / 仍會列出指令，機器人鍵盤的按鈕也仍會顯示。沒有相機按鈕時，相機在附件選單的圖庫中。沒有排程訊息按鈕時，可從對話的 ⋮ 選單開啟。\n\n表情符號與貼圖按鈕一律會保留：貼圖、GIF 和表情符號都從那裡開啟。
+NggramInputCamera	相機
+NggramInputCommands	機器人指令
+NggramInputScheduled	排程訊息
+NggramInputVoice	語音與影片訊息
+NggramInvoice	帳單
+NggramJoinRequestApproveAlways	核准，不再詢問
+NggramJoinRequestCommon	%1$s 個共同群組
+NggramJoinRequestConfirm	核准加入請求前先確認
+NggramJoinRequestConfirmInfo	關閉時：點加入請求上的新增按鈕會立即核准。
+NggramJoinRequestId	ID %1$s
+NggramJoinRequestNoCommon	沒有共同群組
+NggramJoinRequestOneCommon	1 個共同群組
+NggramJoinedOn	您於 %1$s 加入
+NggramKeepScreenOn	保持螢幕開啟
+NggramKeepScreenOnAlways	開啟 NGgram 時
+NggramKeepScreenOnChats	開啟對話時
+NggramKeepScreenOnInfo	螢幕會保持開啟，對話中播放的影片或 GIF 就不會因螢幕自動關閉而中斷。
+NggramKeepScreenOnOff	關閉
+NggramKeepViewOnce	保留限看一次的媒體
+NggramKeepViewOnceSub	開啟限看一次或限時的相片、影片和圓形影片時，會將副本存到圖庫；語音訊息則存到「下載」
+NggramKeptViewOnce	已將副本儲存到圖庫
+NggramKeptViewOnceVoice	已將副本儲存到「下載」
+NggramKeyBack	關閉或返回
+NggramKeyEditLast	編輯上一則訊息
+NggramKeyNewLine	換行
+NggramKeyNextFolder	下一個資料夾
+NggramKeyPreviousFolder	上一個資料夾
+NggramKeySearch	在對話中搜尋
+NggramKeySearchChats	搜尋對話
+NggramKeySend	傳送
+NggramKeysNavigation	導覽
+NggramKeywords	關鍵字提醒
+NggramKeywordsAdd	新增關鍵字
+NggramKeywordsChannelInfo	已靜音對話中包含您關鍵字的訊息
+NggramKeywordsChannels	頻道也適用
+NggramKeywordsChannelsSub	也包括已靜音頻道的貼文，不只群組和使用者
+NggramKeywordsHint	字詞或片語
+NggramKeywordsInfo	NGgram 執行時，Telegram 才會傳送已靜音對話的訊息。沒有執行時，提醒會在您開啟 NGgram 後出現。未靜音的對話本來就會通知您，因此不會重複。私密對話和隱藏的對話不包括在內。
+NggramKeywordsNeedOn	需要開啟關鍵字提醒
+NggramKeywordsNotifHidden	有訊息包含您的關鍵字
+NggramKeywordsNotifTitle	%2$s 出現「%1$s」
+NggramKeywordsPageSub	在已靜音的對話中也會通知您的字詞
+NggramKeywordsPreview	包含您關鍵字的通知
+NggramKeywordsRemove	移除關鍵字
+NggramKeywordsSound	聲音與震動
+NggramKeywordsSoundSub	開啟 Android 中這類提醒的設定
+NggramKeywordsUse	使用關鍵字提醒
+NggramKeywordsUseSub	已靜音對話的訊息包含您的關鍵字時收到通知
+NggramKeywordsWords	關鍵字
+NggramKeywordsWordsInfo	比對完整單字，不分大小寫：「sale」不會比對到「wholesale」。點關鍵字即可移除。
+NggramKindFile	檔案
+NggramKindGif	GIF
+NggramKindMusic	音樂
+NggramKindPhoto	相片
+NggramKindRound	影片訊息
+NggramKindSticker	貼圖
+NggramKindVideo	影片
+NggramKindVoice	語音訊息
+NggramLanguagePreview	應用程式中幾個字詞以這個語言顯示的樣子
+NggramLargeScreenPreview	依您的選擇顯示的展開手機
+NggramLargeScreens	大螢幕與摺疊裝置
+NggramLargeScreensSummary	雙欄、摺疊裝置、拖放
+NggramLastSeenInfo	對於隱藏上次上線的使用者，顯示這部裝置最後一次看到對方上線的時間。
+NggramLater	稍後處理
+NggramLaterAddNote	新增備註…
+NggramLaterAgeD	%1$d 天
+NggramLaterAgeH	%1$d 時
+NggramLaterAgeM	%1$d 分
+NggramLaterAgeW	%1$d 週
+NggramLaterAgo	%1$s前
+NggramLaterAllow	允許
+NggramLaterBadgeDeleted	已刪除
+NggramLaterBadgeDue	到期
+NggramLaterBadgeReplied	已回覆
+NggramLaterBadgeUnavailable	無法使用
+NggramLaterBatteryFix	開啟
+NggramLaterBatteryRow	電池效能最佳化可能會延遲提醒：請將 NGgram 設為「無限制」
+NggramLaterCancelReminder	取消提醒
+NggramLaterChangeTime	變更時間…
+NggramLaterChannelLink	提醒通知
+NggramLaterChannelLinkSub	聲音和提醒的顯示方式
+NggramLaterChannelReminders	提醒
+NggramLaterChannelRemindersDesc	您在 NGgram 設定的訊息提醒和後續追蹤
+NggramLaterChannelSnoozed	已延後的對話
+NggramLaterChannelSnoozedDesc	延後的對話回來時
+NggramLaterClearDone	清除已完成項目
+NggramLaterClearDoneConfirm	要清除「已完成」中的所有項目嗎？
+NggramLaterCommunityNo	社群合併為一列時，其中的對話無法延後
+NggramLaterCustom	選擇日期和時間…
+NggramLaterDelete	刪除
+NggramLaterDeleteConfirm	要刪除這個提醒嗎？
+NggramLaterDeleted	提醒已刪除
+NggramLaterDoneDeleted	訊息已刪除
+NggramLaterDoneLink	已完成（%1$d）
+NggramLaterDoneOpened	已開啟
+NggramLaterDoneTitle	已完成
+NggramLaterDoneUser	已完成
+NggramLaterDoneWoke	收到新訊息後恢復
+NggramLaterEditNote	編輯備註…
+NggramLaterEmpty	沒有稍後處理的項目
+NggramLaterEmptyHint	長按訊息並選擇「提醒我」，或從對話的選單中延後對話。時間到了，它們就會回到這裡。
+NggramLaterExact	準確的提醒時間
+NggramLaterExactAllowed	已允許
+NggramLaterExactBattery	已允許 · 請在電池設定中將 NGgram 設為「無限制」
+NggramLaterExactNotAllowed	未允許：提醒可能會晚幾分鐘
+NggramLaterExactOffRow	未允許準確時間：提醒可能會晚幾分鐘
+NggramLaterFindInLater	 · 可在「稍後處理」中找到
+NggramLaterFollowUpAt	後續追蹤 · %1$s
+NggramLaterFollowUpSet	已設定後續追蹤 · 如果沒有回覆，%1$s 提醒
+NggramLaterHeader	稍後處理
+NggramLaterHintHidden	在那之前會從對話列表中隱藏。
+NggramLaterHintLocal	您會在這部裝置上收到通知。
+NggramLaterHintWakeAny	任何新訊息都會讓它提早回來。
+NggramLaterHintWakeToMe	傳給您的訊息會讓它提早回來。
+NggramLaterIfNoReplyBy	如果 %1$s 前沒有回覆
+NggramLaterIn1Hour	1 小時後
+NggramLaterIn20Min	20 分鐘後
+NggramLaterInChatReminder	提醒：%1$s
+NggramLaterMarkAllDone	將所有到期項目標示為完成
+NggramLaterMarkDone	標示為完成
+NggramLaterMarkedDone	已標示為完成
+NggramLaterNextWeek	下週，%1$s
+NggramLaterNoReply1d	如果 1 天內沒有回覆
+NggramLaterNoReply1w	如果 1 週內沒有回覆
+NggramLaterNoReply2m	如果 2 分鐘內沒有回覆（偵錯）
+NggramLaterNoReply3d	如果 3 天內沒有回覆
+NggramLaterNoteHint	關於什麼？
+NggramLaterNoteShown	備註：%1$s
+NggramLaterNoteTitle	新增備註
+NggramLaterNotifBack	延後結束
+NggramLaterNotifDone	完成
+NggramLaterNotifGeneric	您有一則提醒
+NggramLaterNotifNoReply	%1$s 還沒有回覆
+NggramLaterNotifOffRow	提醒通知已關閉
+NggramLaterNotifPromptReason	沒有通知權限，NGgram 就無法告訴您提醒已到期。它仍會顯示在「稍後處理」中。
+NggramLaterNotifPromptTitle	允許提醒通知
+NggramLaterNotifReminder	提醒
+NggramLaterNotifSecret	關於私密對話中一則訊息的提醒
+NggramLaterNotifSnooze1h	延後 1 小時
+NggramLaterNotifSummary	%1$d 則提醒已到期
+NggramLaterNotifSummaryOne	1 則提醒已到期
+NggramLaterOpen	開啟
+NggramLaterPastTime	請選擇未來的時間
+NggramLaterRaise	恢復的對話移到上方
+NggramLaterRaiseSub	延後結束或提醒到期的對話，會排在置頂對話下方，直到您開啟它
+NggramLaterRemind	提醒我…
+NggramLaterRemindAgain	再次提醒…
+NggramLaterReminderAt	提醒 · %1$s
+NggramLaterRepliedAfter	%1$s後回覆
+NggramLaterRow	已延後
+NggramLaterRowClassic	已延後的對話
+NggramLaterRowHidden	已隱藏「已延後」列
+NggramLaterRowHiddenHint	可在「設定 › 通知與音效 › 互動與提醒」中重新開啟
+NggramLaterRowHide	隱藏這一列
+NggramLaterRowSetting	「已延後的對話」列
+NggramLaterRowSettingSub	在封存的對話下方以一列顯示已延後的對話
+NggramLaterRowSub	%1$s · 下一個 %2$s
+NggramLaterRowSubClassic	%1$s · 下一個在 %2$s
+NggramLaterRowUntilReply	直到對方回覆
+NggramLaterRowWakeAll	立即全部恢復
+NggramLaterSecDue	到期
+NggramLaterSecFollowUps	後續追蹤
+NggramLaterSecReminders	提醒
+NggramLaterSecSnoozed	已延後的對話
+NggramLaterSelfNo	「儲存的訊息」無法等待回覆
+NggramLaterSetFor	已設定提醒：%1$s
+NggramLaterSettings	稍後處理設定
+NggramLaterSheetChat	延後 %1$s
+NggramLaterSheetMessage	提醒我這則訊息
+NggramLaterSnooze	延後…
+NggramLaterSnoozeAgain	再次延後…
+NggramLaterSnoozeChat	延後對話…
+NggramLaterSnoozeShort	延後
+NggramLaterSnoozedUntil	延後至 %1$s
+NggramLaterSnoozedUntilMention	延後至有人提及您
+NggramLaterSnoozedUntilPost	延後至有新貼文
+NggramLaterSnoozedUntilReply	延後至對方回覆
+NggramLaterThisMorning	今天早上，%1$s
+NggramLaterTodayAt	今天，%1$s
+NggramLaterTomorrow	明天，%1$s
+NggramLaterTonight	今晚，%1$s
+NggramLaterTurnOn	開啟
+NggramLaterUnsnooze	取消延後
+NggramLaterUnsnoozeNow	立即取消延後
+NggramLaterUnsnoozed	已取消延後
+NggramLaterUntilMention	直到有人提及或回覆我
+NggramLaterUntilPost	直到有新貼文
+NggramLaterUntilReply	直到對方回覆
+NggramLaterUntilWrite	直到對方傳訊息給我
+NggramLaterWakeAny	有任何新訊息時
+NggramLaterWakeEarly	提早恢復已延後的對話
+NggramLaterWakeTimeOnly	僅在設定的時間
+NggramLaterWakeToMe	有傳給我的訊息時
+NggramLaterWakeToMeInfo	有傳給我的訊息時：私人訊息、提及和回覆。
+NggramLaterWakeToMeSub	私人訊息、提及和回覆
+NggramLaterXChatsSnoozed	已將 %1$s 延後至 %2$s
+NggramLaterXChatsSnoozedUntil	已延後 %1$s，直到對方傳訊息給您
+NggramLaterYesterdayAt	昨天，%1$s
+NggramLaterYou	您：%1$s
+NggramLayout	版面
+NggramLimitMessageWidth	限制訊息寬度
+NggramLimitMessageWidthSub	在寬螢幕上
+NggramLiveCaptions	即時字幕
+NggramLiveCaptionsSub	播放語音訊息時會展開文字，並隨著聲音逐字顯示
+NggramLoadingBlossoms	綻放
+NggramLoadingCookies	餅乾
+NggramLoadingFlowers	花朵
+NggramLoadingGeometry	幾何圖形
+NggramLoadingGhosts	幽靈
+NggramLoadingHearts	愛心
+NggramLoadingHexagons	六邊形
+NggramLoadingMaterial	Material
+NggramLoadingOutlines	外框
+NggramLoadingPixels	像素
+NggramLoadingShapes	載入圖形
+NggramLoadingSquares	方形
+NggramLoadingStars	星形
+NggramLoadingSurprise	驚喜
+NggramLoadingTwoCircles	圓形
+NggramLocalSpeechMic	請允許 NGgram 使用麥克風，手機的語音辨識才能將語音轉為文字
+NggramLocalSpeechModel	正在下載您語言的語音模型，請在一分鐘後再試
+NggramLocalSpeechUnsupported	沒有 Telegram Premium，這部手機無法將語音轉為文字（需要 Android 13 以上版本）
+NggramLocalTime	當地時間
+NggramLocalTimeAhead	比您快 %1$s
+NggramLocalTimeAutomatic	自動
+NggramLocalTimeBehind	比您慢 %1$s
+NggramLocalTimeFor	顯示在 %1$s 的個人檔案上。只有您看得到。
+NggramLocalTimeFromPhone	當地時間，依電話號碼推算
+NggramLocalTimeHide	不顯示
+NggramLocalTimeHourMin	%1$d 小時 %2$d 分鐘
+NggramLocalTimeInfo	只有設定營業時間的商家，Telegram 才會提供時區。其他人的時區則依電話號碼所屬的國家推測，前提是您看得到號碼，或 Telegram 有提供國家資訊。
+NggramLocalTimeMin	%1$d 分鐘
+NggramLocalTimeNoResults	找不到結果
+NggramLocalTimePicked	當地時間，由您設定
+NggramLocalTimeSame	與您的時間相同
+NggramLocalTimeSearch	搜尋城市或國家
+NggramLocalTimeSet	設定當地時間
+NggramLocalTimeUnknown	無法得知：對方對您隱藏了電話號碼。請自行選擇時區。
+NggramLocalTimeUnknownCountry	無法得知：對方的國家有多個時區。請自行選擇。
+NggramLockButton	對話列表的鎖定按鈕
+NggramLockButtonInfo	點對話列表頂端的鎖頭即可立即鎖定 NGgram。沒有它時，NGgram 只會依「自動鎖定」上鎖。
+NggramLockButtonMoved	鎖定按鈕在「設定 › 對話列表 › 頂端按鈕」中。
+NggramLoginAppCodeOnly	這個號碼沒有登入任何 Telegram 應用程式嗎？Telegram 不會以簡訊傳送驗證碼給非官方應用程式，新帳號也必須先在官方 Telegram 應用程式中建立。完成後再從這裡登入，驗證碼就會傳到該應用程式。
+NggramLogsDetailed	詳細記錄
+NggramLogsDetailedOff	持續 24 小時。也會記錄訊息的文字和他人的名稱。可能會讓 NGgram 變慢
+NggramLogsDetailedUntil	開啟至 %1$s
+NggramLogsDetailedUntilTomorrow	開啟至明天 %1$s
+NggramLogsInfo	不會自動傳送任何內容：「分享記錄檔」只會開啟分享面板。詳細記錄會在 24 小時後自動關閉。
+NggramLogsPreparing	正在準備記錄檔…
+NggramLogsSaveAction	儲存到「下載」
+NggramLogsSavedTo	已儲存到 %1$s
+NggramLogsShare	分享記錄檔
+NggramLogsShareAction	分享
+NggramLogsShareConfirmTdlib	這個檔案也包含 NGgram 的 TDLib 記錄，其中有您訊息的文字，以及他人的名稱和電話號碼。
+NggramLogsShareConfirmText	記錄檔可能包含對話 ID 和名稱。請私下傳送，而且只傳給 NGgram 管理員。
+NggramLogsShareConfirmTitle	要分享記錄檔嗎？
+NggramLogsShareFailed	無法建立記錄檔
+NggramLogsShareInfo	將記錄檔、當機報告和裝置資訊放在同一個檔案中
+NggramLogsShareSubject	NGgram %1$s 記錄檔
+NggramLogsTestingJoin	@NGgramTD 的成員可以使用更多測試工具。
+NggramLogsTestingLogIn	登入即可開啟 @%1$s。
+NggramLongTextFile	以檔案傳送（%1$s）
+NggramLongTextFileName	檔案名稱
+NggramLongTextFileNameHint	副檔名決定檔案類型，例如 .py、.sh 或 .txt
+NggramLongTextSplit	分成 %1$d 則訊息傳送
+NggramLongTextTitle	文字太長，無法放進一則訊息
+NggramLookDp	%1$d dp
+NggramLookEmojiInBubble	在氣泡中
+NggramLookTheme	主題
+NggramLyrics	歌詞
+NggramLyricsError	無法載入歌詞。點一下再試一次
+NggramLyricsFromFile	歌詞來自歌曲檔案
+NggramLyricsFromLrclib	歌詞來自 LRCLIB
+NggramLyricsInstrumental	這首歌是純音樂
+NggramLyricsLoading	正在尋找歌詞…
+NggramLyricsNoSong	播放歌曲即可查看歌詞
+NggramLyricsNotFound	找不到這首歌的歌詞
+NggramLyricsNotSynced	未與歌曲同步
+NggramLyricsPronunciation	發音
+NggramLyricsSameLanguage	歌詞已經是您的語言
+NggramLyricsTranslating	正在翻譯…
+NggramLyricsTranslation	翻譯
+NggramM3CallAgain	再次撥打
+NggramM3CallAnswer	接聽
+NggramM3CallBluetooth	Bluetooth
+NggramM3CallBranding	Telegram 通話
+NggramM3CallClose	關閉
+NggramM3CallDecline	拒接
+NggramM3CallEnd	結束通話
+NggramM3CallKey	加密金鑰
+NggramM3CallKeyShow	顯示加密金鑰
+NggramM3CallMessage	訊息
+NggramM3CallMute	靜音
+NggramM3CallSpeaker	擴音
+NggramM3CallSwipeHint	滑動以接聽或拒接
+NggramM3NewMessages	新訊息
+NggramM3PollAddOption	新增選項
+NggramM3PollRemoveOption	移除選項
+NggramM3PollReorderOption	拖曳以重新排序
+NggramM3TopicTabsOnSide	在側邊顯示話題
+NggramM3TopicTabsOnTop	在頂端顯示話題
+NggramM3W2MoreReactions	更多表情回應
+NggramM3eR4preSbActiveDevices	使用中的裝置
+NggramM3eR4preSbAttemptDetails	登入嘗試詳細資訊
+NggramM3eR4preSbFirstLogin	首次登入
+NggramM3eR4preSbIncomingCalls	來電
+NggramM3eR4preSbIncomplete	未完成的登入嘗試
+NggramM3eR4preSbIpAddress	IP 位址
+NggramM3eR4preSbLastActivity	上次活動
+NggramM3eR4preSbLoginAttempt	登入嘗試
+NggramM3eR4preSbOtherDevices	其他裝置
+NggramM3eR4preSbRemoveBirthday	移除生日
+NggramM3eR4preSbSecretChats	私密對話
+NggramM3eR4preSbSessionDetails	工作階段詳細資訊
+NggramM3eR4preSbTerminateAll	終止其他所有工作階段
+NggramM3eR4preSbThisDevice	這部裝置
+NggramM3eW2IconPackClassicInfo	外框圖示，選取時才填滿
+NggramMainAccount	帳號
+NggramMainAdvanced	進階
+NggramMainLanguage	語言與翻譯
+NggramMainNotifications	通知與音效
+NggramMainOff	關閉
+NggramMainPremium	Premium、星星與 Business
+NggramMarkAllTopicsRead	將所有話題標示為已讀
+NggramMarkTopicAsRead	標示為已讀
+NggramMatchIconPack	配合圖示包
+NggramMatchIconPackSub	大頭貼和載入圖形會使用它的形狀
+NggramMaterialYou	Material You
+NggramMaterialYouDay	Material You
+NggramMaterialYouExpressive	使用 Expressive 設計時一律開啟
+NggramMaterialYouInfo	日間和夜間主題會跟隨桌布的色彩。關閉後會恢復您先前的主題。
+NggramMaterialYouNight	Material You 夜間
+NggramMaterialYouSub	從桌布取色
+NggramMaterialYouUnavailable	Material You 需要 Android 12 以上版本
+NggramMediaCaption	說明文字
+NggramMediaPreview	依您的選擇顯示的媒體、語音訊息和連結
+NggramMentionComma	提及後加上逗號
+NggramMentionCommaSub	訊息以提及開頭時：「@name, 」
+NggramMenuEditButtons	頂端的按鈕
+NggramMenuEditDown	下移
+NggramMenuEditEmpty	將選項拖曳到這裡
+NggramMenuEditEmptyHidden	點眼睛圖示即可隱藏選項
+NggramMenuEditHidden	已隱藏
+NggramMenuEditHide	隱藏「%1$s」
+NggramMenuEditReset	重設這個選單
+NggramMenuEditResetAgain	再點一下即可重設這個選單
+NggramMenuEditShow	在選單中顯示「%1$s」
+NggramMenuEditShowHere	顯示「%1$s」
+NggramMenuEditSwitches	開關
+NggramMenuEditTitle	調整選單
+NggramMenuEditUp	上移
+NggramMenuFoldClosed	已收合
+NggramMenuFoldOpen	已展開
+NggramMenuHidden	已隱藏
+NggramMenuHiddenWithMore	隨「更多」一起隱藏
+NggramMenuInMenu	在選單中
+NggramMenuMoreKept	「更多」中有選項時就會顯示
+NggramMenuNameHiddenWithMore	%1$s · 隨「更多」一起隱藏
+NggramMenuNameMoreKept	%1$s · 其中有選項時就會顯示
+NggramMenuNameUnderMore	%1$s · 在「更多」中
+NggramMenuPreview	選單目前開啟的樣子
+NggramMenuRestrict	限制或移除成員
+NggramMenuStyle	選單
+NggramMenuStyleCompact	小型彈出選單
+NggramMenuStyleInfo	小型彈出選單會像 Telegram 一樣在您點選的項目旁開啟，並開啟「對話與訊息 › 對話中的選單 › 訊息選單」中的「彈出選單」，除非您已自行設定。確認視窗和附有說明的選單仍會使用底部面板。
+NggramMenuStyleSheets	底部面板
+NggramMenuTelegram	Telegram X
+NggramMenuUnderMore	在「更多」中
+NggramMenuNggram	NGgram
+NggramMenusBars	選單與工具列
+NggramMenusBarsSub	彈出選單、毛玻璃效果、設定頁面
+NggramMenusBarsSubClassic	小型彈出選單、精簡選單
+NggramMenusBarsSubFrosted	彈出選單、精簡選單、毛玻璃效果
+NggramMenusBarsText1	太好了，到時見
+NggramMenusBarsText2	坐窗邊？
+NggramMenusBarsText3	老樣子
+NggramMergeCommunities	每個社群一列
+NggramMergeCommunitiesSub	與官方應用程式相同
+NggramMessageBox	輸入框
+NggramMessageBoxPage	輸入框與傳送
+NggramMessageBoxPageSub	按鈕、按 Enter 傳送、HD 相片、取消傳送、轉傳
+NggramMessageBoxPreview	依您的選擇顯示的輸入框
+NggramMessageDetails	詳細資訊
+NggramMessageMenu	訊息選單
+NggramMessageMenuIcons	頂端的按鈕
+NggramMessageMenuIconsSub	回覆、分享、置頂、編輯和複製排成一列
+NggramMessageMenuInfo	選擇長按訊息時要顯示哪些選項，拖曳選項的控點或長按選項即可變更順序。也可以在選單中長按任一選項，直接在那裡調整。將選項放到「更多」中，只要多點一下就能使用，選單也不會太擁擠。只適用於特定情況的選項（例如「立即傳送」或「停止投票」）一律會顯示並維持原位。
+NggramMessagePopup	彈出選單
+NggramMessagePopupInfo	在訊息旁顯示小型選單，上方則是表情回應，與 Telegram 相同
+NggramMessages	對話與訊息
+NggramMessagesBySender	此傳送者的訊息
+NggramMessagesSummary	輸入框、媒體、選單、手勢
+NggramMiniAppAllow	允許
+NggramMiniAppBiometryAsk	要允許 %1$s 使用您的指紋嗎？之後它就能要求您以指紋解鎖。
+NggramMiniAppBiometryOff	這個迷你應用程式無法要求您的指紋。
+NggramMiniAppBiometryOn	這個迷你應用程式可以要求您的指紋。
+NggramMiniAppBiometryTitle	解鎖 %1$s
+NggramMiniAppBiometryTurnOff	停止允許指紋
+NggramMiniAppBiometryTurnOn	允許指紋
+NggramMiniAppClose	關閉
+NggramMiniAppCloseAnyway	關閉
+NggramMiniAppCloseConfirm	要關閉這個迷你應用程式嗎？您所做的變更可能會遺失。
+NggramMiniAppDownload	要下載 %1$s 嗎？
+NggramMiniAppDownloadFailed	無法開始下載
+NggramMiniAppFailed	無法開啟這個迷你應用程式
+NggramMiniAppLocationAllow	允許
+NggramMiniAppLocationAsk	要允許 %1$s 查看您的位置嗎？
+NggramMiniAppLocationDeny	不允許
+NggramMiniAppNoPayments	尚未支援迷你應用程式中的付款
+NggramMiniAppPayStars	為 %1$s 付款：⭐ %2$d
+NggramMiniAppPayStarsYes	支付 ⭐ %1$d
+NggramMiniAppReload	重新載入
+NggramMiniAppSharePhone	%1$s 想取得您的電話號碼
+NggramMiniAppSharePhoneYes	分享我的電話號碼
+NggramMiniAppSubtitle	迷你應用程式
+NggramMiniAppWriteAccess	要允許 %1$s 傳送訊息給您嗎？
+NggramMoreReactions	更多表情回應
+NggramMsgImageCut	圖片只容納得下前 %1$d 則訊息
+NggramMsgImageFailed	無法製作圖片
+NggramMsgImageHideNames	隱藏名稱
+NggramMsgImageHideText	隱藏文字
+NggramMsgImageHideTimes	隱藏日期和時間
+NggramMsgImageMaking	正在製作圖片…
+NggramMsgImageNotAllowed	這些訊息無法以圖片分享
+NggramMsgImageSave	儲存
+NggramMsgImageSend	傳送到對話
+NggramMsgImageTitle	將訊息變成圖片
+NggramMuteFor	靜音 %1$s
+NggramMuteForever	永久靜音
+NggramMuteTopic	靜音
+NggramMyNotes	我的筆記
+NggramNameColor	名稱顏色
+NggramNameColorInfo	在所有 Telegram 應用程式中，您的名稱、回覆您訊息的引言和您的連結預覽都會顯示這個顏色。
+NggramNameColors	名稱與個人檔案顏色
+NggramNameColorsApply	套用
+NggramNameColorsFailed	無法儲存您的顏色，請稍後再試。
+NggramNameColorsPreviewOnline	上線
+NggramNameColorsPreviewReply	回覆您訊息的內容
+NggramNameColorsPreviewText	您的名稱看起來會像這樣
+NggramNameColorsSaved	您的顏色已儲存
+NggramNavAccountsManage	管理帳號
+NggramNavArrange	調整分頁
+NggramNavArrangeEmpty	點眼睛圖示即可隱藏分頁
+NggramNavBarClassicInfo	選擇 2 到 6 個分頁，並拖曳成您要的順序。「對話」一律會保留。長按導覽列的「設定」即可直接在那裡調整。
+NggramNavBarClassicOn	開啟：您選擇的分頁
+NggramNavBarFab	新對話按鈕
+NggramNavBarFabHidden	隱藏
+NggramNavBarFabHiddenSub	從「聯絡人」開始新對話
+NggramNavBarFabSide	在側邊
+NggramNavBarFabSideSub	在螢幕邊緣。導覽列隱藏時仍會保留。
+NggramNavBarFabWithBar	與導覽列一起
+NggramNavBarFabWithBarSub	與導覽列對齊，並一起隱藏
+NggramNavBarHideDrawer	隱藏側邊選單
+NggramNavBarHideDrawerInfo	側邊選單的項目會移到對話列表頂端的 ⋮ 選單，已是分頁的除外。長按您的大頭貼即可切換帳號。
+NggramNavBarHideDrawerInfoNoPhoto	側邊選單的項目會移到對話列表頂端的 ⋮ 選單，已是分頁的除外。「切換帳號」也在那裡。
+NggramNavBarHideDrawerSub	顯示導覽列時，不使用選單按鈕和邊緣滑動
+NggramNavBarInfo	最多 6 個分頁。「聯絡人」、「設定」和「個人檔案」會以分頁留在畫面上；「儲存的訊息」則會開啟對話。使用導覽列時，資料夾分頁會在頂端。長按導覽列的「設定」即可直接在那裡變更。
+NggramNavBarMadeRoom	已移除「%1$s」以騰出空間
+NggramNavBarMax	最多 6 個分頁
+NggramNavBarMin	至少 2 個分頁
+NggramNavBarOff	關閉
+NggramNavBarProfile	您的個人檔案
+NggramNavBarProfileButton	在旁邊
+NggramNavBarProfileInfo	點大頭貼可開啟個人檔案，長按則可切換帳號。
+NggramNavBarProfileInfoSwipe	點大頭貼可開啟個人檔案。長按可選擇帳號，向上或向下滑則切換到下一個或上一個帳號。
+NggramNavBarProfileOff	關閉
+NggramNavBarProfileTab	在導覽列中
+NggramNavBarReset	重設為預設版面
+NggramNavBarSavedSub	開啟這個對話
+NggramNavBarScroll	捲動時
+NggramNavBarScrollCollapse	收合
+NggramNavBarScrollCollapseInfo	向下捲動時導覽列會收合成目前的分頁，停在螢幕邊緣。點一下或向上捲動即可恢復。
+NggramNavBarScrollHide	隱藏
+NggramNavBarScrollHideInfo	向下捲動時導覽列會滑出畫面，向上捲動就會回來。
+NggramNavBarScrollShrink	縮小
+NggramNavBarScrollShrinkInfo	向下捲動時導覽列會縮小，只留下圖示，點一下仍可切換每個分頁。向上捲動就會恢復文字。
+NggramNavBarSettings	更多導覽列設定
+NggramNavBarStyle	導覽列顏色
+NggramNavBarStyleStandard	標準
+NggramNavBarStyleVibrant	鮮豔
+NggramNavBarSub	在手機和外螢幕的底部。寬視窗會維持使用側邊導覽列。
+NggramNavBarTabs	分頁
+NggramNavBarWithPhoto	%1$s + 您的大頭貼
+NggramNavExpand	展開導覽
+NggramNavGlide	滑動切換
+NggramNavGlideHold	在分頁間滑動切換
+NggramNavGlideSub	選取的分頁會以強調色亮起。手指沿著導覽列滑動，頁面就會跟著移動。
+NggramNavPhotoBeside	大頭貼在導覽列旁
+NggramNavProfileA11y	個人檔案，%1$s
+NggramNavProfileLabel	個人檔案
+NggramNavRailAccounts	帳號
+NggramNavRailAddAccount	新增帳號
+NggramNavRailCloseMenu	關閉導覽選單
+NggramNavRailInviteFriends	邀請朋友
+NggramNavRailMissed	%1$s，%2$s 通未接
+NggramNavRailNames	在圖示下方顯示名稱
+NggramNavRailNamesSub	空間足夠時顯示在側邊導覽列
+NggramNavRailNeedsExpressive	需要 Expressive 設計
+NggramNavRailNightMode	夜間模式
+NggramNavRailOpenMenu	開啟導覽選單
+NggramNavRailOption	側邊導覽列
+NggramNavRailOptionSub	寬螢幕時顯示在對話列表旁
+NggramNavRailSavedMessages	儲存的訊息
+NggramNavRailUnread	%1$s，%2$s 則未讀
+NggramNavRailUnreadMuted	%1$s，已靜音的對話有未讀訊息
+NggramNavResetTabs	重設分頁
+NggramNavResetTabsAgain	再點一下即可重設分頁
+NggramNavScrollCollapses	捲動時收合
+NggramNavScrollHides	捲動時隱藏
+NggramNavScrollShrinks	捲動時縮小
+NggramNavSwitchAccount	切換帳號
+NggramNavVibrant	鮮豔的顏色
+NggramNeedsAiTools	需要 Telegram AI 工具
+NggramNeedsGhostDontRead	需要開啟「隱藏已讀狀態」
+NggramNeedsGhostOffline	需要開啟「隱藏上線狀態」
+NggramNeedsNewerVersion	這則訊息需要較新版本的 NGgram
+NggramNeedsSaveDeleted	需要開啟「保存已刪除的訊息」
+NggramNeedsSaveEdits	需要開啟「保存編輯紀錄」
+NggramNeedsTwoPane	需要雙欄版面
+NggramNetstatsOtherUsage	其他網路
+NggramNetworkCantConnect	無法連線到 Telegram
+NggramNetworkOffline	沒有網際網路連線
+NggramNetworkRetry	重試
+NggramNetworkSettings	設定
+NggramNewChatSideSub	在螢幕邊緣
+NggramNewSavedByChat	依對話分類的儲存訊息
+NggramNewTopic	新話題
+NggramNewYear	新年
+NggramNewYearColors	新年色彩
+NggramNewYearColorsSub	金色和午夜藍，到 1 月 7 日為止，之後會恢復您的色彩
+NggramNewYearThemes	新年主題
+NggramNightBlue	夜藍
+NggramNightDark	深色
+NggramNightFrom	深色開始
+NggramNightHalfDay	日
+NggramNightHalfNight	夜
+NggramNightLight	淺色
+NggramNightLimit	低於此亮度時使用深色
+NggramNightLook	深色外觀
+NggramNightLookMaterial	Material
+NggramNightNow	目前周圍的亮度：%1$s
+NggramNightPhone	系統
+NggramNightPreview	對話在白天與夜晚的樣子
+NggramNightSchedule	排程
+NggramNightSensor	光線感應器
+NggramNightSun	依日落與日出時間
+NggramNightSunBusy	正在尋找您的位置…
+NggramNightText1	一起吃晚餐？
+NggramNightText2	八點見
+NggramNightTo	結束
+NggramNightWhen	淺色或深色
+NggramNoLinkPreviews	傳送連結時不附預覽
+NggramNoLinkPreviewsSub	要加上預覽，請長按傳送按鈕並選擇「顯示連結預覽」
+NggramNoTopics	這裡還沒有話題
+NggramNoTopicsHint	在這個群組中建立的話題會顯示在這裡。
+NggramNone	無
+NggramNotSpam	不是垃圾訊息
+NggramNotSpamDone	已標示為非垃圾訊息
+NggramNotifBadgePreview	NGgram 圖示和它的數字
+NggramNotifDelivery	通知的接收方式
+NggramNotifDeliveryPreview	通知傳到您手機的路徑
+NggramNotifEvents	聲音與事件
+NggramNotifEventsPreview	哪些事件會發出聲音或通知您
+NggramNotificationIcon	通知圖示
+NggramNotificationIconInfo	有新訊息時顯示在狀態列，與應用程式圖示分開設定。
+NggramNotificationIconTelegramX	Telegram X
+NggramNotificationIconNggram	NGgram
+NggramNotificationsGuideCategoryLimit	由於系統的通知類別數量限制，**NGgram** 無法顯示這個帳號的部分通知。\n\n請確認：\n• 已安裝所有系統更新\n• NGgram 是最新版本\n• 系統設定中沒有限制通知。\n\n如果問題持續發生，請開啟「設定」，點版本，再點「分享記錄檔」，將檔案私下傳給 NGgram 管理員（可以在 @NGgramTD 的 Support 詢問該傳給誰）。
+NggramNotificationsGuideCategoryLimitErrorChat	由於系統的通知類別數量限制，**NGgram** 無法顯示來自 %1$s 的部分通知。\n\n請確認：\n• 已安裝所有系統更新\n• NGgram 是最新版本\n• 系統設定中沒有限制通知。\n\n如果問題持續發生，請開啟「設定」，點版本，再點「分享記錄檔」，將檔案私下傳給 NGgram 管理員（可以在 @NGgramTD 的 Support 詢問該傳給誰）。
+NggramNotificationsGuideError	由於不明的系統錯誤，**NGgram** 無法顯示這個帳號的部分通知。\n\n請確認：\n• 已安裝所有系統更新\n• NGgram 是最新版本\n• 系統設定中沒有限制通知。\n\n如果問題持續發生，請開啟「設定」，點版本，再點「分享記錄檔」，將檔案私下傳給 NGgram 管理員（可以在 @NGgramTD 的 Support 詢問該傳給誰）。
+NggramNotificationsGuideErrorChat	由於不明的系統錯誤，**NGgram** 無法顯示來自 %1$s 的部分通知。\n\n請確認：\n• 已安裝所有系統更新\n• NGgram 是最新版本\n• 系統設定中沒有限制通知。\n\n如果問題持續發生，請開啟「設定」，點版本，再點「分享記錄檔」，將檔案私下傳給 NGgram 管理員（可以在 @NGgramTD 的 Support 詢問該傳給誰）。
+NggramNotificationsPreview	來自使用者、群組和頻道的通知
+NggramOpenApp	開啟
+NggramOpenBeside	並排開啟連結
+NggramOpenBesideSub	使用分割畫面
+NggramOpenCommunity	開啟社群
+NggramOpenInOfficialApp	NGgram 尚未支援
+NggramOrderCustom	自訂順序
+NggramOrderDefault	預設
+NggramPacksAll	全選
+NggramPacksArchiveConfirm	要封存 %1$s 嗎？您可以從「已封存」分頁還原。
+NggramPacksArchiveMasksConfirm	要封存 %1$s 嗎？您可以從「面具」分頁的最下方還原。
+NggramPacksArchived	已封存：%1$s
+NggramPacksDeleteConfirm	要移除 %1$s 嗎？之後要再使用，必須重新尋找並新增。
+NggramPacksNone	清除選取
+NggramPacksRemoved	已移除：%1$s
+NggramPacksRestored	已還原：%1$s
+NggramPacksSelect	選取貼圖包
+NggramPacksSelectInfo	點選您要的貼圖包，再用上方的按鈕封存或移除。「分享連結」和「存成 ZIP」在旁邊的選單中。
+NggramPacksSelectInfoArchived	點選您要的貼圖包，再用上方的按鈕還原或移除。「分享連結」和「存成 ZIP」在旁邊的選單中。
+NggramPacksShare	分享連結
+NggramPaid	付費
+NggramPaidConfirm	%1$s 會對訊息收取星星。要以 ⭐ %3$d 傳送 %2$d 則訊息嗎？
+NggramPaidMediaHint	解鎖需要 1 到 %1$d 顆星星
+NggramPaidMediaItem	設定價格
+NggramPaidMediaSend	傳送
+NggramPaidMediaTitle	星星價格
+NggramPaidNoStars	星星不足。請在官方 Telegram 應用程式中購買星星。
+NggramPaidNotAllowed	Telegram 尚未允許這個帳號對訊息收費。
+NggramPaidOfficialApp	這則貼文只能在官方 Telegram 應用程式中購買。
+NggramPaidPlaceholder	傳送訊息需 ⭐ %1$d
+NggramPaidPriceHeader	設定每則訊息的價格
+NggramPaidPriceHint	您會獲得每筆費用的 %1$s%%。您的聯絡人不需要付費。
+NggramPaidPriceInputHint	星星數量，1 到 %1$s
+NggramPaidPriceTitle	每則訊息的價格
+NggramPaidReactionInfo	傳送星星來支持這則貼文。星星無法收回。
+NggramPaidReactionSend	傳送 %1$d ⭐
+NggramPaidSend	支付 ⭐ %1$d 並傳送
+NggramPaidSendNoAsk	支付，並且不再於這個對話中詢問
+NggramPaidStarsMany	%1$s 顆星星
+NggramPaidStarsOne	1 顆星星
+NggramPaidUnlock	⭐ 以 %1$s 解鎖
+NggramPaidUnlockConfirm	要以 %1$s 顆星星解鎖這則貼文嗎？
+NggramPaneInfo	拖曳對話列表和對話之間線上的控點，即可變更寬度。NGgram 會記住您設定的寬度；在控點上點兩下可恢復一般寬度。
+NggramPaneInfoEven	「平均分割」會讓對話列表和對話各占一半螢幕。關閉後即可拖曳中間線上的控點來設定寬度。
+NggramPaneResizable	調整欄寬
+NggramPaneResizableEven	開啟「平均分割」時不適用
+NggramPaneResizableSub	拖曳兩欄之間的控點
+NggramPaneSplitEvenly	平均分割
+NggramPaneSplitEvenlySub	各占一半螢幕，以摺疊處為界
+NggramPartyHat	派對帽
+NggramPartyHatSub	戴在您的大頭貼上，到 1 月 7 日為止
+NggramPeerIdJoined	%1$s，約於 %2$s 加入
+NggramPeopleCount	%1$d 人
+NggramPeopleCountOne	1 人
+NggramPhoneHidden	已隱藏
+NggramPhotoCopied	相片已複製到剪貼簿
+NggramPhotoCopyFailed	無法複製這張相片
+NggramPhotosHd	以 HD 傳送相片
+NggramPhotosHdSub	最高 2560 px，而非 1280：更清晰，檔案約為三倍大
+NggramPickCount	已選取：%1$s。點一下顯示
+NggramPickThis	傳送這個
+NggramPicturesAdd	加入訊息
+NggramPicturesMore	新增更多相片或影片
+NggramPicturesPhoto	第 %1$s 張相片，共 %2$s 張。點一下可編輯，長按可移動。
+NggramPicturesVideo	第 %1$s 部影片，共 %2$s 部。點一下可編輯，長按可移動。
+NggramPinTopic	置頂
+NggramPipCameraOff	關閉相機
+NggramPipCameraOn	開啟相機
+NggramPipEndCall	結束通話
+NggramPlainTimeBottom	時間顯示在底部
+NggramPlainTimeBottomSub	沒有氣泡時（頻道）：每則貼文的時間和觀看次數顯示在右下角。關閉時：顯示在頂端的名稱旁
+NggramPlayEffect	播放特效
+NggramPlayerLyrics	音樂播放器中的歌詞
+NggramPlayerLyricsInfo	如果歌曲檔案內含歌詞就會直接使用，否則會從免費歌詞庫 LRCLIB（lrclib.net）取得。只會傳送歌曲的演出者、歌名和長度。
+NggramPlayerLyricsSub	播放器中的「歌詞」按鈕會隨歌曲同步顯示歌詞
+NggramPollAddOption	新增選項
+NggramPollOptionHint	選項
+NggramPopupNoViewers	還沒有人
+NggramPopupReadPending	已讀
+NggramPopupViewers	看過的人
+NggramPopupViewersCount	%1$d 人看過
+NggramPostSearchExceeded	免費貼文搜尋次數已用完。%1$s後可再使用
+NggramPostSearchExceededSoon	免費貼文搜尋次數已用完，請稍後再試
+NggramPostSearchHoursMinutes	%1$d 小時 %2$d 分鐘
+NggramPostSearchLeft	今天的免費貼文搜尋還剩 %1$d 次，共 %2$d 次
+NggramPostSearchMinutes	%1$d 分鐘
+NggramPostSearchType	輸入要尋找的內容，再點地球圖示搜尋公開頻道的貼文
+NggramPreferIpv6	優先使用 IPv6
+NggramPreferIpv6Sub	可用時
+NggramPremium	Telegram Premium
+NggramPremiumActive	使用中
+NggramPremiumArchive	非聯絡人的新對話
+NggramPremiumArchiveOff	留在對話列表
+NggramPremiumArchiveOn	封存並靜音
+NggramPremiumBoostFree	未使用的加成
+NggramPremiumBoostMoveAt	%1$s 可以移動
+NggramPremiumBoostUntil	至 %1$s
+NggramPremiumBoosts	我的加成
+NggramPremiumBoostsInfo	Premium 提供可用於頻道和群組的加成。從頻道或群組的個人檔案為它加成；等待期結束後，加成可以移到其他對話。
+NggramPremiumBusiness	Telegram Business
+NggramPremiumBusinessInfo	快速回覆、問候與離開訊息、營業時間、位置、開場介紹、對話連結、聊天機器人
+NggramPremiumChats	對話
+NggramPremiumEmojiStatus	表情符號狀態
+NggramPremiumEmojiStatusNone	無
+NggramPremiumEmojiStatusSet	已設定
+NggramPremiumEmojiStatusUntil	已設定，至 %1$s
+NggramPremiumFeatureAccentColor	名稱與個人檔案顏色
+NggramPremiumFeatureAccentColorWhere	上方的「名稱與個人檔案顏色」
+NggramPremiumFeatureAdvancedChatManagement	對話管理
+NggramPremiumFeatureAdvancedChatManagementWhere	上方的「對話資料夾」和「非聯絡人的新對話」
+NggramPremiumFeatureAnimatedProfilePhoto	影片大頭貼
+NggramPremiumFeatureAnimatedProfilePhotoWhere	在「設定」中點您的大頭貼 → 使用影片（或使用表情符號）
+NggramPremiumFeatureAppIcons	應用程式圖示
+NggramPremiumFeatureAppIconsWhere	NGgram 自己的圖示在「外觀」中，所有人都能使用
+NggramPremiumFeatureBackgroundForBoth	雙方共用的背景
+NggramPremiumFeatureBackgroundForBothWhere	對方的個人檔案 → 更多 → 設定背景 → 為我和對方設定
+NggramPremiumFeatureBusiness	Telegram Business
+NggramPremiumFeatureBusinessWhere	上方的「Telegram Business」
+NggramPremiumFeatureChatBoost	加成
+NggramPremiumFeatureChatBoostWhere	頻道的個人檔案 → 加成
+NggramPremiumFeatureChecklists	待辦清單
+NggramPremiumFeatureChecklistsWhere	附件 → 投票 → 待辦清單
+NggramPremiumFeatureCustomEmoji	自訂表情符號
+NggramPremiumFeatureCustomEmojiWhere	表情符號面板
+NggramPremiumFeatureDisabledAds	無廣告
+NggramPremiumFeatureDisabledAdsWhere	上方的「無廣告」
+NggramPremiumFeatureEmojiStatus	表情符號狀態
+NggramPremiumFeatureEmojiStatusWhere	上方的「表情符號狀態」
+NggramPremiumFeatureForumTopicIcon	話題圖示
+NggramPremiumFeatureForumTopicIconWhere	建立或編輯話題時
+NggramPremiumFeatureImprovedDownloadSpeed	更快的下載速度
+NggramPremiumFeatureImprovedDownloadSpeedWhere	自動生效
+NggramPremiumFeatureIncreasedLimits	加倍的上限
+NggramPremiumFeatureIncreasedLimitsWhere	上方的「您的上限」
+NggramPremiumFeatureIncreasedUploadFileSize	上傳 4 GB 檔案
+NggramPremiumFeatureIncreasedUploadFileSizeWhere	自動生效
+NggramPremiumFeatureLastSeenTimes	上次上線時間
+NggramPremiumFeatureLastSeenTimesWhere	上方的「上次上線與已讀時間」
+NggramPremiumFeatureMessageEffects	訊息特效
+NggramPremiumFeatureMessageEffectsWhere	在私人對話中，長按傳送按鈕 → 以特效傳送
+NggramPremiumFeatureMessagePrivacy	訊息隱私
+NggramPremiumFeatureMessagePrivacyWhere	上方的「誰可以傳訊息給您」
+NggramPremiumFeaturePaidMessages	付費訊息
+NggramPremiumFeaturePaidMessagesWhere	上方的「誰可以傳訊息給您」→ 訊息收費
+NggramPremiumFeatureProfileBadge	Premium 徽章
+NggramPremiumFeatureProfileBadgeWhere	自動顯示在您的名稱旁
+NggramPremiumFeatureProtectPrivateChatContent	受保護的私人對話
+NggramPremiumFeatureProtectPrivateChatContentWhere	對方的個人檔案 → 更多 → 停用分享
+NggramPremiumFeatureRealTimeChatTranslation	對話翻譯
+NggramPremiumFeatureRealTimeChatTranslationWhere	上方的「翻譯」
+NggramPremiumFeatureRichMessages	圖文訊息
+NggramPremiumFeatureSavedMessagesTags	「儲存的訊息」標籤
+NggramPremiumFeatureSavedMessagesTagsWhere	上方的「儲存的訊息」標籤
+NggramPremiumFeatureTextComposition	AI 寫作
+NggramPremiumFeatureTextCompositionWhere	長按傳送按鈕 → AI 編輯器
+NggramPremiumFeatureUniqueReactions	更多表情回應
+NggramPremiumFeatureUniqueReactionsWhere	長按訊息
+NggramPremiumFeatureUniqueStickers	Premium 貼圖
+NggramPremiumFeatureUniqueStickersWhere	貼圖面板
+NggramPremiumFeatureUpgradedStories	升級版限時動態
+NggramPremiumFeatureVoiceRecognition	語音轉文字
+NggramPremiumFeatureVoiceRecognitionWhere	語音訊息上的 →A 按鈕（或長按影片訊息 → 轉為文字）
+NggramPremiumFolderTags	資料夾標籤
+NggramPremiumFolderTagsInfo	在對話列表中以彩色標籤顯示每個對話所屬的資料夾
+NggramPremiumFolders	對話資料夾
+NggramPremiumFoldersInfo	更多資料夾、各自的標籤顏色，「所有對話」也能放在任何位置
+NggramPremiumGiftButton	顯示禮物按鈕
+NggramPremiumGiftButtonInfo	在您與他人對話的輸入框中顯示禮物按鈕
+NggramPremiumGifts	禮物
+NggramPremiumGiftsInfo	關閉某一種後，其他人就無法傳送給您。選擇接受哪些禮物需要 Telegram Premium。
+NggramPremiumInactive	未訂閱
+NggramPremiumInactiveInfo	請在官方 Telegram 應用程式中訂閱。Premium 啟用後，這裡的所有功能都能立即在 NGgram 使用。
+NggramPremiumIncluded	Premium 包含的功能
+NggramPremiumIncludedInfo	各項功能在 NGgram 的位置。「目前僅限官方應用程式」：NGgram 還沒有這項功能。
+NggramPremiumLimitActiveStoryCount	顯示中的限時動態
+NggramPremiumLimitBioLength	自我介紹長度
+NggramPremiumLimitCaptionLength	說明文字長度
+NggramPremiumLimitChatFolderChosenChatCount	每個資料夾的對話數
+NggramPremiumLimitChatFolderCount	對話資料夾
+NggramPremiumLimitChatFolderInviteLinkCount	資料夾的邀請連結
+NggramPremiumLimitCreatedPublicChatCount	您擁有的公開連結
+NggramPremiumLimitCustomTextCompositionStyleCount	您的 AI 寫作風格
+NggramPremiumLimitFavoriteStickerCount	最愛的貼圖
+NggramPremiumLimitFree	%1$s（Premium：%2$s）
+NggramPremiumLimitMessageTextLength	訊息長度
+NggramPremiumLimitMonthlyPostedStoryCount	每月限時動態
+NggramPremiumLimitOwnedBotCount	您擁有的機器人
+NggramPremiumLimitPinnedArchivedChatCount	封存中的置頂對話
+NggramPremiumLimitPinnedChatCount	置頂對話
+NggramPremiumLimitPinnedSavedMessagesTopicCount	「儲存的訊息」中的置頂對話
+NggramPremiumLimitSavedAnimationCount	儲存的 GIF
+NggramPremiumLimitShareableChatFolderCount	分享的資料夾
+NggramPremiumLimitSimilarChatCount	顯示的類似頻道
+NggramPremiumLimitStoryCaptionLength	限時動態說明文字長度
+NggramPremiumLimitStorySuggestedReactionAreaCount	限時動態上的表情回應
+NggramPremiumLimitSupergroupCount	可加入的群組和頻道
+NggramPremiumLimitWeeklyPostedStoryCount	每週限時動態
+NggramPremiumLimitYours	%1$s（免費版：%2$s）
+NggramPremiumLimits	您的上限
+NggramPremiumLimitsInfo	Telegram 會自動為 Premium 帳號提高這些上限。
+NggramPremiumMessageContacts	聯絡人和 Premium 使用者
+NggramPremiumMessageEverybody	所有人
+NggramPremiumMessagePaid	付費：%1$s
+NggramPremiumNeeds	需要 Telegram Premium
+NggramPremiumNoAds	無廣告
+NggramPremiumNoAdsInfo	在每部裝置上關閉這個帳號的贊助訊息（NGgram 本來就會在這裡隱藏它們）
+NggramPremiumOfficialOnly	目前僅限官方應用程式
+NggramPremiumPrivacy	隱私
+NggramPremiumProfile	個人檔案
+NggramPremiumReadTime	上次上線與已讀時間
+NggramPremiumReadTimeHidden	您的已讀時間已隱藏
+NggramPremiumReadTimeShown	您的已讀時間會顯示
+NggramPremiumRedeem	兌換禮物碼
+NggramPremiumRedeemCheck	檢查
+NggramPremiumRedeemHint	禮物碼
+NggramPremiumRedeemInfo	先顯示禮物碼的內容，再套用
+NggramPremiumRedeemInvalid	這個禮物碼無效
+NggramPremiumSavedTags	「儲存的訊息」標籤
+NggramPremiumSavedTagsInfo	用表情回應為儲存的訊息加上標籤，再依標籤篩選
+NggramPremiumSummaryActive	使用中：您的 Premium 功能集中在這裡
+NggramPremiumSummaryInactive	Premium 增加了什麼，以及在 NGgram 的哪裡
+NggramPremiumTranslation	翻譯
+NggramPremiumTranslationInfo	邊讀邊翻譯整個對話
+NggramPremiumVoice	語音與影片訊息
+NggramPremiumVoiceInfo	誰可以傳送給您
+NggramPremiumWhoCanMessage	誰可以傳訊息給您
+NggramPreviewAd	超便宜機票，立即訂購
+NggramPreviewAsk	八點吃晚餐？
+NggramPreviewAtEar	貼近耳朵時使用聽筒
+NggramPreviewBefore	七點吃晚餐？
+NggramPreviewBio	多半在湖邊
+NggramPreviewBlocked	人人都有免費代幣！
+NggramPreviewBlockedName	Max
+NggramPreviewCallAsk	要打給 %1$s 嗎？
+NggramPreviewCaption	今天早上從湖邊小屋望出去的景色，起霧之前
+NggramPreviewCapture	內容擷取
+NggramPreviewChannel	城市指南
+NggramPreviewChatShared	分享了對話
+NggramPreviewCommunity	讀書會
+NggramPreviewCommunityChats	一般、聚會和另外 2 個
+NggramPreviewCommunityOne	讀書會：一般
+NggramPreviewCommunityText	下次是星期五嗎？
+NggramPreviewCommunityTwo	讀書會：聚會
+NggramPreviewContacts	聯絡人看到的
+NggramPreviewDeleted	先別告訴 Leo
+NggramPreviewEarpiece	聽筒
+NggramPreviewFetched	NGgram 也會自行檢查
+NggramPreviewFreeByLink	使用這個連結可免費傳訊息
+NggramPreviewGeneralHidden	隱藏了「一般」話題
+NggramPreviewGeneralShown	顯示了「一般」話題
+NggramPreviewGlitchy	有點不對勁
+NggramPreviewGrace	之後有 %1$s可以回應
+NggramPreviewHiddenAd	已隱藏：廣告
+NggramPreviewHiddenBlocked	已隱藏：您封鎖的使用者
+NggramPreviewHiddenPerson	已隱藏：您隱藏的使用者
+NggramPreviewHiddenWord	已隱藏：您過濾的字詞
+NggramPreviewHold	長按
+NggramPreviewInFolder	在資料夾中，有新訊息
+NggramPreviewJoined	加入 Telegram 了
+NggramPreviewKeyboardOff	鍵盤不會學習任何內容
+NggramPreviewKeyboardOn	鍵盤會學習您的用字
+NggramPreviewKeyword	門票
+NggramPreviewKeywordAsk	Leo：有人要星期五的##嗎？
+NggramPreviewKeywordOff	已靜音的對話保持安靜
+NggramPreviewKeywordPost	關於##的大小事
+NggramPreviewLink	湖邊小屋
+NggramPreviewLinkText	房間、小船和早餐
+NggramPreviewLove	愛
+NggramPreviewLyrics	陽光穿過了薄霧
+NggramPreviewMessagePrice	變更了訊息的價格
+NggramPreviewMobile	行動數據
+NggramPreviewMuted	已靜音的對話
+NggramPreviewNewOwner	%1$s 是新的擁有者
+NggramPreviewNextChannel	下一個頻道
+NggramPreviewOnceGone	看一次就消失
+NggramPreviewOnceKept	圖庫中有副本
+NggramPreviewOther	Leo
+NggramPreviewOwnerLeft	擁有者已離開
+NggramPreviewPack	快樂小鴨
+NggramPreviewPassword	Wi-Fi：sunflower22
+NggramPreviewPerson	有人在嗎？？
+NggramPreviewPersonName	Kim
+NggramPreviewPhone	您的手機
+NggramPreviewPlaces	地點
+NggramPreviewPollOptionAdded	新增了投票選項
+NggramPreviewPollOptionDeleted	移除了投票選項
+NggramPreviewPost	夜市這個週末回來了
+NggramPreviewProtected	受保護的對話
+NggramPreviewReadOnSend	回覆後才顯示已讀
+NggramPreviewReceipt	收據，咖啡機
+NggramPreviewReceipts	收據
+NggramPreviewRinging	正在打電話給您
+NggramPreviewRoaming	漫遊
+NggramPreviewScheduled	您的排程訊息已傳送
+NggramPreviewScreenshot	螢幕截圖
+NggramPreviewSecretHidden	新訊息
+NggramPreviewSecretShown	Emma：新的私密訊息
+NggramPreviewSeenHere	上次上線：今天 9:12
+NggramPreviewSharingOff	停用了分享
+NggramPreviewSharingOn	啟用了分享
+NggramPreviewSharingRequested	請求啟用分享
+NggramPreviewSong	湖畔的早晨
+NggramPreviewSpeaker	擴音器
+NggramPreviewStarsRefunded	退還了星星
+NggramPreviewStoryAsk	看限時動態前先詢問
+NggramPreviewStoryHidden	沒有觀看紀錄
+NggramPreviewStorySeen	看過您的限時動態
+NggramPreviewStranger	未知號碼
+NggramPreviewStrangers	陌生人看到的
+NggramPreviewSuggestBirthday	建議了生日
+NggramPreviewSuggestPhoto	建議了大頭貼
+NggramPreviewTap	點一下
+NggramPreviewTasksAdded	在待辦清單中新增了待辦事項
+NggramPreviewTasksDone	更新了待辦清單
+NggramPreviewThey	對方看到的
+NggramPreviewTopicClosed	關閉了話題
+NggramPreviewTopicCreated	建立了話題 %1$s
+NggramPreviewTopicIcon	變更了話題圖示
+NggramPreviewTopicRenamed	將話題重新命名為 %1$s
+NggramPreviewTopicReopened	重新開啟了話題
+NggramPreviewTranslateTo	翻譯成%1$s
+NggramPreviewTyped	太好了
+NggramPreviewUnmuted	未靜音，有新訊息
+NggramPreviewUsersShared	分享了聯絡人
+NggramPreviewWallpaper	變更了對話背景
+NggramPreviewWifi	Wi-Fi
+NggramPreviewWord	最後機會，手機等您來拿
+NggramPreviewWordName	Nora
+NggramPreviewYou	您
+NggramPreviewYouRead	您已讀
+NggramPrivacyAccount	聯絡人與帳號
+NggramPrivacyDevicePreview	受保護的對話和您在這部手機上的個人檔案
+NggramPrivacyInfo	這些設定只適用於這部裝置。
+NggramPrivacyRules	誰可以看到並聯絡您
+NggramPrivacyRulesPreview	您的個人檔案在陌生人與聯絡人眼中的樣子
+NggramPrivacySummary	已讀、輸入、上線狀態、傳送
+NggramProfileColor	個人檔案顏色
+NggramProfileColorInfo	在官方 Telegram 應用程式中，您個人檔案的頂端會顯示這個顏色。
+NggramProfileColorNone	無顏色
+NggramProfileLocalTime	個人檔案中的當地時間
+NggramProfileLocalTimeSub	對方所在地目前的時間（已知或由您設定時）
+NggramProfileMenu	個人檔案選單
+NggramProfileMenuInfo	使用者、群組或頻道頁面的 ⋮ 選單要顯示哪些選項，以及順序。也可以在選單中長按任一選項，直接在那裡調整。您沒有移動過的選項，只有在選單太長時才會收進「更多」。
+NggramProfileMusic	個人檔案音樂
+NggramProfileMusicAddFromPhone	從手機新增
+NggramProfileMusicAddHint	新增歌曲
+NggramProfileMusicAddOption	加到個人檔案
+NggramProfileMusicAddSave	新增
+NggramProfileMusicAddTitle	加到個人檔案
+NggramProfileMusicAdded	已加到您的個人檔案
+NggramProfileMusicArtist	演出者
+NggramProfileMusicDownload	儲存到「音樂」
+NggramProfileMusicDownloading	正在下載歌曲…
+NggramProfileMusicEdit	編輯歌曲
+NggramProfileMusicEmpty	您的個人檔案還沒有歌曲。
+NggramProfileMusicFailed	個人檔案音樂發生問題，請再試一次。
+NggramProfileMusicHowToAdd	從手機新增歌曲，或在任何對話中長按音訊檔案，再點「加到個人檔案」。
+NggramProfileMusicMore	%1$s 的選項
+NggramProfileMusicNone	這個個人檔案沒有歌曲。
+NggramProfileMusicNoneSelf	您的個人檔案還沒有歌曲。在任何對話中長按音訊檔案，再點「加到個人檔案」。
+NggramProfileMusicPlay	播放
+NggramProfileMusicPlayAll	全部播放
+NggramProfileMusicRemove	從個人檔案移除
+NggramProfileMusicSaved	歌曲已更新
+NggramProfileMusicSaving	正在儲存歌曲…
+NggramProfileMusicShuffle	隨機播放
+NggramProfileMusicSong	1 首歌曲
+NggramProfileMusicSongName	歌名
+NggramProfileMusicSongs	%1$d 首歌曲
+NggramProfileMusicUnreadable	無法讀取這個音訊檔案。
+NggramProfileMusicUploading	正在將歌曲加到您的個人檔案…
+NggramProfileTab	預設的個人檔案分頁
+NggramProfileTabFiles	檔案
+NggramProfileTabFirst	第一個分頁
+NggramProfileTabGifs	GIF
+NggramProfileTabInfo	開啟個人檔案的共享媒體時顯示的分頁。如果個人檔案沒有這個分頁，就會開啟第一個分頁。
+NggramProfileTabLinks	連結
+NggramProfileTabMedia	媒體
+NggramProfileTabMusic	音樂
+NggramProfileTabVoice	語音訊息
+NggramProgressCreateGroup	正在建立群組…
+NggramProxyAutoInfo	訂閱最多每 6 小時更新一次：會加入新的代理伺服器，並移除列表中不再提供的項目（目前連線的除外）。
+NggramProxyAutoSort	自動依延遲排序
+NggramProxyCheck	檢查是否可用
+NggramProxyCheckFailed	沒有回應。點一下再試一次
+NggramProxyCheckWorks	可用，%1$d 毫秒
+NggramProxyFastest	連線到最快的代理伺服器
+NggramProxyFastestChecking	正在檢查所有代理伺服器…
+NggramProxyFastestDone	已連線到 %1$s（%2$d 毫秒）
+NggramProxyFastestNone	沒有代理伺服器回應
+NggramProxyOffMobile	使用行動數據時
+NggramProxyOffVpn	使用 VPN 時
+NggramProxyOffWifi	使用 Wi-Fi 時
+NggramProxyRules	關閉代理伺服器
+NggramProxyRulesInfo	規則不再適用時，代理伺服器會重新開啟。
+NggramProxyRulesNoProxy	還沒有設定代理伺服器。在上方新增後，這些規則才會套用。
+NggramProxySub	訂閱連結
+NggramProxySubAdd	新增訂閱連結
+NggramProxySubAuto	自動更新訂閱
+NggramProxySubBadLink	請輸入以 https:// 開頭的連結
+NggramProxySubDone	已新增 %1$d 個代理伺服器，%2$d 個已在列表中（%3$s）
+NggramProxySubFailed	無法載入 %1$s
+NggramProxySubHint	https://…
+NggramProxySubImport	匯入
+NggramProxySubInfo	訂閱連結可以一次加入列表中的所有代理伺服器。「更新訂閱」會重新取得列表並加入新的代理伺服器。
+NggramProxySubLoading	正在載入代理伺服器…
+NggramProxySubNone	在 %1$s 中找不到代理伺服器
+NggramProxySubRemove	移除 %1$s
+NggramProxySubRemoved	訂閱已移除。其中的代理伺服器仍會留在列表中。
+NggramProxySubUpdate	更新訂閱
+NggramPullLoading	正在尋找未讀…
+NggramPullNextChannel	向上滑動前往下一個未讀頻道
+NggramPullNextTopic	向上滑動前往下一個未讀話題
+NggramPullNoChannels	沒有未讀頻道
+NggramPullNoTopics	沒有未讀話題
+NggramPullRelease	放開即可前往下一個未讀頻道
+NggramPullReleaseTopic	放開即可前往下一個未讀話題
+NggramPullToNext	上拉前往下一個頻道
+NggramPullToNextSub	在頻道底部
+NggramPureBlack	純黑
+NggramPushNoToken	還沒有推播權杖
+NggramPushRegisterAgain	重新註冊
+NggramPushRegistered	已註冊。請傳送一則測試訊息給自己
+NggramPushRegistering	正在向 Telegram 註冊…
+NggramQrCode	QR 碼
+NggramQrPicture	選擇圖片
+NggramQrPictureLogin	請用相機掃描這個 QR 碼
+NggramQrPictureLoginInfo	這張圖片是登入用的 QR 碼，會讓其他裝置登入您的帳號，因此 NGgram 只接受以相機掃描。如果是別人傳給您的，對方可能正試圖登入您的帳號。
+NggramQrPictureNone	在這張圖片中找不到 QR 碼
+NggramQrPictureOther	這個 QR 碼不是 Telegram 連結
+NggramQuickDataSaver	數據節省模式
+NggramQuickFolderTabs	資料夾分頁
+NggramQuickFrost	毛玻璃效果
+NggramQuickGhost	幽靈模式
+NggramQuickHelp	可以輸入什麼
+NggramQuickHelpBases	整數：decimal、hex、binary、octal。也可以從 0xff、0b1010 和 0o17 換算
+NggramQuickHelpCodes	三個字母的代碼：USD、EUR、GBP、SAR、AED、PKR、INR 以及另外約 150 種
+NggramQuickHelpCurrency	貨幣
+NggramQuickHelpCurrencyInfo	不需要 =。取得匯率需要網路，每天最多一次。您輸入的金額絕不會離開手機。
+NggramQuickHelpData	資料量：bits、bytes、KB、MB、GB、TB、PB、KiB、MiB、GiB、TiB、kbit、Mbit、Gbit
+NggramQuickHelpDuration	時間：ms、seconds、minutes、hours、days、weeks、months、years
+NggramQuickHelpFunctions	%1$s\n還有 cbrt、abs、round、floor、ceil、ln、log、log2、exp、sin、cos、tan、asin、acos、atan、pi 和 e
+NggramQuickHelpInfo	在輸入框中輸入以下任何內容，答案就會顯示在上方：點答案可放進訊息，點 × 可隱藏。
+NggramQuickHelpLength	長度：mm、cm、m、km、inches、feet、yards、miles、nautical miles
+NggramQuickHelpNames	名稱：dollar、euro、pound、riyal、dirham、rupee、lira、yen、yuan 等等
+NggramQuickHelpSigns	符號：$ € £ ¥ ₹ ₺ ₽ ₩ ₴ ₱ ฿ ₫ ₪ ₦
+NggramQuickHelpSpeed	速度：km/h、mph、m/s、ft/s、knots
+NggramQuickHelpSub	所有支援的算式、換算、貨幣和時間，並附範例
+NggramQuickHelpSums	算式
+NggramQuickHelpSumsInfo	一定要有 =，放在算式前後皆可。角度以度為單位。
+NggramQuickHelpTemperature	溫度：Celsius、Fahrenheit、kelvin
+NggramQuickHelpTime	世界各地時間
+NggramQuickHelpTimeInfo	大城市、許多國家，以及 EST 之類的縮寫。
+NggramQuickHelpUnits	單位
+NggramQuickHelpUnitsInfo	不需要 =。「in」和「to」都可以用，簡寫和全名也都可以。杯、品脫和加侖採用美制。
+NggramQuickHelpVolume	容量：ml、cl、dl、litres、m³、teaspoons、tablespoons、fl oz、cups、pints、quarts、gallons
+NggramQuickHelpWeight	重量：mg、g、kg、tonnes、ounces、pounds、stone
+NggramQuickMarkRead	標為已讀
+NggramQuickMarkUnread	標為未讀
+NggramQuickOpen	開啟它的頁面
+NggramQuickReplies	快速回覆
+NggramQuickRepliesEmpty	還沒有快速回覆
+NggramQuickRepliesFull	最多可以有 %1$d 個快速回覆。
+NggramQuickRepliesInfo	將訊息存成捷徑，點一下就能傳送：在與他人的對話中輸入 /，再選擇捷徑。
+NggramQuickRepliesYours	您的快速回覆
+NggramQuickReplyAdd	新增訊息
+NggramQuickReplyAddConfirm	新增
+NggramQuickReplyAddInfo	會依照這個順序傳送
+NggramQuickReplyDelete	刪除快速回覆
+NggramQuickReplyDeleteInfo	/%1$s 和其中的訊息都會刪除。
+NggramQuickReplyEdit	編輯訊息
+NggramQuickReplyFailed	操作失敗，請稍後再試。
+NggramQuickReplyFull	一個快速回覆最多可以有 %1$d 則訊息。
+NggramQuickReplyMessageHint	訊息
+NggramQuickReplyMessageNumber	第 %1$d 則訊息，共 %2$d 則
+NggramQuickReplyMessageOptions	訊息選項
+NggramQuickReplyMessages	訊息
+NggramQuickReplyMore	%1$s，還有 %2$d 則
+NggramQuickReplyNameConfirm	下一步
+NggramQuickReplyNameHint	捷徑名稱，例如 hello
+NggramQuickReplyNameInvalid	最多 32 個字母、數字或底線（_），不可包含空格。
+NggramQuickReplyNameTaken	您已經有 /%1$s 了。
+NggramQuickReplyNew	新增快速回覆
+NggramQuickReplyNewInfo	先輸入捷徑名稱，再新增訊息
+NggramQuickReplyNoMessages	還沒有訊息。新增第一則訊息後，快速回覆就會一併儲存。
+NggramQuickReplyNotSaved	未儲存
+NggramQuickReplyOther	訊息
+NggramQuickReplyRename	重新命名
+NggramQuickReplySendFailed	無法傳送快速回覆。
+NggramQuickReplyUse	在與他人的對話中輸入 /%1$s，再點一下即可傳送這些訊息。
+NggramQuickResults	輸入時顯示快速結果
+NggramQuickResultsHide	隱藏結果
+NggramQuickResultsInfo	在輸入框上方顯示算式（=12*7）、單位換算（5 km in miles）、貨幣（100 usd in eur）和時間（time in Tokyo）的答案。點答案即可使用。貨幣換算需要網路；匯率來自 exchangerate-api.com
+NggramQuickResultsUse	使用這個結果
+NggramQuote	引用
+NggramQuoteChanged	訊息已編輯，不再包含這段文字
+NggramQuoteDropped	訊息已編輯，不再包含引用的文字，因此回覆中沒有引言
+NggramQuoteReply	引用並回覆
+NggramQuoteSelectHint	選取要引用的部分
+NggramQuoteTooLong	引言最多 %1$d 個字元，因此已截去結尾
+NggramR5CallsCanceledCall	已取消的通話
+NggramR5CallsDeclinedCall	已拒接的來電
+NggramR5CallsIncomingCall	來電
+NggramR5CallsMiniAppsUnsupported	尚未支援迷你應用程式
+NggramR5CallsMissedCall	未接來電
+NggramR5CallsOutgoingCall	撥出的通話
+NggramR5CallsRateTitle	為這次通話評分
+NggramR5CallsRepeatNotifications	重複通知
+NggramR5CallsSelfDestructTimer	自動銷毀計時器
+NggramR5CallsShowYear	顯示年份
+NggramR5CallsStar	%1$d 顆星，共 5 顆
+NggramR5ChatEmptyRemindersText	長按傳送按鈕即可設定提醒。
+NggramR5ChatEmptyRemindersTitle	沒有提醒
+NggramR5ChatEmptyScheduledText	長按傳送按鈕即可排程訊息。
+NggramR5ChatEmptyScheduledTitle	沒有排程訊息
+NggramR5ChatEmptySearchTitle	找不到訊息
+NggramR5ChatEmptySecretTitle	私密對話
+NggramR5ChatEmptyText	傳送訊息，開始聊天吧。
+NggramR5ChatEmptyTitle	這裡還沒有訊息
+NggramR5ChatGo	前往
+NggramR5ChatNightFrom	夜間主題開始
+NggramR5ChatNightTo	夜間主題結束
+NggramR5ChatPreviewAbove	顯示在文字上方
+NggramR5ChatPreviewBelow	顯示在文字下方
+NggramR5ChatPreviewChooseLink	選擇連結
+NggramR5ChatPreviewLarger	放大媒體
+NggramR5ChatPreviewRemove	移除預覽
+NggramR5ChatPreviewSmaller	縮小媒體
+NggramR5ChatSayHi	打個招呼
+NggramR5ChatScheduledMessages	排程訊息
+NggramR5ChatSelectTime	選擇時間
+NggramR5ChatTabVideoMessages	影片訊息
+NggramR5ChatTimeDial	在時鐘上選擇
+NggramR5ChatTimeTypeIn	輸入時間
+NggramR5ChatTimeWheels	捲動選擇時間
+NggramR5ComposerAddToFavorites	加入最愛
+NggramR5ComposerDeleteRecording	刪除錄音
+NggramR5ComposerPasteEmoji	貼上表情符號
+NggramR5ComposerRemoveFromFavorites	從最愛中移除
+NggramR5ComposerRemoveRecent	從最近使用中移除
+NggramR5ComposerShareEmoji	分享表情符號
+NggramR5ComposerSwitchCamera	切換相機
+NggramR5ComposerViewOnce	限看一次
+NggramR5ComposerViewPack	查看貼圖包
+NggramR5ListsArchivedChats	封存的對話
+NggramR5ListsChangeNumber	變更號碼
+NggramR5ListsConnectedWebsites	已連結的網站
+NggramR5ListsCustomDays	自訂：%1$s
+NggramR5ListsDisconnectAll	中斷所有網站的連結
+NggramR5ListsEditFolder	編輯資料夾
+NggramR5ListsInviteContacts	邀請聯絡人
+NggramR5ListsLoggedIn	以 Telegram 登入
+NggramR5ListsNoOtherSessions	沒有其他使用中的工作階段
+NggramR5ListsNumberOfDays	天數
+NggramR5ListsUnconfirmed	未確認
+NggramR5MediaShutter	快門
+NggramR5PeopleAdded	已新增
+NggramR5PeopleChatsAndContacts	對話與聯絡人
+NggramR5PeopleGlobalSearch	全域搜尋
+NggramR5PeopleJoinChannel	加入頻道
+NggramR5PeopleJoinGroup	加入群組
+NggramR5PeopleNoCalls	最近沒有通話
+NggramR5PeopleNoCallsHint	您撥出和接到的通話會顯示在這裡。
+NggramR5PeopleNoContacts	沒有聯絡人
+NggramR5PeopleNoContactsHint	使用 Telegram 的聯絡人會顯示在這裡。
+NggramR5PeopleNothingFoundHint	請試試其他名稱、使用者名稱或字詞。
+NggramR5PeopleStartCall	撥打電話
+NggramR5SecurityBackspace	刪除
+NggramR5SecurityBiometrics	以生物辨識解鎖
+NggramR5SecurityCancelAccountReset	取消重設帳號
+NggramR5SecurityChangePassword	變更密碼
+NggramR5SecurityChangeRecoveryEmail	變更備援電子郵件
+NggramR5SecurityConfirmationCode	確認碼
+NggramR5SecurityEnterPasscode	輸入鎖定密碼
+NggramR5SecurityEnterPassword	輸入密碼
+NggramR5SecurityHidePassword	隱藏密碼
+NggramR5SecurityInvalidGesture	手勢無效
+NggramR5SecurityInvalidPassword	密碼無效
+NggramR5SecurityInvalidPattern	圖形無效
+NggramR5SecurityLoginEmail	登入用電子郵件
+NggramR5SecurityPasswordRecovery	找回密碼
+NggramR5SecuritySetPasscode	設定鎖定密碼
+NggramR5SecurityShowPassword	顯示密碼
+NggramR5SecurityTransferOwnership	轉移擁有權
+NggramR5SecurityTurnOffExpressive	關閉 Expressive 設計
+NggramR5SecurityTwoStepVerification	兩步驟驗證
+NggramR5SecurityUnlock	解鎖
+NggramR5SecurityUseIconPack	要使用 %1$s 嗎？
+NggramR5SecurityYourEmail	您的電子郵件
+NggramR5SecurityYourPassword	您的密碼
+NggramR5SheetsChatIdLabel	對話 ID
+NggramR5SheetsCopied	已複製
+NggramR5SheetsCopyValue	複製
+NggramR5SheetsCurrent	目前
+NggramR5SheetsEditHistory	編輯紀錄
+NggramR5SheetsIdLabel	ID
+NggramR5SheetsLater	稍後
+NggramR5SheetsLinkLabel	連結
+NggramR5SheetsLocationTitle	允許存取位置
+NggramR5SheetsOpenInBrowser	在瀏覽器中開啟
+NggramR5SheetsPrivacyPolicy	隱私權政策
+NggramR5SheetsUndo	復原
+NggramR5SheetsUnsavedTitle	要捨棄未儲存的變更嗎？
+NggramR5SheetsUpdateAvailable	有可用的更新
+NggramR5SheetsUpdateVersion	NGgram %1$s · %2$s
+NggramR6B1AirplaneMode	飛航模式已開啟
+NggramR6B1AllowCamera	允許存取相機
+NggramR6B1AllowContacts	允許存取聯絡人
+NggramR6B1AllowLocation	允許存取位置
+NggramR6B1AllowLocationAlways	一律允許存取位置
+NggramR6B1AllowMicrophone	允許存取麥克風
+NggramR6B1AllowStorage	允許存取您的檔案
+NggramR6B1Back	返回
+NggramR6B1BirthdayDay	日
+NggramR6B1BirthdayDayRange	請輸入 1 到 %1$d 之間的日期
+NggramR6B1BirthdayFuture	這個日期還沒到
+NggramR6B1BirthdayMonth	月
+NggramR6B1BirthdayNotLeap	%1$d 年不是閏年
+NggramR6B1BirthdayYear	年
+NggramR6B1BirthdayYearRange	請輸入 %1$d 到 %2$d 之間的年份
+NggramR6B1CallFailed	無法開始通話
+NggramR6B1ChooseLanguage	選擇語言
+NggramR6B1GetMaps	取得 Google 地圖
+NggramR6B1InputInvalid	這個值無效
+NggramR6B1Next	下一步
+NggramR6B1NoMicrophone	找不到麥克風
+NggramR6B1Offline	您已離線
+NggramR6B1OpenInBrowser	在瀏覽器中開啟
+NggramR6B1OpenSettings	開啟設定
+NggramR6B1Optional	選填
+NggramR6B1Original	原文
+NggramR6B1PastTime	請選擇未來的時間
+NggramR6B1SelectTime	選擇時間
+NggramR6B1SyncContacts	同步聯絡人
+NggramR6B1Translated	譯文
+NggramR6B1TranslationService	翻譯服務
+NggramR6B1TryAgain	再試一次
+NggramR6B1VoiceChatsUnsupported	尚未支援語音聊天
+NggramR6B2CallEncrypted	端對端加密
+NggramR6B2CallMinimize	返回對話列表
+NggramR6B2LockApp	鎖定應用程式
+NggramR6B2LockChange	變更
+NggramR6B2LockInstant	已開啟立即自動鎖定
+NggramR6B2QrClose	關閉
+NggramR6B2QrTitle	掃描 QR 碼
+NggramR6B2TopicColor	話題顏色
+NggramR6B2TopicsDone	完成
+NggramR6B2UpdateDownloaded	NGgram 更新已下載
+NggramR6B2UpdateReadyVersion	NGgram %1$s 可以安裝了
+NggramR6B3BotButtonText	按鈕文字
+NggramR6B3BotCallback	回呼資料
+NggramR6B3BotCallbackBase64	回呼資料（Base64）
+NggramR6B3BotCopyText	要複製的文字
+NggramR6B3BotInlineQuery	內嵌查詢
+NggramR6B3BotUserId	使用者 ID
+NggramR6B3Dismiss	關閉
+NggramR6B3DownloadAgain	重新下載
+NggramR6B3DragHandle	拖曳控點
+NggramR6B3FolderHidden	已隱藏
+NggramR6B3LearnMore	瞭解詳情
+NggramR6B3NewFolder	新增資料夾
+NggramR6B3Retry	重試
+NggramR6B3UpdateBadFile	更新未通過 SHA-256 檢查，已刪除
+NggramR6B4Next	下一首
+NggramR6B4Pause	暫停
+NggramR6B4Play	播放
+NggramR6B4PlaysOnce	播放一次
+NggramR6B4Previous	上一首
+NggramR6B4RemoveFromSelection	從選取項目中移除
+NggramR6B4Repeat	重複播放
+NggramR6B4Retry	重試
+NggramR6B4Shuffle	隨機播放
+NggramR6B4WebErrorText	請檢查您的連線並再試一次。
+NggramR6B4WebErrorTitle	無法開啟這個頁面
+NggramR6B5BookmarkRemoved	已移除書籤
+NggramR6B5Clear	清除
+NggramR6B5Downloading	正在下載
+NggramR6B5HistoryClearTitle	要清除這個對話的紀錄嗎？
+NggramR6B5HistoryCleared	紀錄已清除
+NggramR6B5HistoryCurrent	目前
+NggramR6B5HistoryDeleted	已刪除
+NggramR6B5HistoryEdited	已編輯 %1$d 次
+NggramR6B5HistoryNoText	沒有文字
+NggramR6B5IconPackRestart	NGgram 現在會重新啟動以使用這些圖示。圖示包中沒有的圖示會維持經典外觀。
+NggramR6B5Packs	圖示包
+NggramR6B5SignupHint	這是其他人在對話中看到的您。
+NggramR6B5ThemesOff	關閉 Expressive 設計後，這些主題才會套用。
+NggramR6B5WallpaperColors	桌布色彩
+NggramR6B5WallpaperColorsInfo	使用 Expressive 設計時套用中
+NggramR6B6AddFolder	新增資料夾
+NggramR6B6ChangePhoto	變更相片
+NggramR6B6ChannelType	頻道類型
+NggramR6B6Close	關閉
+NggramR6B6DeleteChannel	刪除頻道
+NggramR6B6DeleteGroup	刪除群組
+NggramR6B6DontJoin	不加入
+NggramR6B6FolderIcon	資料夾圖示
+NggramR6B6FolderLinkAddInfo	新增這個資料夾並選擇要加入的對話
+NggramR6B6FolderLinkDeleteInfo	選擇要一併離開的對話
+NggramR6B6FolderLinkJoinInfo	選擇要加入的對話
+NggramR6B6FolderLinkNewChatsInfo	這個資料夾有新增的對話
+NggramR6B6FolderName	資料夾名稱
+NggramR6B6JoinChats	加入對話
+NggramR6B6PingMs	%1$s 毫秒
+NggramR6B6ProxyAvailable	可用
+NggramR6B6ScAbortPassword	中止兩步驟驗證設定
+NggramR6B6ScAddContact	新增聯絡人
+NggramR6B6ScAdditionalInviteLinks	其他連結
+NggramR6B6ScAggressiveAntiSpam	積極防制垃圾訊息
+NggramR6B6ScAllowBotsAndMiniApps	允許機器人和迷你應用程式
+NggramR6B6ScAllowNotifications	顯示通知內容
+NggramR6B6ScAnimatedEmoji	動態表情符號
+NggramR6B6ScAnimatedStickers	動態貼圖
+NggramR6B6ScAppLogs	應用程式記錄
+NggramR6B6ScApproveNewMembers	核准新成員
+NggramR6B6ScArchiveAsFolder	將封存顯示為資料夾
+NggramR6B6ScArchiveNonContacts	封存並靜音
+NggramR6B6ScArchiveSettings	封存設定
+NggramR6B6ScAskAQuestion	提出問題
+NggramR6B6ScAutoLock	自動鎖定
+NggramR6B6ScAutoNightMode	自動夜間模式
+NggramR6B6ScAutoNightSystem	系統預設
+NggramR6B6ScAvatarsInReactions	表情回應中的大頭貼
+NggramR6B6ScBadgeCounter	未讀數字
+NggramR6B6ScBadgeCounterArchive	包含封存的對話
+NggramR6B6ScBadgeCounterMessages	計算未讀訊息數
+NggramR6B6ScBadgeCounterMuted	包含已靜音的對話
+NggramR6B6ScBatmanTransitions	投票使用蝙蝠俠轉場
+NggramR6B6ScBigEmoji	大型表情符號
+NggramR6B6ScBigReactions	大型表情回應
+NggramR6B6ScBlockedSenders	已封鎖的對話
+NggramR6B6ScCamera	應用程式內相機
+NggramR6B6ScCameraGrid	格線
+NggramR6B6ScCameraKeepMedia	保留已捨棄的媒體
+NggramR6B6ScCameraRatio	長寬比
+NggramR6B6ScCameraRatioFull	全螢幕
+NggramR6B6ScCameraSettings	相機設定
+NggramR6B6ScCameraType	相機類型
+NggramR6B6ScCameraVolume	按音量鍵時
+NggramR6B6ScCategoryMain	所有對話
+NggramR6B6ScChangePasscode	變更鎖定密碼
+NggramR6B6ScChangePassword	變更密碼
+NggramR6B6ScChangeRecoveryEmail	變更備援電子郵件
+NggramR6B6ScChannelLink	頻道連結
+NggramR6B6ScChannelName	頻道名稱
+NggramR6B6ScChannelPrivate	私人頻道
+NggramR6B6ScChannelPublic	公開頻道
+NggramR6B6ScChannelShowAuthors	顯示作者的個人檔案
+NggramR6B6ScChannelSignMessages	訊息署名
+NggramR6B6ScChargeForMessages	訊息收費
+NggramR6B6ScChatFolders	對話資料夾
+NggramR6B6ScChatHistory	新成員可見的歷史紀錄
+NggramR6B6ScChatListStyle	對話列表樣式
+NggramR6B6ScChatMode	對話外觀
+NggramR6B6ScChatPermissions	對話權限
+NggramR6B6ScChatStyleBubbles	對話中的氣泡
+NggramR6B6ScChatStyleBubblesChannel	頻道中的氣泡
+NggramR6B6ScColorTheme	色彩主題
+NggramR6B6ScConvertToBroadcastGroup	轉換為廣播群組
+NggramR6B6ScCopyReportData	複製報告詳細資訊
+NggramR6B6ScCopyVersion	複製版本資訊
+NggramR6B6ScCreateANewLink	建立新連結
+NggramR6B6ScCreateAnInviteLink	建立邀請連結
+NggramR6B6ScCreateLink	建立連結
+NggramR6B6ScCreateNewFolder	建立新資料夾
+NggramR6B6ScCustomVibrations	自訂震動
+NggramR6B6ScDataSaver	數據節省模式
+NggramR6B6ScDataSettings	資料與儲存空間
+NggramR6B6ScDebugLogFiles	記錄檔
+NggramR6B6ScDebugLogSize	記錄檔大小上限
+NggramR6B6ScDebugLogTags	記錄標籤
+NggramR6B6ScDebugLogcat	使用 logcat
+NggramR6B6ScDebugVerbosity	詳細程度
+NggramR6B6ScDeleteAllRevokedLinks	刪除所有已撤銷的連結
+NggramR6B6ScDeleteFolder	刪除資料夾
+NggramR6B6ScDisablePassword	停用密碼
+NggramR6B6ScDoubleShort	短震兩下
+NggramR6B6ScDynamicEmojiPackOrder	動態調整表情符號包順序
+NggramR6B6ScDynamicStickerPackOrder	動態調整貼圖包順序
+NggramR6B6ScEditBot	編輯機器人
+NggramR6B6ScEditBotUsername	公開連結
+NggramR6B6ScEditGroup	編輯群組
+NggramR6B6ScEditPrivacyGlobal	開啟一般隱私設定
+NggramR6B6ScEditPrivacyReadDate	查看我的已讀日期
+NggramR6B6ScEmoji	表情符號樣式
+NggramR6B6ScEmojiPacks	表情符號包
+NggramR6B6ScEmojiSets	表情符號樣式
+NggramR6B6ScEncryptionKey	加密金鑰
+NggramR6B6ScEraseDatabase	清除所有資料
+NggramR6B6ScEventLog	近期操作
+NggramR6B6ScEventNewContact2	新聯絡人通知
+NggramR6B6ScEventScheduledMessage	已傳送的排程訊息
+NggramR6B6ScExcludeChats	排除對話
+NggramR6B6ScExperimentNoEdgeToEdge	停用無邊框顯示
+NggramR6B6ScExperimentPeerIds	在個人檔案中顯示 ID
+NggramR6B6ScFolderActionChats	新增對話
+NggramR6B6ScFolderExcludedChats	排除的對話
+NggramR6B6ScFolderIncludedChats	包含的對話
+NggramR6B6ScFolderLink	資料夾連結
+NggramR6B6ScGiftFromUnknown	未知的傳送者
+NggramR6B6ScGiftLinkActivated	已啟用的禮物連結
+NggramR6B6ScGiftLinkRedeem	使用禮物連結
+NggramR6B6ScGroupInfo	群組資訊
+NggramR6B6ScGroupLink	群組連結
+NggramR6B6ScGroupPrivate	私人群組
+NggramR6B6ScGroupPublic	公開群組
+NggramR6B6ScHideMembers	隱藏成員
+NggramR6B6ScHideReadTime	隱藏已讀時間
+NggramR6B6ScHideSecret	在鎖定畫面隱藏
+NggramR6B6ScHoldToPreview	對話預覽
+NggramR6B6ScIcons	圖示組
+NggramR6B6ScInChannels	在頻道中
+NggramR6B6ScInChatSound	對話內音效
+NggramR6B6ScInGroups	在群組中
+NggramR6B6ScInPrivateChats	在私人對話中
+NggramR6B6ScIncludeChats	包含對話
+NggramR6B6ScIncludeDismissed	包含已關閉的訊息
+NggramR6B6ScIncognitoKeyboard	無痕鍵盤
+NggramR6B6ScInstallGooglePlayServices	取得 Google Play 服務
+NggramR6B6ScInviteLink	邀請連結
+NggramR6B6ScInviteLinkCopy	複製連結
+NggramR6B6ScInviteLinkDelete	刪除連結
+NggramR6B6ScInviteLinkManage	管理邀請連結
+NggramR6B6ScInviteLinkRequests	加入請求
+NggramR6B6ScInviteLinks	邀請連結
+NggramR6B6ScJunkFiles	未使用的檔案
+NggramR6B6ScKeepMedia	保留媒體
+NggramR6B6ScLastSeenTitle	誰可以看到您的上次上線時間？
+NggramR6B6ScLaunchApp	啟動應用程式
+NggramR6B6ScLaunchAppCheckUpdate	檢查更新
+NggramR6B6ScLinkedChannel	連結的頻道
+NggramR6B6ScLinkedGroup	連結的群組
+NggramR6B6ScLocalDatabase	本機資料庫
+NggramR6B6ScLocalFolder	本機資料夾
+NggramR6B6ScLocalizationEditConfirmSave	儲存變更
+NggramR6B6ScLoginEmail	登入用電子郵件
+NggramR6B6ScLoopAnimatedStickers	循環播放動態貼圖
+NggramR6B6ScManageChannel	管理頻道
+NggramR6B6ScManageGroup	管理群組
+NggramR6B6ScMapPreviewProvider	地圖預覽提供者
+NggramR6B6ScMapPreviewProviderNone	不預覽
+NggramR6B6ScMediaAndFiles	媒體與檔案
+NggramR6B6ScMentions	提及與回覆
+NggramR6B6ScMessageContentPreview	圖片預覽
+NggramR6B6ScMessagePreview	訊息預覽
+NggramR6B6ScMobileUsage	行動數據用量
+NggramR6B6ScMuteNonContacts	將非聯絡人靜音
+NggramR6B6ScMyContacts	我的聯絡人
+NggramR6B6ScNetworkUsage	網路用量
+NggramR6B6ScNeverAllow	永不允許
+NggramR6B6ScNeverShareWith	永不分享給
+NggramR6B6ScNewChannel	新增頻道
+NggramR6B6ScNewFolder	新增資料夾
+NggramR6B6ScNewGroup	新增群組
+NggramR6B6ScNoFiles	沒有檔案
+NggramR6B6ScNoMusic	沒有音樂
+NggramR6B6ScNoPhotos	沒有相片
+NggramR6B6ScNoVideoMessages	沒有影片訊息
+NggramR6B6ScNoVideos	沒有影片
+NggramR6B6ScNoVoiceMessages	沒有語音訊息
+NggramR6B6ScNotificationImportance	通知樣式
+NggramR6B6ScOnMobileNetwork	使用行動網路時
+NggramR6B6ScOnRoaming	漫遊時
+NggramR6B6ScOtherChats	其他對話
+NggramR6B6ScPasscodeBiometrics	以生物辨識解鎖
+NggramR6B6ScPasscodeFingerprint	以指紋解鎖
+NggramR6B6ScPasscodeInvisibility	隱藏輸入的鎖定密碼
+NggramR6B6ScPasscodeLock	密碼鎖定
+NggramR6B6ScPasscodeRequireForCalls	接聽來電時需要密碼
+NggramR6B6ScPasskeyAdd	新增密碼金鑰
+NggramR6B6ScPasskeyCreate	建立密碼金鑰
+NggramR6B6ScPinnedMessages	置頂訊息
+NggramR6B6ScPollSettingAdding	允許新增選項
+NggramR6B6ScPollSettingCountries	依國家限制
+NggramR6B6ScPollSettingDuration	限制時間
+NggramR6B6ScPollSettingHideResults	隱藏結果
+NggramR6B6ScPollSettingMembers	僅限訂閱者
+NggramR6B6ScPollSettingMultiple	複選
+NggramR6B6ScPollSettingQuiz	測驗模式
+NggramR6B6ScPollSettingRevoting	允許重新投票
+NggramR6B6ScPollSettingShowVoters	顯示投票者
+NggramR6B6ScPollSettingShuffle	隨機排列選項
+NggramR6B6ScPrimaryInviteLink	主要連結
+NggramR6B6ScPrimaryInviteLinkMenu	主要邀請連結
+NggramR6B6ScPrioritize	個人通知
+NggramR6B6ScPrivacy	隱私設定
+NggramR6B6ScPrivacyDeleteCloudDrafts	刪除所有雲端草稿
+NggramR6B6ScPrivacyMessagePreview	新對話
+NggramR6B6ScPrivacyPaymentsClear	清除付款與運送資訊
+NggramR6B6ScPrivacyPolicy	隱私權政策
+NggramR6B6ScPrivacySettings	隱私與安全性
+NggramR6B6ScPrivateChats	私人對話
+NggramR6B6ScProxyNone	不使用代理伺服器
+NggramR6B6ScPublicPhoto	公開相片
+NggramR6B6ScPushServices	推播服務
+NggramR6B6ScQuickReaction	快速表情回應
+NggramR6B6ScQuickReactionEnable	啟用快速表情回應
+NggramR6B6ScRecommendedFolders	推薦的資料夾
+NggramR6B6ScReduceMotion	減少動態效果
+NggramR6B6ScReminderActionLearnMore	瞭解詳情
+NggramR6B6ScReminderActionVerifyPassword	驗證密碼
+NggramR6B6ScReminderCheckTfaPasswordHide	隱藏建議
+NggramR6B6ScRemoveFolder	移除資料夾
+NggramR6B6ScRemoveMessageFee	移除費用
+NggramR6B6ScRepeatNotifications	重複通知
+NggramR6B6ScResetNotifications	重設所有通知
+NggramR6B6ScRestrictBotsAndMiniApps	限制機器人和迷你應用程式
+NggramR6B6ScRestrictSaving	限制儲存內容
+NggramR6B6ScRevokeLink	撤銷連結
+NggramR6B6ScRevokedInviteLinks	已撤銷的連結
+NggramR6B6ScRightSwipeEdgeAnimation	配合預測性手勢
+NggramR6B6ScRoamingUsage	漫遊數據用量
+NggramR6B6ScRtlLayout	由右至左的版面
+NggramR6B6ScSaveOutgoingPhotos	將編輯過的相片儲存到圖庫
+NggramR6B6ScScreenCapture	允許擷取螢幕畫面
+NggramR6B6ScSecretChats	私密對話
+NggramR6B6ScSecretWebPage	連結預覽
+NggramR6B6ScSelectChats	選擇對話
+NggramR6B6ScSessionSnapshots	工作階段快照
+NggramR6B6ScSessionsTitle	使用中的工作階段
+NggramR6B6ScSetRecoveryEmail	設定備援電子郵件
+NggramR6B6ScSetUpUsername	設定使用者名稱
+NggramR6B6ScSettingsAndThemes	設定與主題
+NggramR6B6ScShareFolder	分享資料夾
+NggramR6B6ScShareLink	分享連結
+NggramR6B6ScShareNotificationError	分享錯誤報告
+NggramR6B6ScShowOtherChats	顯示其他對話
+NggramR6B6ScShowSecret	在鎖定畫面顯示私密對話
+NggramR6B6ScSignOutAltChangeNumber	變更電話號碼
+NggramR6B6ScSignOutAltClearCache	清除快取
+NggramR6B6ScSignOutAltHelp	聯絡客服
+NggramR6B6ScSignOutAltPasscode	設定鎖定密碼
+NggramR6B6ScSizeUnit	大小單位
+NggramR6B6ScSlowMode	慢速模式
+NggramR6B6ScStatsMessagePublishDate	發布日期
+NggramR6B6ScStatsMessageSharesPrivate	私人分享次數
+NggramR6B6ScStatsMessageSharesPublic	公開分享次數
+NggramR6B6ScStatsMessageSignature	作者署名
+NggramR6B6ScStatsMessageViewCount	觀看次數
+NggramR6B6ScStatsNotifications	已啟用通知
+NggramR6B6ScStatsShares	每則貼文的分享次數
+NggramR6B6ScStatsViews	每則貼文的觀看次數
+NggramR6B6ScStickerPacks	貼圖包
+NggramR6B6ScStickersAndEmoji	貼圖與表情符號
+NggramR6B6ScStorageUsage	儲存空間用量
+NggramR6B6ScSuggestAnimatedEmoji	建議動態表情符號
+NggramR6B6ScSuggestContacts	建議常用聯絡人
+NggramR6B6ScSuggestContactsDone	刪除並停用
+NggramR6B6ScSyncContacts	同步聯絡人
+NggramR6B6ScSyncContactsDelete	刪除已同步的聯絡人
+NggramR6B6ScSystemNotificationSettings	系統通知設定
+NggramR6B6ScTdlibLogs	TDLib 記錄
+NggramR6B6ScTestMode	測試工具
+NggramR6B6ScTextSize	訊息文字大小
+NggramR6B6ScThemeCopy	建立副本
+NggramR6B6ScThemeCreate	建立新主題
+NggramR6B6ScThemeCreateTitle	新主題
+NggramR6B6ScThemeSettings	主題與對話
+NggramR6B6ScTransferOwnershipChannel	轉移頻道擁有權
+NggramR6B6ScTransferOwnershipGroup	轉移群組擁有權
+NggramR6B6ScTweaks	介面選項
+NggramR6B6ScTwoStepVerification	兩步驟驗證
+NggramR6B6ScUseHqRoundVideos	錄製高畫質圓形影片
+NggramR6B6ScUseInAppBrowser	應用程式內瀏覽器
+NggramR6B6ScUseSystemFonts	使用系統字型
+NggramR6B6ScViewPackPreview	查看貼圖包
+NggramR6B6ScViewSourceCode	查看原始碼
+NggramR6B6ScViewSourceCodeChanges	原始碼變更
+NggramR6B6ScViewStats	查看統計資料
+NggramR6B6ScVoiceCalls	語音通話
+NggramR6B6ScVoipUseLessData	通話節省數據
+NggramR6B6ScWhoCanSeePhone	誰可以看到您的電話號碼？
+NggramR6B6ScWiFiUsage	Wi-Fi 數據用量
+NggramR6B6SetUpFolders	設定資料夾
+NggramR6B7AllChats	所有對話
+NggramR6B7Directions	路線
+NggramR6B7Emoji	表情符號
+NggramR6B7FindingPlaces	正在尋找地點…
+NggramR6B7FoundPlaces	找到的地點
+NggramR6B7Join	加入
+NggramR6B7LiveLocations	即時位置
+NggramR6B7MapType	地圖類型
+NggramR6B7MyLocation	我的位置
+NggramR6B7NearbyPlaces	附近的地點
+NggramR6B7NoInlineBots	還沒有內嵌機器人
+NggramR6B7NoInlineBotsText	您使用過的內嵌機器人會顯示在這裡
+NggramR6B7NoResults	找不到結果
+NggramR6B7NoResultsText	請試試其他名稱
+NggramR6B7Send	傳送
+NggramR6B7SendMyLocation	傳送我的位置
+NggramR6B7ShareLiveLocation	分享即時位置
+NggramR6B7StopSharingLiveLocation	停止分享即時位置
+NggramR6B7ThisChat	這個對話
+NggramR6B8Active	使用中
+NggramR6B8AddAccount	新增帳號
+NggramR6B8AddContact	新增聯絡人
+NggramR6B8Agree	同意
+NggramR6B8AutoLock	自動鎖定
+NggramR6B8Back	返回
+NggramR6B8BotLink	機器人連結
+NggramR6B8ChangePasscode	變更鎖定密碼
+NggramR6B8ChannelLink	頻道連結
+NggramR6B8CodeBoxes	驗證碼，%1$d 位數
+NggramR6B8GroupLink	群組連結
+NggramR6B8Inactive	未使用
+NggramR6B8NewNumber	新號碼
+NggramR6B8NotificationsContent	顯示通知內容
+NggramR6B8Offline	您已離線。連上網路後請再試一次。
+NggramR6B8PasscodeInvisibility	隱藏輸入的鎖定密碼
+NggramR6B8PasscodeLock	密碼鎖定
+NggramR6B8QrStep1	在已登入的手機上開啟 Telegram
+NggramR6B8QrStep2	前往「設定」，點「裝置」，再點「連結桌面裝置」
+NggramR6B8QrStep3	將相機對準這個 QR 碼
+NggramR6B8QrUsePhone	改用電話號碼
+NggramR6B8ScreenCapture	允許擷取螢幕畫面
+NggramR6B8StepCreate	建立密碼
+NggramR6B8StepEmail	新增備援電子郵件
+NggramR6B8StepHint	新增提示
+NggramR6B8StepNew	選擇新密碼
+NggramR6B8StepRepeat	確認您的密碼
+NggramR6B8Terms	服務條款
+NggramR6B8UnlockBiometrics	以生物辨識解鎖
+NggramR6B8UnlockFingerprint	以指紋解鎖
+NggramR6B8UsernamesBot	機器人連結
+NggramR6B8UsernamesChannel	頻道連結
+NggramR6B8UsernamesChat	群組連結
+NggramR6B8UsernamesMy	使用中的使用者名稱
+NggramR6B8YourPhone	您的電話號碼
+NggramR7ChReactInfo	關閉後，頻道貼文不會顯示表情回應，您也無法透過滑動或訊息選單送出。群組和私人對話不受影響。
+NggramR7ChReactSub	在頻道貼文下方顯示表情回應
+NggramR7ChReactTitle	頻道中的表情回應
+NggramReactionBar	表情回應列
+NggramReactionBarBottom	底部
+NggramReactionBarInfo	長按訊息時，快速表情回應的顯示位置。「底部」會將它們放在選項下方、「刪除」上方。選擇「關閉」時，誰回應過和誰看過仍會顯示在頂端。
+NggramReactionBarOff	關閉
+NggramReactionBarPopupInfo	在彈出選單中，快速表情回應會顯示在訊息上方。選擇「關閉」時，誰回應過和誰看過仍會顯示在選單最後。
+NggramReactionBarTop	頂端
+NggramReadDateHidden	因隱私設定而隱藏
+NggramReadDateTooOld	未知：傳送時間已太久
+NggramReadDateUnknown	未知
+NggramReadDateUnread	尚未讀取
+NggramReadUpToHere	標示已讀到這裡
+NggramRegisteredAbout	約於 %1$s 註冊（估計）
+NggramRemindRepeating	重複提醒…
+NggramRemindRepeatingTitle	首次提醒
+NggramRemoveBookmark	移除書籤
+NggramRemoveFilter	移除過濾器
+NggramRemovedFromCommunity	已從社群移除
+NggramRenameLocally	在本機重新命名
+NggramRenameLocallyHint	只在這部裝置上顯示的名稱。留空則使用真實名稱。
+NggramReopenTopic	重新開啟話題
+NggramReorderTopics	重新排序置頂話題
+NggramReorderTopicsDone	完成排序
+NggramReorderTopicsHint	長按置頂話題並拖曳
+NggramRepeat	重複
+NggramRepeat3Months	每 3 個月
+NggramRepeat6Months	每 6 個月
+NggramRepeatBiweekly	每 2 週
+NggramRepeatDaily	每天
+NggramRepeatEvery	每 %1$s
+NggramRepeatMonthly	每月
+NggramRepeatTitle	重複
+NggramRepeatWeekly	每週
+NggramRepeatYearly	每年
+NggramReplyCancel	不要回覆
+NggramReplyElsewhere	在其他對話中回覆
+NggramReplyElsewhereOther	其他對話
+NggramReplyElsewhereTitle	回覆到…
+NggramReplyOptions	回覆訊息
+NggramReplyPrivately	私下回覆
+NggramReplySelectQuote	選取要引用的內容
+NggramResetOrder	重設順序
+NggramResetSettings	重設 NGgram 設定
+NggramResetSettingsConfirm	要將所有 NGgram 設定重設為預設值嗎？您的對話、登入狀態，以及 NGgram 保存的已刪除和已編輯訊息都會保留。應用程式會重新啟動。
+NggramRetentionDays	%1$s 天
+NggramRetentionForever	永久
+NggramRevenue	收益
+NggramRevenueAvailable	可提領
+NggramRevenueBalance	目前餘額
+NggramRevenueInfo	星星來自付費貼文、付費表情回應和訂閱；TON 則來自頻道中顯示的廣告。
+NggramRevenueNeedPassword	請先設定兩步驟驗證密碼（設定 › 隱私與安全性）
+NggramRevenueNone	這個頻道沒有收益資訊
+NggramRevenueStars	星星
+NggramRevenueTon	TON
+NggramRevenueTotal	累計收益
+NggramRevenueWithdraw	提領
+NggramRevenueWithdrawIn	%1$s後可再次提領
+NggramRevenueWithdrawInfo	在 Fragment 上進行，需先輸入兩步驟驗證密碼
+NggramRevenueWithdrawOff	這個頻道還無法提領
+NggramRichButtonOther	這個按鈕還無法在這裡使用
+NggramRichMessageOpen	以即時預覽開啟
+NggramRoundFlash	閃光燈
+NggramRowMenu	列表中的對話選單
+NggramRowMenuInfo	對話列表中的對話選單要顯示哪些選項，以及順序。也可以在選單中長按任一選項，直接在那裡調整。選項只在適用的對話中顯示。
+NggramSantaHat	聖誕帽
+NggramSantaHatSub	戴在您的大頭貼上。1 月 1 日換成派對帽
+NggramSaveFrame	儲存這個畫面
+NggramSaveLastSeen	顯示本機記錄的上次上線
+NggramSaveLastSeenSub	對方隱藏時
+NggramSaveProtected	允許儲存
+NggramSaveProtectedSub	受保護的媒體、文字和對話匯出
+NggramSaveTo	儲存到…
+NggramSaveToCanceled	已取消儲存
+NggramSaveToDone	已儲存 %1$s
+NggramSaveToFailed	無法將 %1$s 儲存到那裡。請檢查連線和可用空間，然後再試一次。
+NggramSaveToGone	這個檔案已不在手機上。請重新下載後再儲存。
+NggramSaveToProgress	正在儲存：%2$d%%，共 %3$s\n%1$s
+NggramSaveToSaved	儲存到「儲存的訊息」
+NggramSaveToXDrive	儲存到 XDrive
+NggramSavedByChat	依對話分類
+NggramSavedByChatEmpty	還沒有儲存任何內容。
+NggramSavedTagName	標籤名稱
+NggramSavedTagNameHint	為這個標籤命名
+NggramSavedToSaved	已儲存到「儲存的訊息」
+NggramSavedToXDrive	已儲存到 XDrive
+NggramScanQrInfo	登入桌面版應用程式
+NggramScheduleRepeating	重複排程…
+NggramScheduleRepeatingTitle	首次傳送
+NggramSearchGifs	搜尋 GIF
+NggramSearchKw2fa	兩步驟驗證|雙重驗證|雙因素|2fa|雲端密碼|密碼|備援電子郵件
+NggramSearchKwAccessibility	無障礙|動態效果|動畫
+NggramSearchKwAccount	帳號|刪除帳號|登出|新增帳號|帳戶
+NggramSearchKwAccounts	帳號|多帳號|多個帳號|切換帳號|帳戶
+NggramSearchKwActivity	互動|收件匣|提及|標記|回覆|表情回應|回應|心情|通知|activity|@
+NggramSearchKwAds	廣告|贊助|贊助訊息
+NggramSearchKwAlbum	相簿|媒體分組|群組媒體
+NggramSearchKwAppFont	字型|字體|圓體|google sans|flex|rounded|roboto
+NggramSearchKwAppIcon	應用程式圖示|主畫面圖示|圖示
+NggramSearchKwArchive	封存|已封存|封存的對話
+NggramSearchKwArchivePull	隱藏封存|置頂封存|封存的對話|封存|下拉|典藏|archive
+NggramSearchKwArrangeMenu	選單|順序|排序|重新排序|調整|移動|拖曳|隱藏|選項|長按|附件|迴紋針
+NggramSearchKwAutoLock	逾時|自動鎖定|多久後鎖定
+NggramSearchKwAutoNight	排程|日落|系統|光線感應器
+NggramSearchKwAvatarShape	大頭貼|頭像|個人相片|圓角|圓形|方形|餅乾|四葉草|愛心|形狀
+NggramSearchKwBackup	備份|匯出|匯入|還原
+NggramSearchKwBadge	未讀數字|徽章|計數|未讀
+NggramSearchKwBio	自我介紹|簡介|關於|描述
+NggramSearchKwBirthday	生日|出生日期|蛋糕
+NggramSearchKwBlocked	已封鎖|封鎖|黑名單
+NggramSearchKwBotButtons	機器人|機器人按鈕|內嵌按鈕|內嵌鍵盤|鍵盤|按鈕|表情符號|圖示|bot|material
+NggramSearchKwBrowser	連結|瀏覽器|自訂分頁|custom tabs
+NggramSearchKwBubbles	氣泡|泡泡|對話樣式|經典
+NggramSearchKwCalls	通話|電話|來電|voip|語音通話|視訊通話|p2p|點對點|鈴聲
+NggramSearchKwCamera	相機|圓形影片|影片訊息|自拍|鏡像
+NggramSearchKwChat	對話|聊天|氣泡|訊息|外觀
+NggramSearchKwChatListView	一行|兩行|三行|精簡|密度
+NggramSearchKwChatSwipe	滑動|手勢|封存|標示為已讀|已讀|置頂|靜音|刪除
+NggramSearchKwCheckIn	報平安|平安|安全|到達|抵達|回家|計時器|警示|位置|電量|check in
+NggramSearchKwCodec	編解碼器|解碼|影片播放
+NggramSearchKwColors	強調色|重點色|顏色|色彩|調色盤|選色器|自訂顏色|自訂色彩|主色|monet
+NggramSearchKwContacts	聯絡人|同步|通訊錄|使用者
+NggramSearchKwCustomTheme	自訂主題|佈景主題
+NggramSearchKwDark	深色|黑暗模式|夜間|暗色|黑色|主題|amoled|oled|深色模式
+NggramSearchKwDataUsage	數據|流量|用量|統計|數據節省模式|省流量
+NggramSearchKwDatabase	資料庫
+NggramSearchKwDebug	記錄|記錄檔|偵錯|除錯|開發者|實驗性|tdlib|測試
+NggramSearchKwDefaultReaction	預設表情回應|點兩下的表情回應|選擇表情回應|變更表情回應|最愛的表情回應|表情符號|愛心|讚|心情
+NggramSearchKwDelaySend	延遲|延遲傳送|取消傳送|gmail|imessage
+NggramSearchKwDeleted	已刪除的訊息|防收回|收回|已編輯|紀錄
+NggramSearchKwDoubleTap	點兩下|雙擊|連點|快速表情回應|編輯|表情回應|心情|讚|愛心
+NggramSearchKwDownload	下載|自動下載|行動數據|行動網路|wifi|wi-fi|漫遊
+NggramSearchKwDrafts	草稿
+NggramSearchKwEarpiece	聽筒|距離感應器|拿起聆聽
+NggramSearchKwEmbeds	youtube|內嵌
+NggramSearchKwEmoji	表情符號|表情符號包|表情符號樣式|自訂表情符號|emoji
+NggramSearchKwEmojiSet	apple|google|samsung|系統表情符號
+NggramSearchKwEmojiSwipe	表情符號|表情符號類別|類別|表情符號面板|表情符號鍵盤|滑動|笑臉|國旗|emoji
+NggramSearchKwExportProtected	匯出對話|對話匯出|匯出受保護|限制儲存
+NggramSearchKwExpressive	material 3|m3|expressive|新設計|外觀
+NggramSearchKwFaq	說明|常見問題|問題|faq
+NggramSearchKwFolderStyle	資料夾樣式|圖示|文字|頂端|底部
+NggramSearchKwFolders	資料夾|分頁|篩選|對話列表
+NggramSearchKwFont	字型|字體|文字大小|字型大小|放大文字
+NggramSearchKwForward	轉傳|轉發|以副本傳送|不附傳送者|隱藏傳送者|隱藏名稱|匿名轉傳|隱藏說明文字|移除說明文字
+NggramSearchKwGallery	圖庫|相簿|儲存相片|儲存照片
+NggramSearchKwGuide	導覽|說明|教學|提示|如何|學習|認識 nggram|功能|所有功能|guide
+NggramSearchKwHaptic	觸覺|觸覺回饋|震動
+NggramSearchKwIcons	圖示|圖示包
+NggramSearchKwImportance	優先順序|重要性|彈出|浮動通知
+NggramSearchKwInstantView	即時預覽|文章|instant view
+NggramSearchKwInterface	介面|調整|ui|選項|行為
+NggramSearchKwKeepMedia	自動刪除|天數|永久
+NggramSearchKwKeyboard	鍵盤|enter|傳送|無痕|輸入
+NggramSearchKwKeywords	關鍵字|字詞|提醒|標示|提及|靜音|通知|關注|keyword
+NggramSearchKwLanguage	語言|介面語言|應用程式語言|中文|language
+NggramSearchKwLastSeen	上次上線|最後上線|上線|離線|狀態|已讀|已讀回條|幽靈
+NggramSearchKwLater	稍後|稍後處理|延後|貪睡|提醒|提醒我|後續追蹤|追蹤|鬧鐘|沒有回覆|snooze|later
+NggramSearchKwLoadingShapes	載入|讀取|轉圈|重新整理|下拉更新|進度|圖形|形狀|loading
+NggramSearchKwLocalTime	時區|時鐘|當地時間|時間|時差|個人檔案
+NggramSearchKwMaps	地圖|位置|google|osm
+NggramSearchKwMarkdown	格式|粗體|markdown
+NggramSearchKwMaterialYou	色彩|顏色|動態色彩|monet|桌布色彩
+NggramSearchKwMedia	媒體|相片|照片|影片|gif|自動播放|音樂|語音
+NggramSearchKwMenuStyle	選單|彈出選單|彈出|快顯選單|精簡|小型|底部面板|面板|長按|選項
+NggramSearchKwMute	靜音|取消靜音|開啟|關閉
+NggramSearchKwNavBar	分頁|底部列|導覽列|工具列|導覽
+NggramSearchKwNavScroll	捲動|縮小|收合|捲動時隱藏|精簡
+NggramSearchKwNewChats	訊息|誰可以傳訊息|付費|未付費|星星
+NggramSearchKwNewFolder	新資料夾|新增資料夾
+NggramSearchKwNotify	通知|提醒|聲音|音效|鈴聲|震動|靜音|無聲|未讀數字|led|指示燈
+NggramSearchKwOwnFont	新增字型|自己的字型|自訂字型|匯入字型|字體|ttf|otf|zip
+NggramSearchKwPasscode	鎖定密碼|pin|應用程式鎖|解鎖密碼|密碼|指紋|生物辨識|截圖|螢幕擷取
+NggramSearchKwPayments	付款|信用卡|運送|機器人
+NggramSearchKwPeek	偷看|預覽|長按
+NggramSearchKwPhone	電話|號碼|手機|門號|sim
+NggramSearchKwPower	省電|電池|電量|效能|動畫|低耗電|流暢
+NggramSearchKwPrivacyRule	隱私|誰可以|例外|一律允許|永不允許|一律分享|永不分享|所有人|沒有人|我的聯絡人
+NggramSearchKwProfile	個人檔案|名稱|名字|姓氏|相片|大頭貼|頭像
+NggramSearchKwProxy	代理|代理伺服器|proxy|socks|mtproto|vpn|審查|翻牆|連線
+NggramSearchKwPush	推播|fcm|firebase|push
+NggramSearchKwQuickResults	計算機|計算|算式|數學|換算|轉換|單位|英里|貨幣|匯率|時區
+NggramSearchKwReactions	表情回應|回應|心情|快速表情回應|愛心|讚
+NggramSearchKwRtl	rtl|方向|由右至左|阿拉伯文|希伯來文
+NggramSearchKwScreenshot	螢幕截圖|截圖|螢幕錄影|螢幕擷取|受保護的內容|限制儲存
+NggramSearchKwSecret	私密對話|私密聊天|加密|端對端|e2e
+NggramSearchKwSecurity	安全|安全性|鎖定|pin|密碼|指紋|生物辨識|臉部解鎖
+NggramSearchKwSelectText	選取文字|文字選取|複製部分|部分複製|複製一個字|標示文字|拖曳選取
+NggramSearchKwSelfDestruct	自動銷毀|自動刪除帳號|未使用
+NggramSearchKwSendMenuTests	傳送按鈕|長按|提示訊息|當機|ltr 表情符號|還原草稿|測試
+NggramSearchKwSensitive	nsfw|18+|敏感內容|敏感
+NggramSearchKwSessions	工作階段|裝置|已登入|使用中|終止|登出其他|qr|桌面版|電腦版|網頁版
+NggramSearchKwSettingsHome	設定外觀|卡片|設定卡片|快速開關|設定列表|方塊
+NggramSearchKwShareOptions	轉傳|轉發|分享選單|分享面板|順序|重新排序|長按傳送|傳送選項|排程|無聲
+NggramSearchKwSharedMedia	共享媒體|分享的媒體
+NggramSearchKwShortMenus	選單|精簡選單|精簡|收合|展開|更多|圖示|按鈕|選項
+NggramSearchKwSizeLimit	大小限制|上限|大型檔案
+NggramSearchKwSizeUnit	mb|mib|位元組
+NggramSearchKwSnow	雪|雪花|下雪|冬天|聖誕|聖誕節|聖誕老人|派對帽|煙火|新年|跨年|節慶|節日
+NggramSearchKwSource	github|開源|開放原始碼|程式碼|原始碼
+NggramSearchKwSpeed	速度|加速|更快
+NggramSearchKwStickers	貼圖|貼圖包|貼紙|gif|動態
+NggramSearchKwStorage	儲存空間|快取|空間|清除|清理|記憶體|釋出空間|檔案
+NggramSearchKwSupport	支援|客服|說明|聯絡
+NggramSearchKwSwipes	滑動|回覆|分享|手勢
+NggramSearchKwSystem	android|通知頻道|系統
+NggramSearchKwTranslate	翻譯|翻譯服務|翻譯工具|translate
+NggramSearchKwTranslateProvider	google|deepl|yandex|提供者|服務
+NggramSearchKwTranslateStyle	翻譯樣式|顯示方式|內嵌|彈出
+NggramSearchKwTwoPane	平板|摺疊手機|摺疊|分割|雙欄|側邊導覽列
+NggramSearchKwUnsend	取消傳送|收回|撤回|復原|反悔
+NggramSearchKwUpdateChannel	測試版|beta|nightly|ci|更新管道
+NggramSearchKwUsername	使用者名稱|用戶名|@|帳號|連結|t.me
+NggramSearchKwVersion	版本|關於|更新|更新紀錄|build
+NggramSearchKwWallpaper	背景|桌布|背景圖片
+NggramSearchKwWebsites	網站|機器人|登入
+NggramSearchKwXDrive	儲存的訊息|雲端硬碟|雲端|資料夾|檔案|儲存空間|整理|drive
+NggramSearchKwNggram	nggram|模組|額外|功能
+NggramSearchNightModeToggle	開啟或關閉夜間模式
+NggramSearchPages	前往
+NggramSearchRecent	最近的搜尋
+NggramSearchStickers	搜尋貼圖
+NggramSecretChatsPreview	依您的選擇顯示的私密對話
+NggramSelAll	全選
+NggramSelBack	返回
+NggramSelCopied	已複製
+NggramSelForward	轉傳
+NggramSelMore	更多
+NggramSelShareApps	分享到其他應用程式
+NggramSelText	選取文字
+NggramSelTextDrag	拖曳選取文字
+NggramSelTextDragSub	長按文字並拖曳；按住不動則和以前的長按相同
+NggramSelectChat	選擇對話，開始傳訊息
+NggramSelectTopic	在 %1$s 中選擇話題
+NggramSendAsRound	以圓形影片傳送
+NggramSendAsRoundTooLong	圓形影片最長一分鐘。請先修剪影片。
+NggramSendAsSticker	以貼圖傳送
+NggramSendInHd	以 HD 傳送
+NggramSendInSd	以標準畫質傳送
+NggramSendMenuTests	傳送選單中的測試項目
+NggramSendMenuTestsSub	顯示提示訊息、LTR 表情符號和取消傳送的當機測試
+NggramSendWithEffect	以特效傳送…
+NggramSendWithEffectTitle	以特效傳送
+NggramSettingLinkCopied	已複製這項設定的連結
+NggramSettingLinkCopy	複製這項設定的連結
+NggramSettingLinkUnknown	您的 NGgram 版本沒有這項設定，或它目前已隱藏
+NggramSettings	NGgram
+NggramSettingsAccount	帳號
+NggramSettingsClassic	經典設定版面
+NggramSettingsClassicInfo	以從前的方式顯示設定：Telegram X 的列表，NGgram 自己的設定則在獨立的頁面。
+NggramSettingsCopied	設定已複製
+NggramSettingsHome	設定頁面
+NggramSettingsHomeCards	卡片
+NggramSettingsHomeInfo	「設定」首頁的外觀。兩種方式的頂端都有快速開關：點一下可開啟或關閉，長按則會開啟它的頁面。
+NggramSettingsHomeList	列表
+NggramSettingsNewLayout	新版設定版面
+NggramSettingsSearchHint	搜尋設定
+NggramSftpAdd	SFTP 伺服器
+NggramSftpAddInfo	瀏覽伺服器並附加其中的檔案
+NggramSftpAddTitle	新增 SFTP 伺服器
+NggramSftpConnected	已連線到 %1$s
+NggramSftpEdit	編輯伺服器
+NggramSftpFolder	要開啟的資料夾
+NggramSftpFolderHint	您的主目錄
+NggramSftpHost	伺服器位址
+NggramSftpKeyChanged	伺服器的金鑰與您信任的不同，因此 NGgram 沒有連線。如果您更換了伺服器，請在這裡移除後重新新增。
+NggramSftpKeyChoose	選擇金鑰檔案
+NggramSftpKeyInvalid	這不是私密金鑰檔案（應為沒有密碼短語的 OpenSSH、RSA 或 ECDSA 金鑰）。
+NggramSftpKeyNone	沒有私密金鑰
+NggramSftpKeyRemove	移除
+NggramSftpKeySet	已新增私密金鑰
+NggramSftpName	名稱
+NggramSftpNameHint	顯示在列表中
+NggramSftpNotStored	無法安全地儲存密碼或金鑰，因此未儲存伺服器。
+NggramSftpPassword	密碼
+NggramSftpPasswordKept	已儲存：留空即可保留
+NggramSftpPasswordRemove	移除已儲存的密碼
+NggramSftpPort	連接埠
+NggramSftpSignInFailed	無法登入。請檢查使用者名稱、密碼或金鑰。
+NggramSftpTrust	首次連線到 %1$s。\n\n它的 %2$s 金鑰指紋是\n%3$s\n\n只有在與您伺服器的指紋相符時才信任它。
+NggramSftpTrustConfirm	信任這個伺服器
+NggramSftpUnreachable	無法連上伺服器。請檢查位址、連接埠和您的連線。
+NggramSftpUser	使用者名稱
+NggramShadowBan	隱藏此人的訊息
+NggramShadowBanAdd	依使用者名稱隱藏某人
+NggramShadowBanAddHint	@使用者名稱
+NggramShadowBanAddSub	對方的訊息會從所有對話中消失；不會封鎖或通知對方
+NggramShadowBanHidden	%1$s 已隱藏
+NggramShadowBanHide	隱藏
+NggramShadowBanInfo	隱藏的使用者所傳的訊息不會顯示在這部裝置上的任何對話中，也不會出現在對話預覽和通知中。不會封鎖或通知他們。
+NggramShadowBanList	已隱藏
+NggramShadowBanNotFound	找不到 @%1$s
+NggramShadowBanShow	重新顯示
+NggramShadowBanShowAgain	要重新顯示 %1$s 的訊息嗎？
+NggramShadowBanTapToShow	點一下即可重新顯示對方的訊息
+NggramShadowBanned	隱藏的使用者
+NggramShadowBannedToast	已隱藏此人的訊息
+NggramShadowUnban	顯示此人的訊息
+NggramShadowUnbanned	已重新顯示此人的訊息
+NggramShareAsImage	以圖片分享
+NggramShareFolderEmpty	您無法在這個資料夾的任何對話中傳送訊息
+NggramShareOptions	分享面板選項
+NggramShareOptionsInfo	在分享面板中長按傳送按鈕時，選項的顯示順序。拖曳選項的控點或長按選項即可移動。不適用於所選對話的選項不會顯示。
+NggramShareSkippedMany	有 %1$d 個檔案無法開啟，因此已略過
+NggramShareSkippedOne	有 1 個檔案無法開啟，因此已略過
+NggramSharingFailed	無法變更這個對話的分享設定，請稍後再試。
+NggramSharingKeepDisabled	維持停用
+NggramSharingNeedsPremium	在私人對話中停用分享需要 Telegram Premium。
+NggramSharingRequestGone	這個請求已經回應過或已過期。
+NggramSharingRequestInfo	%1$s 希望在這個對話中重新轉傳、儲存和複製訊息。
+NggramSharingRequestTap	%1$s 希望啟用這個對話的分享。點一下即可回應
+NggramSharingRequestTitle	要啟用分享嗎？
+NggramShortMenus	精簡選單
+NggramShortMenusInfo	適用於訊息選單、對話的 ⋮ 選單和其他較長的選單。關閉後，選單會列出所有選項。
+NggramShortMenusNeeded	要使用這項功能，請在「外觀 › 選單與工具列」中開啟「精簡選單」
+NggramShortMenusSub	最常用的選項並排在頂端，其餘收在「更多」中
+NggramShowAllChats	顯示「所有對話」
+NggramShowGeneralTopic	顯示「一般」話題
+NggramShowLinkPreview	顯示連結預覽
+NggramShowPeerIds	顯示 ID
+NggramShowPeerIdsSub	在個人檔案和設定中
+NggramShowSeconds	顯示秒數
+NggramShowSecondsSub	顯示在訊息時間中
+NggramShowStories	顯示限時動態
+NggramShowStoriesSub	有新限時動態時，大頭貼外圍會出現圓環；點大頭貼即可觀看
+NggramSideMenu	側邊選單
+NggramSideMenuInfo	拖曳項目的控點即可變更順序。也可以在側邊選單中長按任一項目，直接在那裡調整。
+NggramSideMenuItems	項目
+NggramSideMenuPreview	顯示您所選項目的側邊選單
+NggramSideMenuSummary	項目、順序
+NggramSilentVideoGif	將無聲影片以 GIF 傳送
+NggramSilentVideoGifSub	沒有聲音的短片會以 GIF 傳送。關閉後則以影片傳送。傳送前設為靜音的影片一律是 GIF。
+NggramSimilarChannels	類似頻道
+NggramSimilarClose	關閉類似頻道
+NggramSnow	雪花
+NggramSnowInfo	開啟「減少動態效果」或手機的省電模式時，雪花會停止。
+NggramSnowSub	在對話列表和側邊選單的頂端。1 月 1 日換成煙火
+NggramSpeechAuto	自動
+NggramSpeechAutoInfo	優先使用 Telegram。無法使用時（沒有 Premium 且免費次數已用完），如果您新增了金鑰就使用 Gemini，否則使用這部手機。
+NggramSpeechEngine	語音轉文字使用
+NggramSpeechGemini	Gemini
+NggramSpeechGeminiBadAnswer	NGgram 無法讀取回應內容
+NggramSpeechGeminiDeclined	%1$s 拒絕將這則語音訊息轉為文字
+NggramSpeechGeminiEngineInfo	最準確，混合多種語言也沒問題。需要您自己的 Gemini API 金鑰（可向 Google 免費取得）。
+NggramSpeechGeminiGetKey	取得免費金鑰
+NggramSpeechGeminiInfo	金鑰會留在這部手機上。您要轉為文字的語音訊息會從這部手機直接傳送給 Google，並適用 Google 的 Gemini API 條款。
+NggramSpeechGeminiKey	API 金鑰
+NggramSpeechGeminiKeyBelow	請在下方新增您的 Gemini API 金鑰以使用它。
+NggramSpeechGeminiKeyHint	貼上您的 Gemini API 金鑰
+NggramSpeechGeminiKeyNone	未新增
+NggramSpeechGeminiModel	模型
+NggramSpeechGeminiNoKey	請在「設定 › 對話與訊息 › 語音轉文字」中新增您的 Gemini API 金鑰
+NggramSpeechGeminiRemove	移除金鑰
+NggramSpeechGeminiRemoveInfo	要從 NGgram 移除您的 Gemini API 金鑰嗎？XDrive 的「用 AI 整理」也使用同一個金鑰。
+NggramSpeechGeminiTooLong	這則語音訊息太長，Gemini 無法處理
+NggramSpeechHeaderEngine	引擎
+NggramSpeechModelFlash	Flash
+NggramSpeechModelFlashInfo	快速又準確
+NggramSpeechModelLite	Flash Lite
+NggramSpeechModelLiteInfo	最快
+NggramSpeechModelPro	Pro
+NggramSpeechModelProInfo	最準確，但較慢。您金鑰的 Google 專案需要啟用計費：Pro 沒有免費額度
+NggramSpeechPhone	這部手機
+NggramSpeechPhoneInfo	免費且無限次，在這部手機上處理。準確度較低，部分手機不支援。
+NggramSpeechTelegram	Telegram
+NggramSpeechTelegramInfo	最快。沒有 Premium 時，Telegram 每週只提供幾次免費額度。
+NggramSpeechTitle	語音轉文字
+NggramSpoilerNoBlur	防雷內容不模糊
+NggramSpoilerNoBlurSub	防雷的相片和影片會變暗並顯示閃爍效果，而不是模糊。照常點一下即可顯示。
+NggramStars	Telegram 星星
+NggramStarsBalance	餘額
+NggramStarsBuy	取得星星
+NggramStarsBuyCardOnly	Telegram 只提供應用程式內的信用卡表單，NGgram 尚未支援。您可以改在 Fragment 購買星星。
+NggramStarsBuyFragment	在 Fragment 購買
+NggramStarsBuyFragmentSub	在 Telegram 的 Fragment 網站以 TON 付款
+NggramStarsBuyHow	如何支付 ⭐ %1$d
+NggramStarsBuyMore	更多選項
+NggramStarsBuyNoForm	Telegram 沒有在這裡提供付款方式。您可以改在 Fragment 購買星星。
+NggramStarsFailed	無法載入您的星星。請檢查連線並重新開啟這個頁面。
+NggramStarsHistory	交易紀錄
+NggramStarsInfo	在這裡，星星可以用於表情回應、付費貼文、付費訊息、禮物和加成。提領則需使用官方 Telegram 應用程式。
+NggramStarsNone	還沒有交易紀錄。
+NggramStarsRefund	退款：%1$s
+NggramStarsSummary	您的餘額和交易紀錄
+NggramStartFolder	起始資料夾
+NggramStartFolderAll	所有對話
+NggramStartFolderArchive	封存
+NggramStartFolderFirst	第一個分頁
+NggramStartFolderGone	資料夾已移除（會開啟第一個分頁）
+NggramStartFolderInfo	啟動應用程式時開啟的資料夾
+NggramStartFolderLast	上次開啟的
+NggramStartFolderNoFolders	對話資料夾已關閉
+NggramStateOff	關閉
+NggramStateOn	開啟
+NggramStayOnSend	傳送後停留在原處
+NggramStayOnSendSub	閱讀對話中較早的訊息時，傳送訊息不會跳到底部。點箭頭即可前往底部。
+NggramStealthActiveUntil	開啟至 %1$s
+NggramStealthCooldown	%1$s 可再次使用
+NggramStealthOn	隱身模式已開啟：接下來一段時間，其他人不會看到您看過他們的限時動態
+NggramStealthOnUntil	隱身模式開啟至 %1$s：其他人不會看到您看過他們的限時動態
+NggramStealthReady	隱藏您的限時動態觀看紀錄，從幾分鐘前到接下來的一段時間
+NggramStealthTitle	限時動態隱身模式
+NggramStickerNoPack	隱藏您傳送的貼圖所屬的貼圖包
+NggramStickerNoPackFailed	無法在不顯示貼圖包的情況下傳送這張貼圖
+NggramStickerNoPackInfo	點您傳送的貼圖時，不再顯示它的貼圖包。每張貼圖都會以新檔案傳送，因此可能會稍慢一點，Premium 貼圖也會失去全螢幕特效。如果只想隱藏一張，請長按貼圖並點劃掉的眼睛圖示。
+NggramStickerNoPackSend	傳送但不顯示貼圖包
+NggramStickerPackAdd	新增相片
+NggramStickerPackAdded	已加入 %1$d 張貼圖
+NggramStickerPackAdding	正在加入貼圖…
+NggramStickerPackChoose	要加入哪個貼圖包？
+NggramStickerPackCount	%1$d 張貼圖
+NggramStickerPackEmoji	這些貼圖的表情符號
+NggramStickerPackEmojiHint	輸入這個表情符號就能找到它們
+NggramStickerPackMade	您的貼圖包已完成
+NggramStickerPackMaking	正在建立您的貼圖包…
+NggramStickerPackNew	新增貼圖包
+NggramStickerPackNewSub	命名、選擇相片和表情符號
+NggramStickerPackOpen	開啟貼圖包
+NggramStickerPackPreparing	正在將您的相片製成貼圖…
+NggramStickerPackTitleHint	貼圖包名稱
+NggramStickerPacksInfo	任何人只要有連結就能新增您的貼圖包。表情符號包中的相片會裁成正方形，背景透明的圖片則保持完整。Telegram 只允許 Premium 會員將自訂表情符號傳送給他人；在「儲存的訊息」中則所有人都能使用。
+NggramStickerPacksMine	我的貼圖包與表情符號包
+NggramStickerPacksNone	您還沒有製作任何貼圖包。
+NggramStickerSize	貼圖大小
+NggramStickerZip	存成 ZIP
+NggramStickerZipBusy	另一個貼圖包還在儲存中
+NggramStickerZipDone	已儲存到「下載」：%1$s
+NggramStickerZipDoneMany	已儲存到「下載」：%1$s，每包一個 ZIP
+NggramStickerZipFailed	無法儲存這個貼圖包
+NggramStickerZipFailedMany	無法儲存這些貼圖包
+NggramStickerZipPartly	已儲存到「下載」：%1$s，%3$d 張中的 %2$d 張。其餘無法下載
+NggramStickerZipPartlyMany	%2$d 包中只有 %1$d 包完整儲存，其餘無法完整下載
+NggramStickerZipProgress	正在儲存貼圖包：%1$d / %2$d
+NggramStickerZipProgressMany	正在儲存第 %1$d 包，共 %2$d 包：%3$d / %4$d
+NggramStickerZipStarting	正在儲存貼圖包…
+NggramStickersEmojiSub	表情回應、表情符號包、貼圖
+NggramStickersPreview	依您的選擇顯示的表情符號、貼圖和表情回應
+NggramStopTranslating	停止翻譯
+NggramStories	限時動態
+NggramStoriesLoadError	無法載入這些限時動態。請檢查您的連線
+NggramStoriesNone	目前沒有限時動態
+NggramStoriesStealth	以隱身模式觀看限時動態
+NggramStory	限時動態
+NggramStoryCantPost	目前無法在這裡發布限時動態
+NggramStoryCaption	說明文字
+NggramStoryCaptionHint	新增說明文字…
+NggramStoryClose	關閉
+NggramStoryCloseFriends	摯友
+NggramStoryContacts	我的聯絡人
+NggramStoryDelete	刪除限時動態
+NggramStoryDeleteConfirm	要刪除這則限時動態嗎？
+NggramStoryDeleted	限時動態已刪除
+NggramStoryDuration	顯示時間
+NggramStoryDurationPremium	24 小時。其他長度需要 Telegram Premium
+NggramStoryEveryone	所有人
+NggramStoryExpired	這則限時動態已無法查看
+NggramStoryFailed	無法發布限時動態：%1$s
+NggramStoryFill	填滿
+NggramStoryFit	完整顯示
+NggramStoryFrom	%1$s 的限時動態
+NggramStoryGhostAsk	要讓對方看到您看過這些限時動態嗎？
+NggramStoryGhostNormal	正常觀看
+NggramStoryGhostSecret	悄悄觀看
+NggramStoryKeep	保留在我的個人檔案
+NggramStoryKeepChat	保留在個人檔案
+NggramStoryKeepSub	結束後仍會留在個人檔案
+NggramStoryLimitReached	您目前已達限時動態上限，請稍後再試
+NggramStoryMention	%1$s 在限時動態中提及了您
+NggramStoryMine	我的限時動態
+NggramStoryMore	更多
+NggramStoryNeedsBoosts	這個頻道需要更多加成才能發布限時動態
+NggramStoryNeedsPremium	在這裡發布限時動態需要 Telegram Premium
+NggramStoryNew	新增限時動態
+NggramStoryNext	下一步
+NggramStoryNoViewers	還沒有人看過
+NggramStoryOpenChat	開啟對話
+NggramStoryOptions	選項
+NggramStoryPhotoError	無法開啟這張相片
+NggramStoryPost	發布限時動態
+NggramStoryPostItem	發布限時動態
+NggramStoryPostTo	發布到
+NggramStoryPosted	您的限時動態已發布
+NggramStoryPosting	正在發布您的限時動態…
+NggramStoryPreparing	正在準備相片…
+NggramStoryPreparingVideo	正在準備影片…可能需要一點時間
+NggramStoryPreparingVideoShort	正在準備影片…
+NggramStoryProtect	不允許儲存
+NggramStoryProtectSub	觀看者無法儲存或截圖
+NggramStoryReact	回應 ❤
+NggramStoryReacted	已回應 ❤
+NggramStoryReply	回覆
+NggramStoryReplyHint	您的回覆會傳送到與對方的對話
+NggramStoryReplyPrivately	私下回覆…
+NggramStoryReplySent	回覆已傳送
+NggramStoryTooManyActive	您目前顯示中的限時動態太多了
+NggramStoryUnreact	移除表情回應
+NggramStoryUnreacted	已移除表情回應
+NggramStoryUnsupported	這裡還無法顯示這類限時動態
+NggramStoryVideoError	無法處理這部影片
+NggramStoryViewMine	查看我的限時動態
+NggramStoryViewers	觀看者（%1$d）
+NggramStoryViewersFirst	%1$d 人看過，這裡顯示前 %2$d 人
+NggramStoryViewersTitle	%1$d 人看過
+NggramStoryWhoCanSee	誰可以看到
+NggramStyleAvatarFirst	第一則訊息
+NggramStyleAvatarInside	在氣泡中
+NggramStyleAvatarLast	最後一則訊息
+NggramStyleAvatars	大頭貼
+NggramStyleAvatarsInfo	在群組中的位置
+NggramStyleBubbles	氣泡
+NggramStyleCorners	圓角
+NggramStyleCornersBetween	連續訊息之間的圓角
+NggramStyleDemoFirst	你換背景了嗎？
+NggramStyleDemoSecond	很好看！
+NggramStyleEmoji	表情符號
+NggramStyleInChannels	在頻道中
+NggramStyleInChats	在對話中
+NggramStylePlainTimeInfo	沒有氣泡的訊息會將時間顯示在最後，與觀看次數一起
+NggramStyleSizes	大小
+NggramStyleStickers	貼圖
+NggramStyleText	文字
+NggramStyleTime	時間
+NggramSuggestedApprove	核准貼文
+NggramSuggestedApproveConfirm	要在頻道中發布這則建議的貼文嗎？
+NggramSuggestedApproved	貼文已核准
+NggramSuggestedDecline	拒絕貼文
+NggramSuggestedDeclineHint	原因（選填）
+NggramSuggestedDeclined	貼文已拒絕
+NggramSuggestedPost	核准或拒絕（建議的貼文）
+NggramSummarize	摘要
+NggramSupportApps	開發者的其他應用程式
+NggramSupportAppsInfo	SamCSC Changer 和 SamKey 在 Google Play 上，其他的在 GitHub 上。
+NggramSupportAppsInfoGitHub	都在 GitHub 上。
+NggramSupportCscSub	透過 USB 變更 Samsung 手機的地區代碼
+NggramSupportFontsSub	在 One UI 使用自己的字型，不需要 root
+NggramSupportInfo	NGgram 是免費的，也沒有廣告。以下是最有幫助的支持方式。
+NggramSupportKeySub	解密官方 Samsung 韌體
+NggramSupportLumoraSub	IPTV 和 Stremio，使用您自己的播放清單
+NggramSupportNews	NGgram News
+NggramSupportNewsSub	每個穩定版的新功能
+NggramSupportOneOsSub	在 One UI 旁再裝一個 Android（需要 root）
+NggramSupportShare	分享 NGgram
+NggramSupportShareSub	給朋友或群組
+NggramSupportShareText	我在用 NGgram，一款功能更豐富的 Telegram 應用程式：%1$s
+NggramSupportStar	在 GitHub 為 NGgram 加星號
+NggramSupportStarSub	讓更多人找到並信任它
+NggramSupportTranslate	協助翻譯
+NggramSupportTranslateSub	在群組中回報錯誤的用詞
+NggramSvcBackground	%1$s 設定了新的對話背景
+NggramSvcBackgroundOut	您設定了新的對話背景
+NggramSvcBackgroundSelf	%1$s 為自己設定了新的背景
+NggramSvcBotInvite	%1$s 邀請您使用這個機器人
+NggramSvcBotInviteUnknown	您受邀使用這個機器人
+NggramSvcFreeByLink	%1$s 開啟了您的連結，可以免費傳訊息給您
+NggramSvcFreeByLinkOut	您開啟了可以免費傳訊息給 %1$s 的連結
+NggramSvcGiftOffer	%1$s 對 %2$s 出價
+NggramSvcGiftOfferDeclined	對 %1$s 的出價已被拒絕
+NggramSvcGiftOfferExpired	對 %1$s 的出價已過期
+NggramSvcGiftRefunded	有一份禮物已退款
+NggramSvcGiftedTon	%1$s 贈送了 %2$s TON
+NggramSvcPassport	您傳送了 Telegram Passport 資料
+NggramSvcPaymentBot	已收到付款：%1$s
+NggramSvcPostApprovalFailed	無法發布建議的貼文：餘額不足
+NggramSvcPostApproved	建議的貼文已核准
+NggramSvcPostDeclined	建議的貼文已被拒絕
+NggramSvcPostDeclinedWhy	建議的貼文已被拒絕：%1$s
+NggramSvcPostPaid	建議的貼文已付款：%1$s
+NggramSvcPostRefunded	建議貼文的款項已退還
+NggramSvcPrizeStars	您在 %2$s 的抽獎活動中贏得 %1$s 顆星星
+NggramSvcPrizeStarsUnclaimed	抽獎活動中有 %1$s 顆星星尚未領取
+NggramSvcSharedChat	您分享了 %1$s
+NggramSvcSharedUsers	您分享了 %1$s
+NggramSvcStakeDice	%1$s 擲出了 %2$s
+NggramSvcSuggestBirthday	%1$s 建議了生日：%2$s
+NggramSvcSuggestBirthdayOut	您建議了生日：%1$s
+NggramSvcSuggestPhoto	%1$s 建議了新的大頭貼
+NggramSvcSuggestPhotoOut	您建議了新的大頭貼
+NggramSvcTonConnect	來自 %1$s 的連結請求
+NggramSvcTonOffer	您收到對 %1$s 的出價：%2$s TON
+NggramSvcTonOfferAccepted	對 %1$s 的出價已被接受：%2$s TON
+NggramSvcTonOfferCanceled	對 %1$s 的出價已取消
+NggramSvcTonOfferCanceling	正在取消對 %1$s 的出價
+NggramSvcTonOfferSent	您對 %1$s 出價 %2$s TON
+NggramSvcTonOfferTap	您收到對 %1$s 的出價：%2$s TON。點一下即可回應
+NggramSvcTonTransfer	%1$s 傳送了 %2$s TON
+NggramSvgCantShow	無法顯示這個 SVG，正在以其他應用程式開啟
+NggramSwipeBuiltIn	滑動時的回覆與分享
+NggramSwipeBuiltInBoth	兩者
+NggramSwipeBuiltInInfo	Telegram X 在您選擇的動作旁，保留了向左滑動的「回覆」和向右滑動的「分享」。可以在這裡移除其中一個。移除「分享」後，在對話中的任何位置都能滑動返回，不限於螢幕邊緣。
+NggramSwipeBuiltInNone	都不要
+NggramSwipeBuiltInReply	僅回覆
+NggramSwipeBuiltInShare	僅分享
+NggramSwipeCopy	複製文字
+NggramSwipeForward	轉傳
+NggramSwipeInfo	如果訊息不支援所選的動作，會改用預設動作。
+NggramSwipeLeft	向左滑動訊息
+NggramSwipeNothing	無動作
+NggramSwipeReact	表情回應
+NggramSwipeReactions	滑動時的快速表情回應
+NggramSwipeReply	回覆
+NggramSwipeRight	向右滑動訊息
+NggramSwipeSave	儲存
+NggramTabAll	全部
+NggramTapTimeDetails	點時間查看詳細資訊
+NggramTapTimeDetailsSub	日期和訊息 ID
+NggramTapToAudio	點一下錄音。長按切換為影片。
+NggramTapToRecord	點一下即可錄製
+NggramTapToRecordInfo	點一下麥克風開始錄製，再點「傳送」或「取消」停止。長按可切換語音和影片。
+NggramTapToRecordNoButton	語音與影片按鈕已隱藏
+NggramTapToRecordSub	點一下麥克風開始
+NggramTapToVideo	點一下錄影。長按切換為語音。
+NggramTextDateFuture	%1$s %2$s
+NggramTextDateTitle	顯示為日期
+NggramTextDateToday	今天 %1$s
+NggramTextDateTomorrow	明天 %1$s
+NggramTextFormatCodeBlock	程式碼區塊
+NggramTextFormatDate	日期
+NggramTextFormatting	格式
+NggramTextIcons	文字與圖示
+NggramTextIconsApply	重新啟動以套用
+NggramTextIconsDiscard	捨棄
+NggramTextIconsFontInfo	要使用自己的字型，請點這一列最後的「新增字型」（TTF、OTF 或 ZIP）。訊息文字的大小在「對話樣式」中另外設定。
+NggramTextIconsLeave	要保留您的選擇嗎？
+NggramTextIconsLeaveText	新的字型、大小或圖示包會在 NGgram 重新啟動後顯示。
+NggramTextIconsName1	Emma
+NggramTextIconsName2	週末計畫
+NggramTextIconsPhone	在您的手機上
+NggramTextIconsPreview	預覽
+NggramTextIconsSizeInfo	訊息文字的大小在「對話樣式」中另外設定。
+NggramTextIconsSub	字型、大小、圖示包、載入圖形
+NggramTextIconsSubClassic	字型、大小、圖示包、表情符號、應用程式圖示
+NggramTextIconsText1	八點吃晚餐？我訂好位了
+NggramTextIconsText2	Leo：那就決定去湖邊囉
+NggramTextSize	文字大小
+NggramTgxFolderTabs	資料夾分頁
+NggramTgxHideFoldersInfo	點資料夾旁的眼睛圖示，只會在這部裝置上隱藏該資料夾的分頁。您的資料夾不會變更。
+NggramThemeFailed	無法安裝這個主題
+NggramThemeGateApply	仍要套用
+NggramThemeGateText	開啟 Expressive 設計時，NGgram 大部分的地方會使用自己的色彩，因此這個主題只會零星顯示。關閉 Expressive 設計即可在所有地方看到它。NGgram 會重新啟動。
+NggramThemeGateTitle	這個主題是為經典設計製作的
+NggramThemeGateTurnOff	關閉 Expressive 並套用
+NggramThemes	主題
+NggramThemesExpressive	Expressive 設計使用 Material You 色彩
+NggramThemesPack	主題包
+NggramTimeHour	時
+NggramTimeMinute	分
+NggramTipChats	滑一下就能封存、置頂或靜音對話
+NggramTipGhost	您可以悄悄讀訊息，不被發現
+NggramTipLater	NGgram 可以提醒您某則訊息
+NggramTipLook	選擇載入時看到的圖形
+NggramTipMenus	長按選單選項即可移動或隱藏
+NggramTipWrite	在對話中輸入 =12*7 就能得到答案
+NggramTips	偶爾顯示小提示
+NggramTipsSub	每隔幾天在對話列表中顯示一則，每則只出現一次
+NggramTonOfferDecline	拒絕出價
+NggramTonOfferDeclined	已拒絕出價
+NggramTonOfferInfo	拒絕出價後，%1$s TON 會退還給買家。若要接受，請使用官方 Telegram 應用程式中的 TON 錢包：NGgram 沒有這項功能。
+NggramTonOfferTitle	對 %1$s 的出價
+NggramTonOfferUntil	有效至 %1$s
+NggramTopicClosed	話題已關閉
+NggramTopicGroup	群組
+NggramTopicIcon	話題圖示
+NggramTopicIconCreateHint	選擇話題圖示。點上方的圖示可變更顏色。
+NggramTopicIconCurrent	目前的圖示
+NggramTopicIconsPremium	使用自訂表情符號作為話題圖示需要 Telegram Premium
+NggramTopicIconsRecent	最近使用
+NggramTopicInChat	在 %1$s
+NggramTopicLink	連結
+NggramTopicMuted	已靜音
+NggramTopicNameHint	您想討論什麼？
+NggramTopicNoMessages	還沒有訊息
+NggramTopicNotificationsOn	開啟
+NggramTopicSearchEmoji	表情符號
+NggramTopicSearchFilter	傳送者：%1$s
+NggramTopicSearchFrom	%1$s 的訊息
+NggramTopicSearchHint	搜尋表情符號
+NggramTopicSearchIcons	話題圖示
+NggramTopicSearchMessages	訊息
+NggramTopicSearchNothing	找不到表情符號
+NggramTopicSearchTopics	話題
+NggramTopics	話題
+NggramTopicsDesc	將群組分成不同話題。「分頁」會將話題顯示在訊息上方或旁邊，「列表」則以對話列表的方式顯示。
+NggramTopicsLayoutMenu	話題顯示方式…
+NggramTopicsList	列表
+NggramTopicsOff	關閉
+NggramTopicsTabs	分頁
+NggramTopicsViewBotDesc	這個機器人的話題在您這裡的顯示方式：「分頁」在訊息上方或旁邊，「列表」則以對話列表顯示。
+NggramTopicsViewDesc	這個群組的話題在您這裡的顯示方式：「分頁」在訊息上方或旁邊，「列表」則以對話列表顯示。只有您會看到這項變更，其他人看到的群組維持不變。
+NggramTopicsViewGroup	依群組設定（%1$s）
+NggramTrAi	其他 AI（您的金鑰）
+NggramTrAiInfo	訊息文字會以您的金鑰傳送到您所設位址的 AI 服務：OpenAI、DeepSeek、Groq、OpenRouter、xAI，或您自己的伺服器（任何與 OpenAI 相容的位址）。僅限純文字。絕不會用於私密對話。
+NggramTrAiKeyHint	貼上您的 API 金鑰
+NggramTrAiModelHint	例如 gpt-4o-mini、deepseek-chat、llama-3.3-70b-versatile
+NggramTrAiUrl	位址
+NggramTrAiUrlHint	https://api.openai.com/v1
+NggramTrAlways	一律顯示「翻譯」
+NggramTrAlwaysInfo	關閉時：「不翻譯的語言」中的訊息不會提供翻譯。私密對話一律不提供。
+NggramTrAlwaysSub	即使訊息已是您的語言
+NggramTrAutoAll	自動翻譯所有對話
+NggramTrAutoAllInfo	收到的外語訊息會在顯示時翻譯，「不翻譯的語言」和私密對話除外。每個對話都可以在它的選單中開啟或關閉。
+NggramTrBadSetup	無法使用這個金鑰、模型或位址
+NggramTrDeepl	DeepL
+NggramTrDeeplInfo	訊息文字會以您的 API 金鑰傳送給 DeepL，並適用其隱私權政策。免費金鑰（以 :fx 結尾）每月可翻譯 500,000 個字元：deepl.com › Account › API keys。僅限純文字。絕不會用於私密對話。
+NggramTrDeeplKeyHint	貼上您的 DeepL API 金鑰
+NggramTrErrorAnswer	未預期的回應
+NggramTrErrorHttp	服務拒絕了請求（%1$s）
+NggramTrErrorLanguage	不支援這個語言
+NggramTrErrorLimit	請求太多，請稍後再試
+NggramTrErrorNetwork	沒有連線
+NggramTrFallback	失敗時使用 Telegram
+NggramTrFallbackSub	改由 Telegram 翻譯訊息
+NggramTrFallbackTelegram	目前使用的服務就是 Telegram
+NggramTrFellBack	%1$s。已改由 Telegram 翻譯。
+NggramTrGemini	Gemini（您的金鑰）
+NggramTrGeminiInfo	訊息文字會以您的 API 金鑰傳送給 Google 的 Gemini，與「語音轉文字」使用同一個金鑰。AI 比翻譯服務更能保留語氣、俚語和上下文，但速度較慢。可在 aistudio.google.com/apikey 取得免費金鑰。僅限純文字。絕不會用於私密對話。
+NggramTrGoogle	Google 翻譯
+NggramTrKey	API 金鑰
+NggramTrKeyNone	未設定
+NggramTrMicrosoft	Microsoft 翻譯
+NggramTrModel	模型
+NggramTrNeedsKey	請在「設定 › 語言與翻譯 › 翻譯」中新增您的 API 金鑰
+NggramTrProvider	翻譯服務
+NggramTrStyle	譯文顯示方式
+NggramTrStyleInfo	訊息選單中的「翻譯」要在哪裡顯示譯文。選擇「關閉」則不在選單中顯示「翻譯」。
+NggramTrSuggest	建議翻譯對話
+NggramTrSuggestSub	在外語對話的頂端顯示提示列
+NggramTrTarget	翻譯成
+NggramTrTargetApp	應用程式語言（%1$s）
+NggramTrTargetAppTitle	應用程式語言
+NggramTrTargetInfo	自動翻譯會使用這個語言，「翻譯」也會優先提供它。
+NggramTrTelegram	Telegram
+NggramTrTelegramInfo	由 Telegram 翻譯。所有人都能使用；使用 Premium 可保留格式。
+NggramTrThirdPartyInfo	訊息文字會傳送給 %1$s 進行翻譯，並適用其隱私權政策。這是非官方的免費服務：可能會變慢、受到限制或停止運作。僅限純文字。絕不會用於私密對話。
+NggramTrUse	使用 %1$s
+NggramTrYandex	Yandex 翻譯
+NggramTranscribe	轉為文字
+NggramTranscribing	正在轉為文字…
+NggramTranscriptEmpty	這則語音訊息中沒有語音
+NggramTranscriptFailed	無法將這則語音訊息轉為文字
+NggramTranslateChat	翻譯對話
+NggramTranslateChatOff	這個對話中的訊息不再翻譯。
+NggramTranslateChatOn	這個對話中的訊息會翻譯成%1$s。
+NggramTranslateSuggest	將這個對話翻譯成%1$s
+NggramTranslateSuggestHidden	不會再於這裡建議。您仍可從對話的選單中翻譯。
+NggramTranslatingFrom	正在從%1$s翻譯
+NggramTranslatingTo	正在翻譯成%1$s
+NggramTranslation	翻譯
+NggramTranslationPreview	依您的選擇顯示的兩則外語訊息
+NggramTranslationSummary	服務、自動翻譯、樣式
+NggramTryDetails	訊息詳細資訊
+NggramTryDoubleTap	點兩下
+NggramTryDrag	長按並拖曳
+NggramTryMenu	訊息選單
+NggramTrySelected	已選取文字
+NggramTrySwipeLeft	向左滑動
+NggramTrySwipeRight	向右滑動
+NggramTryTap	點一下
+NggramTryTapTime	點時間
+NggramTwoPane	雙欄版面
+NggramTwoPaneInfo	在平板電腦或展開的摺疊手機上，對話列表留在左邊，對話在右邊開啟。
+NggramTwoPaneSub	平板電腦和展開的摺疊手機
+NggramUnbanAction	解除封鎖
+NggramUnbanInfo	已移除 %1$s 人。請取消勾選不該回來的人。解除封鎖的人可以重新加入，也可以被加回來。
+NggramUnbanLoading	正在載入已移除的成員…
+NggramUnbanMembers	解除封鎖成員…
+NggramUnbanNone	沒有移除任何人
+NggramUnbanned	已解除封鎖 %1$s 人
+NggramUnbanning	正在解除封鎖 %1$s 人…
+NggramUnblockAll	解除封鎖所有人
+NggramUnblockAllConfirm	要解除封鎖列表中的所有人嗎？
+NggramUnblockDeleted	解除封鎖已刪除的帳號
+NggramUnblockedCount	已解除封鎖：%1$d
+NggramUndoSend	取消傳送
+NggramUndoSendA11y	訊息等待中，%1$s後傳送
+NggramUndoSendA11yUndo	取消傳送
+NggramUndoSendBubbles	在對話中顯示等待傳送的訊息
+NggramUndoSendBubblesSub	傳送前以淡化顯示，影片訊息除外。點一下即可取消或立即傳送
+NggramUndoSendChoiceInfo	按下傳送後，訊息會等待多久，讓您來得及收回。
+NggramUndoSendDiscardVideo	要捨棄這則影片訊息嗎？
+NggramUndoSendDiscardVoice	要捨棄這則語音訊息嗎？
+NggramUndoSendExclude	在這個對話中立即傳送
+NggramUndoSendFailedDraft	無法傳送給 %1$s，已儲存為草稿。
+NggramUndoSendFile	%1$d 個檔案
+NggramUndoSendFiles	%1$d 個檔案
+NggramUndoSendFilesNotSent	檔案未傳送：%1$s
+NggramUndoSendIn	%1$s後傳送
+NggramUndoSendInclude	在這個對話中延遲傳送
+NggramUndoSendInfo	文字訊息、文件和音樂會先在這部裝置上等一下再送到 Telegram，讓您來得及收回。貼圖、GIF、相片、影片、投票和排程訊息會立即傳送；語音和影片訊息也是，除非您開啟上方的開關。離開對話或應用程式時，等待中的訊息會馬上送出。
+NggramUndoSendMoreWaiting	還有 %1$d 則等待中
+NggramUndoSendNewest	只有最新的訊息會等待
+NggramUndoSendNewestSub	傳送新訊息時，前一則會立即送出
+NggramUndoSendNoteLost	有一則語音或影片訊息沒有傳送成功
+NggramUndoSendNow	立即傳送
+NggramUndoSendOffReason	請先開啟「取消傳送」
+NggramUndoSendParts	%1$d 個部分
+NggramUndoSendReplyTo	回覆 %1$s
+NggramUndoSendRestoredDraft	%1$d 則未傳送的訊息已儲存為草稿
+NggramUndoSendRestoredDrafts	%1$d 則未傳送的訊息已儲存為草稿
+NggramUndoSendRestoredHint	有一則訊息沒有傳送成功，已放回輸入框。
+NggramUndoSendSavedDraft	已儲存為 %1$s 中的草稿
+NggramUndoSendSending	正在傳送…
+NggramUndoSendSilent	無聲
+NggramUndoSendSlowMode	慢速模式：請等您的訊息送出
+NggramUndoSendUndo	復原
+NggramUndoSendVideoPreview	影片訊息，%1$s
+NggramUndoSendVoice	延遲傳送語音與影片訊息
+NggramUndoSendVoicePreview	語音訊息，%1$s
+NggramUndoSendVoiceSub	在送出前都可以捨棄
+NggramUnhideChat	取消隱藏對話
+NggramUnifiedPush	不靠 Google 的通知
+NggramUnifiedPushInfo	Telegram 會將您的通知傳送給 UnifiedPush 應用程式，再由它轉給 NGgram。如果您的手機沒有 Google Play 服務，或您不想使用它，就可以選擇這個方式。請允許該應用程式在背景執行。
+NggramUnifiedPushNone	請先安裝 ntfy 之類的 UnifiedPush 應用程式，再開啟這項功能
+NggramUnifiedPushPick	接收通知的方式
+NggramUnifiedPushSub	透過 ntfy 或其他 UnifiedPush 應用程式接收通知，而不使用 Google Play 服務
+NggramUnifiedPushVia	透過 %1$s
+NggramUnmuteTopic	取消靜音
+NggramUnpinTopic	取消置頂
+NggramUpdAppUpdates	應用程式更新
+NggramUpdAvailable	NGgram %1$s 可以下載了。
+NggramUpdBackground	在背景繼續
+NggramUpdBadFile	檔案與其 SHA-256 不符，已刪除。
+NggramUpdCancel	取消
+NggramUpdCanceled	已取消下載。
+NggramUpdChangesMany	%1$s 項變更
+NggramUpdChangesOne	%1$s 項變更
+NggramUpdCheckAgain	再次檢查
+NggramUpdCheckFailedReason	發生問題（%1$s），請稍後再試。
+NggramUpdCheckFailedTitle	無法檢查更新
+NggramUpdChecking	正在檢查檔案…
+NggramUpdCheckingInfo	只有在 SHA-256 與貼文相符時才會安裝。
+NggramUpdDone	完成
+NggramUpdDownloadAgain	重新下載
+NggramUpdDownloadedOf	%1$s / %2$s
+NggramUpdDownloading	正在下載…
+NggramUpdInstallNow	立即安裝
+NggramUpdLater	稍後
+NggramUpdLooking	正在尋找最新的貼文…
+NggramUpdNoConnection	沒有連線。請檢查您的網路並再試一次。
+NggramUpdNotStarted	下載沒有開始。請檢查您的連線並再試一次。
+NggramUpdPercentDownloaded	已下載 %1$d%%
+NggramUpdPreview	預覽更新畫面
+NggramUpdPreviewDone	預覽：沒有安裝任何內容
+NggramUpdPreviewSample	🌟 重點功能\n• 互動：對您的提及、回覆與表情回應，都集中在一處\n• 取消傳送：按下傳送後訊息會等待幾秒，讓您來得及收回\n• 報平安（對話的 ⋮ 選單）：如果您沒有準時點「我很平安」，Telegram 會傳送警示給對方\n• 稍後處理：將對話延後到指定時間或對方回覆時\n\n✨ 新增\n• 軟體更新（設定 → NGgram → 更新）：更新說明、下載和安裝都在同一張卡片\n• 彈出選單（訊息選單 → 彈出選單，預設關閉）：長按會在訊息旁直接開啟選單\n• 機器人的個人檔案 → 加入群組或頻道：一次以管理員身分加入多個對話\n• Camera X（測試工具，預設關閉）：鏡頭按鈕、夜拍、人像和 HDR\n\n🛠️ 改進\n• 對話開啟時的滑動更流暢\n\n🐞 修正\n• 快速捲動時設定頁面可能當機\n\n以 Telegram X 0.29.1.1818 為基礎。這是範例：找不到貼文。
+NggramUpdPreviewTag	預覽
+NggramUpdReady	NGgram %1$s 可以安裝了。
+NggramUpdSeeAll	查看所有變更（%1$s）
+NggramUpdSeeLess	顯示較少
+NggramUpdSelfChannel	NGgram 更新
+NggramUpdSelfCloses	NGgram 會關閉以完成更新。
+NggramUpdSelfConfirmText	Android 要求您確認更新。
+NggramUpdSelfConfirmTitle	點一下即可完成 NGgram 更新
+NggramUpdSelfDoneText	點一下即可開啟
+NggramUpdSelfDoneTitle	NGgram 已更新至 %1$s
+NggramUpdSelfInstallingText	安裝時 NGgram 會關閉，完成後會通知您。
+NggramUpdSelfInstallingTitle	正在更新 NGgram…
+NggramUpdSettings	更新設定
+NggramUpdSource	原始碼
+NggramUpdStarting	正在開始下載…
+NggramUpdStatusAvailable	有可用的更新：%1$s
+NggramUpdStatusChecking	正在檢查更新…
+NggramUpdStatusDownloading	正在下載 %1$s…
+NggramUpdStatusReady	可以安裝了：%1$s
+NggramUpdStatusUpToDate	已是最新版本 · %1$s
+NggramUpdStopped	下載已中止，請再試一次。
+NggramUpdSupport	支援
+NggramUpdTitle	軟體更新
+NggramUpdTryAgain	再試一次
+NggramUpdUpToDateCi	沒有比 NGgram %1$s 更新的 CI 版本。
+NggramUpdUpToDateOff	已關閉更新檢查。目前安裝的是 NGgram %1$s。
+NggramUpdUpToDateStable	沒有比 NGgram %1$s 更新的穩定版。
+NggramUpdUpToDateTest	沒有比 NGgram %1$s 更新的測試版本。
+NggramUpdUpToDateTitle	已是最新版本
+NggramUpdWhatsInIt	這個版本的內容如下。
+NggramUpdWhatsNew	新功能
+NggramUpdateBadFile	下載的更新與其 SHA-256 不符，已刪除。請重新下載。
+NggramUpdateChannel	更新管道
+NggramUpdateChannelCi	CI 版本
+NggramUpdateChannelCiShort	CI
+NggramUpdateChannelInfo	穩定版：僅正式發布的版本。CI 版本：每次建置的版本，較新但測試較少。關閉：不檢查。
+NggramUpdateChannelInfoTest	穩定版：僅正式發布的版本。CI：每次建置的版本，較新但測試較少。測試：您的私人測試版本。關閉：不檢查。
+NggramUpdateChannelOff	關閉
+NggramUpdateChannelStable	穩定版
+NggramUpdateChannelTest	測試版本
+NggramUpdateChannelTestShort	測試
+NggramUpdateCheckFailed	無法檢查更新：%1$s
+NggramUpdateCheckInfo	選擇管道後，NGgram 會在啟動時檢查，最多每 6 小時一次。每個檔案在安裝前都會經過驗證。
+NggramUpdateCheckInfoTest	選擇「測試」後，NGgram 會在您回到應用程式時檢查，最多每 10 分鐘一次，並使用您已加入測試頻道的帳號。每個檔案在安裝前都會經過驗證。
+NggramUpdateClose	關閉
+NggramUpdateDownload	下載
+NggramUpdateInstalled	已安裝的版本
+NggramUpdateKindCi	CI 版本
+NggramUpdateKindStable	穩定版
+NggramUpdateKindTest	測試版本
+NggramUpdateLatest	您使用的是最新版本
+NggramUpdateMode	自動下載
+NggramUpdateModeAlways	一律下載
+NggramUpdateModeAsk	先詢問
+NggramUpdateModeNever	永不下載
+NggramUpdateModeWifi	使用 Wi-Fi 時
+NggramUpdateMoreActions	更多操作
+NggramUpdateNoChangelog	這個版本沒有更新紀錄。
+NggramUpdateOpenPost	開啟貼文
+NggramUpdateWhatsNew	新功能
+NggramUpdateWhatsNewTitle	NGgram %1$s
+NggramUpdates	應用程式更新
+NggramUpdatesSummary	管道、下載、版本
+NggramUploadChannel	傳送檔案
+NggramUploadFiles	%1$d 個檔案 · %2$s
+NggramUploadSizes	%1$s / %2$s
+NggramUploadTitle	正在傳送檔案…
+NggramVideoAllowCamera	允許存取相機
+NggramVideoAllowCameraText	要開啟視訊，請在「設定」中允許 NGgram 使用相機。
+NggramVideoAnswerWith	以視訊接聽
+NggramVideoAnsweredNoCamera	已接聽，但沒有視訊。相機存取權已關閉。
+NggramVideoAudioOutput	音訊輸出：%1$s
+NggramVideoAutoHide	播放時隱藏控制項
+NggramVideoAutoHideInfo	在檢視器、對話或子母畫面中播放影片時，標題、說明文字和控制項會隨系統列一起淡出。點一下影片即可再次顯示。暫停、載入、拖曳進度、選單開啟或使用 TalkBack 時不會隱藏。
+NggramVideoAutoHideSub	3 秒後
+NggramVideoAvatar	使用影片
+NggramVideoAvatarFailed	無法設定影片大頭貼。請改用較短或較小的影片。
+NggramVideoAvatarPreparing	正在開啟影片…
+NggramVideoAvatarSlide	滑動以選擇要播放的 10 秒片段。會使用中央的正方形區域。
+NggramVideoAvatarTitle	影片大頭貼
+NggramVideoAvatarUnreadable	無法讀取這部影片。
+NggramVideoAvatarUploading	正在製作您的影片大頭貼…
+NggramVideoCall	視訊通話
+NggramVideoCallBranding	Telegram 視訊通話
+NggramVideoCameraDenied	正在以不含視訊的方式撥打。相機存取權已關閉。
+NggramVideoCameraFailed	無法啟動相機
+NggramVideoFlip	翻轉
+NggramVideoFlipToFront	切換到前置相機
+NggramVideoFlipToRear	切換到後置相機
+NggramVideoFrom	%1$s 的視訊
+NggramVideoFrontCamera	前置相機
+NggramVideoIncoming	視訊來電
+NggramVideoMoveBottomLeft	移到左下角
+NggramVideoMoveBottomRight	移到右下角
+NggramVideoMoveTopLeft	移到左上角
+NggramVideoMoveTopRight	移到右上角
+NggramVideoOff	關閉
+NggramVideoOn	開啟
+NggramVideoPaused	視訊已暫停
+NggramVideoRearCamera	後置相機
+NggramVideoRoutePhone	手機
+NggramVideoSwap	交換視訊畫面
+NggramVideoUnsupportedCalling	%1$s 無法接聽視訊通話，改以語音撥打。
+NggramVideoUnsupportedPeer	%1$s 的應用程式不支援視訊通話
+NggramVideoYours	您的視訊
+NggramViewAsMessages	以訊息檢視
+NggramViewAsTopics	以話題檢視
+NggramViewInTopic	在話題中查看
+NggramViewOncePhoto	限看一次的相片
+NggramViewOnceSend	以「限看一次」傳送
+NggramViewOnceSendX	將 %1$s 以「限看一次」傳送
+NggramViewOnceSeparate	每個項目各為一則訊息
+NggramViewOnceShort	一次
+NggramViewOnceTimer	自動銷毀計時器…
+NggramViewOnceVideo	限看一次的影片
+NggramVoiceCall	語音通話
+NggramVoicePreview	附有文字的語音訊息
+NggramVoiceTextEdit	編輯
+NggramVoiceTextFailed	無法轉為文字
+NggramVoiceTextNone	沒有聽到任何字詞
+NggramVoiceTextSend	以文字傳送
+NggramVoiceTranscribe	轉為文字
+NggramVoiceTranscribing	正在轉為文字…
+NggramW2ContactAdd	新增
+NggramW2EmojiTypeEmoji	表情符號
+NggramWaAddToWhatsApp	加入 WhatsApp
+NggramWaAdded	已加入 WhatsApp
+NggramWaAddedParts	已加入 WhatsApp：%1$s / %2$s 包
+NggramWaAlreadyAdded	已在 WhatsApp 中
+NggramWaAnimatedName	%1$s（動態）
+NggramWaAnimatedPartName	%1$s（動態 %2$s/%3$s）
+NggramWaBusy	正在為 WhatsApp 準備另一個貼圖包
+NggramWaChooseApp	要將這個貼圖包加入哪個 WhatsApp？
+NggramWaFailed	無法為 WhatsApp 準備貼圖：%1$s
+NggramWaLeftOutBoth	已略過：%1$s 張太大，%2$s 張失敗
+NggramWaLeftOutFailed	已略過：%1$s 張無法下載或轉換
+NggramWaLeftOutTooBig	已略過：%1$s 張動態貼圖，對 WhatsApp 來說太大
+NggramWaNameHint	貼圖包名稱
+NggramWaNameTitle	為貼圖包命名
+NggramWaNextPart	%1$s 沒有加入。要加入 %2$s 嗎？
+NggramWaNextPartAdd	加入
+NggramWaNotAdded	未加入 WhatsApp
+NggramWaNotEnough	準備好的貼圖不夠：WhatsApp 的貼圖包至少需要 3 張。請檢查連線並再試一次。
+NggramWaNotEnoughTooBig	剩下的貼圖不夠：WhatsApp 的貼圖包至少需要 3 張。有 %1$s 張動態貼圖對 WhatsApp 來說太大（超過 500 KB）。
+NggramWaNotInstalled	這部手機沒有安裝 WhatsApp。
+NggramWaNotStickers	只有貼圖包可以加入 WhatsApp，面具和表情符號不行。
+NggramWaOpenFailed	無法開啟 WhatsApp。請更新 WhatsApp 並再試一次。
+NggramWaPreparing	正在為 WhatsApp 準備貼圖…
+NggramWaPreparingAnimated	每張動態貼圖需要幾秒鐘
+NggramWaPreparingCount	正在為 WhatsApp 準備：%1$s / %2$s
+NggramWaPreparingKinds	%1$s 包：靜態和動態貼圖分開
+NggramWaPreparingParts	分成 %1$s 包，每包最多 30 張
+NggramWaPublisherHint	發布者（顯示在名稱下方）
+NggramWaRejected	WhatsApp 不接受 %1$s：\n%2$s
+NggramWaStop	停止
+NggramWaTooFew	WhatsApp 的貼圖包至少需要 3 張貼圖，這個貼圖包只有 %1$s 張。
+NggramWaWhatsApp	WhatsApp
+NggramWaWhatsAppBusiness	WhatsApp Business
+NggramWallpaper	背景
+NggramWallpaperNone	無背景
+NggramWelcomeActivityInfo	所有對話中對您的提及、回覆與表情回應，都集中在一處。
+NggramWelcomeCheckInInfo	在對話的 ⋮ 選單中設定您何時回來。如果您沒有準時點「我很平安」，即使手機關機，Telegram 也會傳送警示給對方。
+NggramWelcomeGotIt	知道了
+NggramWelcomeIntro	最重要的新功能，現在就試試看。
+NggramWelcomeIntroNotes	這個版本的新功能如下。
+NggramWelcomeLaterInfo	將對話延後到指定時間或對方回覆時，也可以為任何訊息設定提醒。
+NggramWelcomePreview	預覽歡迎畫面
+NggramWelcomeTitle	歡迎使用 NGgram %1$s
+NggramWelcomeTryIt	試試看
+NggramWelcomeUndoSendInfo	按下傳送後，訊息會等待幾秒，讓您在對方收到前收回。選擇等待時間即可開啟。
+NggramWhatsNew	新功能
+NggramWhatsNewIntro	點大部分的項目會開啟該功能。NGgram 的所有功能都在「認識 NGgram」中。
+NggramWhatsNewOutro	之後可以在「設定」的「關於」中再次找到這份列表。
+NggramWnAccounts	帳號切換動畫
+NggramWnAccountsText	您點的大頭貼會放大成它的對話列表。
+NggramWnAttach	全新的附件選單
+NggramWnAttachText	滑動切換分頁。可以直接在那裡建立投票，使用 Telegram Premium 還能建立待辦清單。
+NggramWnBefore	先前的更新
+NggramWnChatStyle	對話樣式
+NggramWnChatStyleText	背景、文字大小、貼圖、氣泡和大頭貼都在同一頁，並有對話即時顯示每項變更。
+NggramWnEditor	全新的相片編輯器
+NggramWnEditorText	裁切、色彩、繪圖、文字、貼圖和去背，全部集中在一處。
+NggramWnFace	把臉變成表情符號
+NggramWnFaceText	用自己的圖片製作貼圖包和表情符號包。將表情符號傳送給他人需要 Telegram Premium。
+NggramWnFeed	重新設計的動態消息與互動
+NggramWnFeedText	更大的圖片、可滑動的相簿，並以顏色和形狀標示新內容。
+NggramWnFinger	以指紋開啟隱藏的對話
+NggramWnFingerText	預設關閉。密碼仍然可以使用。
+NggramWnFonts	自己的字型
+NggramWnFontsText	新增 TTF、OTF 或整個 ZIP。
+NggramWnFrame	就是那一刻
+NggramWnFrameText	暫停影片，在它的 ⋮ 選單中複製或儲存畫面。
+NggramWnFrosted	毛玻璃效果
+NggramWnFrostedText	您的對話會透過工具列、選單和輸入框隱約顯現。預設關閉。
+NggramWnGestures	可以試用的手勢
+NggramWnGesturesText	直接在頁面上滑動和點兩下訊息。
+NggramWnGhost	幽靈模式的兩面
+NggramWnGhostText	左邊是您做的事，右邊是對方看到的。
+NggramWnGlass	毛玻璃效果更輕盈，也用在更多地方
+NggramWnGlassText	底部面板、卡片和 XDrive 也會透出您的對話。
+NggramWnGrid	相片大小隨您調整
+NggramWnGridText	在相片格狀檢視中用兩指縮放，讓縮圖變大或變小。
+NggramWnGuide	認識 NGgram
+NggramWnGuideText	簡短的導覽，以及 NGgram 所有功能的列表。
+NggramWnHold	長按、滑動、放開
+NggramWnHoldText	選單、資料夾和排程時間會在您的手指下開啟。滑到其中一個上再放開。
+NggramWnLanguages	用你的語言使用 NGgram
+NggramWnLanguagesText	自有的設定、選單和提示提供 33 種語言。新增烏爾都語。
+NggramWnLinks	設定的連結
+NggramWnLinksText	長按 NGgram 設定中的任一列，即可複製它的連結。
+NggramWnLive	看得見的設定
+NggramWnLiveText	頁面頂端有小型的即時畫面。切換開關，馬上就能看到變化。
+NggramWnLoading	會動的圖形
+NggramWnLoadingText	切換淺色和深色時會從圖形中展開，載入時也有圖形轉動。
+NggramWnMatch	配合圖示包
+NggramWnMatchText	大頭貼和載入圖形會使用圖示的形狀。
+NggramWnMenus	更精簡的選單，由您安排
+NggramWnMenusText	最常用的在頂端。在開啟的選單中長按選項，即可移動或隱藏。
+NggramWnNight	色彩與夜間模式
+NggramWnNightText	淺色或深色可以手動切換，也可以依排程、日落或手機的光線感應器切換。
+NggramWnNow	0.31.0 的新功能
+NggramWnPictures	輸入框中的圖片
+NggramWnPicturesText	將圖片加入文字，看過整則訊息再傳送。
+NggramWnPreviews	相片預覽
+NggramWnPreviewsText	對話列表會顯示最後一張相片、影片或 GIF。
+NggramWnQuick	快速結果
+NggramWnQuickText	輸入 =12*7、100 usd in eur 或 time in Tokyo，答案立刻出現。
+NggramWnSettings	全新的設定頁面
+NggramWnSettingsText	頂端有快速開關，可用列表或卡片顯示。每個頁面都從它的卡片展開。
+NggramWnShapes	有造型的大頭貼
+NggramWnShapesText	餅乾、四葉草、愛心，或每個對話都不一樣。
+NggramWnSing	跟著唱
+NggramWnSingText	您語言的歌詞，以及發音方式。
+NggramWnStickers	不顯示來源的貼圖
+NggramWnStickersText	小貼圖上的時間也可以淡出。
+NggramWnSupport	支持 NGgram
+NggramWnSupportText	最有幫助的支持方式，以及開發者的其他應用程式。
+NggramWnSwipe	向左滑動對話
+NggramWnSwipeText	封存、標示為已讀、置頂、靜音或刪除，由您選擇。
+NggramWnTint	大頭貼換上您的顏色
+NggramWnTintText	大頭貼可以套用主題的顏色。
+NggramWnTopics	話題與社群
+NggramWnTopicsText	一次選取多個話題，在機器人中也能查看話題，還能經營自己的社群。
+NggramWordEmoji	依字詞建議表情符號
+NggramWordEmojiSub	在短訊息的結尾輸入「愛」之類的字詞時，會建議對應的表情符號
+NggramWordFilters	字詞過濾
+NggramXDrive	XDrive
+NggramXDriveAddToFolder	加入資料夾
+NggramXDriveAddedTo	已加入「%1$s」
+NggramXDriveAiFailed	%1$s 停止回應，因此其餘內容已用快速規則分類。
+NggramXDriveAiFailedWhy	%1$s 停止回應（%2$s），因此其餘內容已用快速規則分類。
+NggramXDriveAiNaming	%1$s 正在讀取樣本…
+NggramXDriveAiSorting	%1$s 正在分類：%2$s / %3$s
+NggramXDriveAll	全部
+NggramXDriveAllFolders	顯示全部 %1$d 個資料夾
+NggramXDriveAudio	音訊
+NggramXDriveAutoSort	自動將新儲存的內容分類到資料夾
+NggramXDriveAutoSortSub	收據、程式碼、地點和其他明確的主題會直接放進對應的資料夾
+NggramXDriveBack	返回
+NggramXDriveByChat	依對話分類的 XDrive
+NggramXDriveChooseFolder	選擇資料夾
+NggramXDriveClear	刪除 XDrive 中的所有內容
+NggramXDriveClearConfirm	確定要清除整個 **XDrive** 嗎？此操作無法復原。
+NggramXDriveClearSecondaryConfirm	**請再次確認。**\n\n這會刪除 **XDrive 中的所有內容**，而且無法還原。
+NggramXDriveClearSelection	清除選取
+NggramXDriveClose	關閉
+NggramXDriveCloseMenu	關閉選單
+NggramXDriveCloudBadAnswer	XDrive 無法讀取回應內容
+NggramXDriveCloudBadKey	金鑰包含無法傳送的字元
+NggramXDriveCloudBadUrl	基礎網址不是可以連線的網址
+NggramXDriveCloudBaseUrl	基礎網址
+NggramXDriveCloudChange	變更
+NggramXDriveCloudClaude	Claude
+NggramXDriveCloudClaudeHelp	請在 console.anthropic.com 的「API keys」中建立金鑰。
+NggramXDriveCloudDeclined	%1$s 拒絕分類這些項目
+NggramXDriveCloudGemini	Gemini
+NggramXDriveCloudGeminiHelp	請在 aistudio.google.com 的「Get API key」中建立免費金鑰。
+NggramXDriveCloudKey	API 金鑰
+NggramXDriveCloudKeyInfo	您的金鑰會留在這部手機上，保存在 NGgram 自己的儲存空間中。只有在您分類 XDrive 時才會使用，而且 XDrive 每次都會先詢問。
+NggramXDriveCloudKeyInvalid	金鑰只包含一般字母、數字和符號：請重新複製
+NggramXDriveCloudModel	模型
+NggramXDriveCloudOpenAi	與 OpenAI 相容
+NggramXDriveCloudOpenAiHelp	OpenAI、OpenRouter、Groq、DeepSeek 或您自己的伺服器：輸入基礎網址、您的金鑰和模型名稱。
+NggramXDriveCloudRemove	移除金鑰
+NggramXDriveCloudTitle	雲端 AI
+NggramXDriveCloudUrlInvalid	請輸入完整網址，例如 https://openrouter.ai/api/v1
+NggramXDriveConsentRules	改用快速規則
+NggramXDriveConsentSample	傳送內容的範例
+NggramXDriveConsentSend	傳送並分類
+NggramXDriveConsentText	XDrive 會以您的金鑰將 %1$s 的簡短描述傳送到 %2$s：訊息文字（前 120 個字元）、說明文字、檔案名稱和連結標題。絕不傳送檔案或相片。號碼、電子郵件地址和代碼會遮住，快速規則已分類的內容（例如密碼）也不會傳送。
+NggramXDriveConsentTitle	要傳送到 %1$s 嗎？
+NggramXDriveConsentWaiting	等待您同意傳送到 %1$s
+NggramXDriveCopied	已複製
+NggramXDriveCopyFailed	無法複製
+NggramXDriveCreate	建立
+NggramXDriveDeleteConfirm	確定要刪除整個 **XDrive** 嗎？此操作無法復原。
+NggramXDriveDeleteFolder	刪除資料夾
+NggramXDriveDeleteFolderConfirm	要刪除資料夾「%1$s」嗎？其中的訊息會留在 XDrive 中。
+NggramXDriveDeleteMany	要從 XDrive 永久刪除 %1$s 嗎？
+NggramXDriveDeleteOne	要從 XDrive 永久刪除嗎？
+NggramXDriveDeselect	取消選取
+NggramXDriveDoneText	%1$s已放進 %2$s。
+NggramXDriveDoneTitle	XDrive 已整理完成
+NggramXDriveDownloadStop	停止下載
+NggramXDriveDownloading	正在下載…
+NggramXDriveDropHere	拖放到資料夾
+NggramXDriveEmpty	這裡還沒有內容。
+NggramXDriveEngineChecking	正在檢查這部手機…
+NggramXDriveEngineCloud	雲端 AI（您的金鑰）
+NggramXDriveEngineCloudInfo	Claude、Gemini 或與 OpenAI 相容的服務，使用您自己的 API 金鑰。XDrive 在傳送任何內容前都會先詢問。
+NggramXDriveEngineCloudSet	%1$s · %2$s。XDrive 在傳送任何內容前都會先詢問。
+NggramXDriveEngineNano	裝置端 AI
+NggramXDriveEngineNanoDownload	Gemini Nano。Android 只需下載一次（建議使用 Wi-Fi），之後就會留在手機上。保護隱私：任何內容都不會離開手機。
+NggramXDriveEngineNanoName	Gemini Nano
+NggramXDriveEngineNanoNo	這部手機沒有 Gemini Nano。
+NggramXDriveEngineNanoReady	這部手機上的 Gemini Nano。保護隱私：任何內容都不會離開手機。
+NggramXDriveEngineRules	快速規則
+NggramXDriveEngineRulesInfo	立即完成：依關鍵字、網站和檔案類型。同樣保護隱私。
+NggramXDriveFewerFolders	顯示較少資料夾
+NggramXDriveFiles	檔案
+NggramXDriveFolderDeleted	資料夾「%1$s」已刪除
+NggramXDriveFolderEmoji	資料夾表情符號
+NggramXDriveFolderEmojiHint	一個表情符號
+NggramXDriveFolderEmpty	這個資料夾是空的
+NggramXDriveFolderEmptyInfo	上傳內容到這裡，或在 XDrive 中長按項目並拖曳到這個資料夾。
+NggramXDriveFolderExists	已經有名為「%1$s」的資料夾。
+NggramXDriveFolderIcon	資料夾圖示
+NggramXDriveFolderMenu	%1$s 的選項
+NggramXDriveFolderName	資料夾名稱
+NggramXDriveFromChats	來自對話
+NggramXDriveHidden	密碼或登入資訊
+NggramXDriveHiddenInfo	點一下即可查看 · %1$s
+NggramXDriveHideItems	隱藏
+NggramXDriveHideKey	隱藏金鑰
+NggramXDriveHideSecrets	隱藏密碼和登入資訊
+NggramXDriveHideSecretsSub	看起來像密碼或登入資訊的筆記，不會在列表中顯示文字。點一下即可查看。
+NggramXDriveIconApps	應用程式
+NggramXDriveIconArchive	封存
+NggramXDriveIconArticle	文章
+NggramXDriveIconBook	書籍
+NggramXDriveIconCar	汽車
+NggramXDriveIconChat	對話
+NggramXDriveIconCode	程式碼
+NggramXDriveIconContact	聯絡人
+NggramXDriveIconDocument	文件
+NggramXDriveIconFitness	健身
+NggramXDriveIconFlight	旅行
+NggramXDriveIconFolder	資料夾
+NggramXDriveIconFood	美食
+NggramXDriveIconGame	遊戲
+NggramXDriveIconHeart	最愛
+NggramXDriveIconHome	住家
+NggramXDriveIconIdea	點子
+NggramXDriveIconKey	鑰匙
+NggramXDriveIconLink	連結
+NggramXDriveIconMovie	電影
+NggramXDriveIconMusic	音樂
+NggramXDriveIconPayments	金錢
+NggramXDriveIconPeople	人物
+NggramXDriveIconPhoto	相片
+NggramXDriveIconPlace	地點
+NggramXDriveIconReceipt	收據
+NggramXDriveIconSchool	學習
+NggramXDriveIconSecurity	安全
+NggramXDriveIconShopping	購物
+NggramXDriveIconStar	星形
+NggramXDriveIconTodo	待辦
+NggramXDriveIconWeb	網路
+NggramXDriveIconWork	工作
+NggramXDriveIndexCaption	XDrive 資料夾：NGgram 將您的資料夾保存在這個檔案中，請保留它。
+NggramXDriveIndexPreview	資料夾已更新
+NggramXDriveInfo	XDrive 就是整理過的「儲存的訊息」：其中的內容不會改變。資料夾保存在該對話中的一個小檔案（xdrive-folders.json），因此您的其他裝置也能使用；其他 Telegram 應用程式會將它顯示為檔案。
+NggramXDriveItemsMany	%1$s 個項目
+NggramXDriveItemsOne	%1$s 個項目
+NggramXDriveKeepsGoing	您可以離開這個頁面：只要 NGgram 開啟就會繼續。
+NggramXDriveKindGif	GIF
+NggramXDriveKindPhoto	相片
+NggramXDriveKindVideo	影片
+NggramXDriveLaterNo	XDrive 無法等待回覆
+NggramXDriveLinks	連結
+NggramXDriveLoadFailed	無法載入 XDrive。請檢查您的連線。
+NggramXDriveMedia	媒體
+NggramXDriveMore	更多選項
+NggramXDriveMoreFailed	無法載入其餘內容。
+NggramXDriveMoveTo	移到資料夾
+NggramXDriveMovedTo	已移到「%1$s」
+NggramXDriveNanoDownloadFailed	無法下載 Gemini Nano，因此已用快速規則分類 XDrive。請稍後再試，建議使用 Wi-Fi。
+NggramXDriveNanoDownloadFailedWhy	無法下載 Gemini Nano（%1$s），因此已用快速規則分類 XDrive。請稍後再試，建議使用 Wi-Fi。
+NggramXDriveNanoDownloading	正在下載 Gemini Nano…
+NggramXDriveNanoDownloadingInfo	裝置端表示 Gemini Nano 直接在這部手機上執行，XDrive 的內容不會傳送到任何地方。Android 只會下載模型一次，之後供所有應用程式使用。您可以現在先用快速規則分類，下次再使用 Gemini Nano。
+NggramXDriveNanoDownloadingSize	正在下載 Gemini Nano：%1$s / %2$s
+NggramXDriveNanoStarting	正在啟動 Gemini Nano…
+NggramXDriveNanoUnavailable	這部手機上的 Gemini Nano 還沒準備好，因此已用快速規則分類 XDrive。
+NggramXDriveNavSub	開啟您的雲端硬碟
+NggramXDriveNeedsOn	需要開啟 XDrive
+NggramXDriveNew	新增
+NggramXDriveNewFolder	新增資料夾
+NggramXDriveNewNote	新筆記
+NggramXDriveNoResults	XDrive 中沒有相符的內容。
+NggramXDriveNote	筆記
+NggramXDriveNoteEdit	編輯筆記
+NggramXDriveNoteFailed	無法儲存筆記：%1$s
+NggramXDriveNoteGone	這則筆記已刪除。
+NggramXDriveNoteHint	寫筆記
+NggramXDriveNoteLeave	要離開而不儲存嗎？
+NggramXDriveNoteLong	超出 %1$s 個字元
+NggramXDriveNotes	筆記
+NggramXDriveNothingFound	快速規則這次沒有找到可建議的資料夾。
+NggramXDriveNothingToSave	只有相片、影片和檔案可以儲存到手機
+NggramXDriveNothingToSort	沒有需要分類的內容：全部都已在資料夾中，或沒有可供判斷的文字。
+NggramXDriveOpenChat	以對話開啟
+NggramXDriveOpenItem	開啟
+NggramXDriveOpenXDrive	XDrive
+NggramXDriveOpensChat	以對話開啟「儲存的訊息」
+NggramXDriveOpensChatInfo	先開啟經典的「儲存的訊息」對話；點頂端的雲朵按鈕即可進入 XDrive
+NggramXDriveOrganize	用 AI 整理
+NggramXDriveOrganizeHint	用 AI 將 XDrive 分類到資料夾。在您同意前不會移動任何內容。
+NggramXDriveOrganizeStart	開始
+NggramXDriveOrganizeText	NGgram 會讀取 XDrive 中的文字（訊息文字、說明文字、檔案名稱和連結，絕不讀取相片），並為還沒放進資料夾的內容建議資料夾。
+NggramXDriveOrganizeTitle	將 XDrive 分類到資料夾
+NggramXDriveOutOfFolder	從資料夾中取出
+NggramXDrivePageSub	把「儲存的訊息」當雲端硬碟，用資料夾整理
+NggramXDrivePasteFailed	無法讀取複製的內容。請重新複製後再試一次。
+NggramXDrivePasteFile	貼上檔案
+NggramXDrivePastePhoto	貼上相片
+NggramXDrivePasteText	貼上為筆記
+NggramXDrivePasteVideo	貼上影片
+NggramXDrivePreview	依您的選擇顯示的「儲存的訊息」
+NggramXDriveReadingNow	正在讀取 XDrive… %1$s
+NggramXDriveReadyToReview	您的新資料夾已準備好，可以查看了。
+NggramXDriveRemoveFromFolder	從資料夾移除
+NggramXDriveRename	重新命名
+NggramXDriveRetry	再試一次
+NggramXDriveReview	查看
+NggramXDriveReviewApply	將 %1$s放進資料夾
+NggramXDriveReviewExisting	放進您現有的資料夾
+NggramXDriveReviewInfo	點名稱可重新命名，關閉不需要的資料夾，或開啟資料夾來排除項目。
+NggramXDriveReviewLeft	%1$s會留在原處，不放進資料夾。
+NggramXDriveReviewTitle	%1$s，共 %2$s
+NggramXDriveSaveChange	變更
+NggramXDriveSaveFailed	無法儲存資料夾：%1$s
+NggramXDriveSaveFolder	選擇資料夾
+NggramXDriveSaveToPhone	儲存到手機
+NggramXDriveSaveUnsorted	不放入資料夾
+NggramXDriveSaveWhere	要儲存到哪個資料夾？
+NggramXDriveSavedIn	已儲存到 XDrive 的「%1$s」
+NggramXDriveSearch	搜尋 XDrive
+NggramXDriveSearchIn	在 %1$s 中搜尋
+NggramXDriveSeeFolders	查看資料夾
+NggramXDriveSelect	選取
+NggramXDriveSelectAll	全選
+NggramXDriveSelected	已選取 %1$s 個
+NggramXDriveSend	儲存筆記
+NggramXDriveSettings	XDrive 設定
+NggramXDriveShareTarget	XDrive
+NggramXDriveShort	XDrive
+NggramXDriveShowInChat	在對話中顯示
+NggramXDriveShowItems	顯示要放入的項目
+NggramXDriveShowKey	顯示金鑰
+NggramXDriveSort	排序
+NggramXDriveSortDate	最新優先
+NggramXDriveSortName	名稱
+NggramXDriveSortSize	大小
+NggramXDriveSortingNow	正在分類…
+NggramXDriveStart	您的雲端硬碟是空的
+NggramXDriveStartInfo	在下方寫點什麼，或點 + 加入相片和檔案。您從對話中儲存的內容也會出現在這裡。
+NggramXDriveStartOver	重新開始
+NggramXDriveSubtitle	您的雲端硬碟
+NggramXDriveSwitchingToRules	正在切換到快速規則…
+NggramXDriveTakenOut	已從資料夾中取出
+NggramXDriveTopicAccounts	密碼與登入資訊
+NggramXDriveTopicApps	應用程式
+NggramXDriveTopicArchives	壓縮檔
+NggramXDriveTopicCode	程式碼
+NggramXDriveTopicContacts	聯絡人
+NggramXDriveTopicDocuments	文件
+NggramXDriveTopicPlaces	地點
+NggramXDriveTopicReading	想讀的內容
+NggramXDriveTopicReceipts	收據與帳單
+NggramXDriveTopicShopping	購物
+NggramXDriveTopicSocial	貼文
+NggramXDriveTopicTodo	清單與待辦
+NggramXDriveTopicTravel	旅行
+NggramXDriveTopicWatch	想看的影片
+NggramXDriveUndo	復原
+NggramXDriveUploadFailed	無法上傳「%1$s」
+NggramXDriveUploadFiles	上傳檔案
+NggramXDriveUploadMedia	相片和影片
+NggramXDriveUploadOf	%1$s / %2$s
+NggramXDriveUploadRemove	移除
+NggramXDriveUploadStop	停止上傳
+NggramXDriveUploadWaiting	等待上傳
+NggramXDriveUploading	正在將 %1$s 上傳到 XDrive…
+NggramXDriveUse	使用 XDrive
+NggramXDriveUseEmoji	改用表情符號
+NggramXDriveUseRulesNow	立即使用快速規則
+NggramXDriveUseSub	「儲存的訊息」會有資料夾、搜尋和專屬名稱。關閉時：一般的「儲存的訊息」。
+NggramXDriveViewGrid	格狀檢視
+NggramXDriveViewList	列表檢視
+NggramXDriveVoiceOne	語音訊息
+NggramXDriveWrite	寫筆記
+NggramXDriveWriteIn	寫到「%1$s」
+NggramZalgoFilter	清理亂碼般的文字
+NggramZalgoFilterSub	疊滿符號的字母（zalgo 文字）只會保留兩個符號，不再蓋到其他行
+nggram_login_AuthRestart	登入流程必須重新開始，請再試一次。
+nggram_login_AuthRestartNewCode	登入流程必須重新開始。正在傳送新的驗證碼…
+nggram_login_CantAccessEmail	無法再使用這個電子郵件嗎？您可以重設它，改用傳送到您電話號碼的驗證碼登入。
+nggram_login_CantAccessEmailLink	無法使用這個電子郵件？
+nggram_login_EmailCodeExpired	這個驗證碼已過期，請重新取得。
+nggram_login_EmailCodeResent	驗證碼已重新傳送。請檢查收件匣和垃圾郵件資料夾。
+nggram_login_EmailInvalid	這個電子郵件地址無效。
+nggram_login_EmailNotAllowed	無法使用這個電子郵件登入，請試試其他電子郵件。
+nggram_login_EmailSupport	寄電子郵件給 Telegram 客服
+nggram_login_NextCodeCall	以電話取得驗證碼
+nggram_login_NextCodeFragment	在 Fragment 取得驗證碼
+nggram_login_NextCodeIn	%1$s（%2$s後）
+nggram_login_NextCodeMissedCall	以未接來電取得驗證碼
+nggram_login_NextCodeOther	以其他方式取得驗證碼
+nggram_login_NextCodeSms	以簡訊取得驗證碼
+nggram_login_NextCodeTelegram	在 Telegram 取得驗證碼
+nggram_login_NoCodeHelp	Telegram 目前沒有其他方式可以傳送這個驗證碼。請在已登入的手機上以 QR 碼登入，或向 Telegram 客服尋求協助。
+nggram_login_NoCodeWait	計時結束後，您可以用其他方式取得驗證碼，也可以在已登入的手機上以 QR 碼登入。
+nggram_login_NotifyContactsJoined	告訴我的聯絡人我加入了 Telegram
+nggram_login_PhoneCodeEmpty	請輸入驗證碼。
+nggram_login_PhoneCodeExpired	這個驗證碼已過期。請點「傳送新的驗證碼」重新取得。
+nggram_login_PhoneCodeExpiredBack	這個驗證碼已過期。請返回並重新輸入您的電話號碼。
+nggram_login_PhoneCodeExpiredShort	這個驗證碼已過期，請重新取得。
+nggram_login_PhoneCodeSent	新的驗證碼已傳送。
+nggram_login_PhoneNumberFlood	這個號碼的登入嘗試次數過多，請稍後再試。
+nggram_login_PhoneNumberUnoccupied	沒有 Telegram 帳號使用這個電話號碼。
+nggram_login_PhonePasswordFlood	密碼嘗試次數過多，請稍後再試。
+nggram_login_PremiumRequired	Telegram 要求先訂閱 **Telegram Premium**，這個號碼才能登入。\n\nNGgram 無法販售訂閱。請在官方 Telegram 應用程式中購買，再用同一個號碼在這裡登入。
+nggram_login_PremiumRequiredDays	Telegram 要求先訂閱 **Telegram Premium**，這個號碼才能登入。購買後可獲得 %1$s的 Premium。\n\nNGgram 無法販售訂閱。請在官方 Telegram 應用程式中購買，再用同一個號碼在這裡登入。
+nggram_login_PremiumSupport	聯絡客服
+nggram_login_PremiumSupportText	我想用電話號碼 %1$s 登入，但 Telegram 要求我先購買 Telegram Premium。\n\n%2$s
+nggram_login_PremiumSupportTextNoPhone	我想登入，但 Telegram 要求我先購買 Telegram Premium。\n\n%1$s
+nggram_login_QrButton	以 QR 碼登入
+nggram_login_QrDuplicateAccount	這個帳號已經新增過，已切換到該帳號。
+nggram_login_QrEnded	QR 碼登入已結束，請再試一次。
+nggram_login_QrInstead	改用電話號碼登入
+nggram_login_QrNoApp	這部手機上沒有可以開啟此連結的 Telegram 應用程式。
+nggram_login_QrNotReady	QR 碼還沒準備好，請稍後再試。
+nggram_login_QrOpenApp	在這部手機的 Telegram 中開啟
+nggram_login_QrOpenAppHint	開啟這部手機上的 Telegram 應用程式，並請它讓 NGgram 登入。
+nggram_login_QrPleaseWait	請稍候，正在產生 QR 碼…
+nggram_login_QrRefresh	QR 碼會自動更新。掃描前請保持這個畫面開啟。
+nggram_login_QrSave	儲存 QR 碼
+nggram_login_QrSaveFailed	無法儲存 QR 碼。
+nggram_login_QrSaveHint	QR 碼經常變更，因此儲存或分享的圖片很快就會失效。
+nggram_login_QrSaved	QR 碼已儲存到 %1$s
+nggram_login_QrScanned	已掃描 QR 碼。請在下一個畫面繼續。
+nggram_login_QrShare	分享 QR 碼
+nggram_login_QrSteps	1. 在已登入的手機上開啟 Telegram。\n2. 前往「設定」→「裝置」→「連結桌面裝置」。\n3. 將相機對準這個 QR 碼。
+nggram_login_QrTitle	QR 碼登入
+nggram_login_ResendEmailCode	重新傳送驗證碼
+nggram_login_ResendEmailCodeFailed	無法從這裡傳送新的驗證碼。請返回並重新輸入您的電話號碼來取得。
+nggram_login_ResendEmailCodeIn	%1$s後可重新傳送驗證碼
+nggram_login_ResetAccount	重設帳號
+nggram_login_ResetAccountDone	帳號已刪除。您可以用這個號碼重新註冊。
+nggram_login_ResetAccountInfo	重設會刪除您的 Telegram 帳號，包括所有對話、訊息和聯絡人。此操作無法復原。之後您可以用同一個號碼重新註冊。\n\n如果帳號仍在使用中，為了您的安全，Telegram 可能會要求您先等待最多 7 天。
+nggram_login_ResetAccountRecentConfirm	已有登入這個帳號的裝置取消了重設。請在 7 天後再試。
+nggram_login_ResetAccountTypePhone	請輸入這個帳號的電話號碼或 %1$s 以確認
+nggram_login_ResetAccountTypeWord	請輸入 %1$s 以確認
+nggram_login_ResetAccountWait	這個帳號受密碼保護且仍在使用中，因此 Telegram 會在 %1$s後才允許您重設。屆時請回來再點一次「重設帳號」。
+nggram_login_ResetAccountWord	重設
+nggram_login_ResetEmailAfter	重設電子郵件（需要 %1$s）
+nggram_login_ResetEmailAfterInfo	這個帳號的登入用電子郵件會在 %1$s後移除。之後您就能用傳送到電話號碼的驗證碼登入。在那之前，驗證碼仍會傳送到這個電子郵件。
+nggram_login_ResetEmailCheck	再次檢查
+nggram_login_ResetEmailConfirm	重設電子郵件
+nggram_login_ResetEmailNotYet	還無法重設電子郵件，請在 %1$s後再試。
+nggram_login_ResetEmailNow	立即重設電子郵件
+nggram_login_ResetEmailNowInfo	這個帳號的登入用電子郵件會移除，Telegram 會改將登入驗證碼傳送到您的電話號碼。
+nggram_login_ResetEmailPending	電子郵件將在 %1$s後重設
+nggram_login_ResetEmailReady	等待時間已結束。請點「無法使用這個電子郵件？」，再點「再次檢查」。
+nggram_login_ResetEmailRequested	已提出重設要求。等待時間結束後請再回來。
+nggram_login_SendCodeUnavailable	Telegram 目前無法以其他方式傳送驗證碼。請試試 QR 碼登入。
+nggram_login_SendNewCode	傳送新的驗證碼
+nggram_login_SentAccountEmailCode	我們已將登入驗證碼傳送到這個帳號的登入用電子郵件 %1$s。
+nggram_login_SentEmailCodeNoAddress	我們已將驗證碼傳送到您的電子郵件。
+nggram_login_SentSetupEmailCode	我們已將驗證碼傳送到 %1$s。輸入驗證碼即可將它設為登入用電子郵件。
+nggram_login_SentSetupEmailCodeNoAddress	我們已將驗證碼傳送到您的新電子郵件。輸入驗證碼即可將它設為登入用電子郵件。
+nggram_login_SetupEmailInfo	Telegram 需要為這個帳號設定登入用電子郵件。您的登入驗證碼會傳送到那裡。
+nggram_login_TaskAlreadyExists	這個請求已經傳送，請等待完成。
+nggram_login_UpdateAppToLogin	Telegram 目前封鎖了來自這個應用程式的登入。請試試 QR 碼登入。
+nggram_login_UseDifferentEmail	使用其他電子郵件
+nggram_login_UseDifferentNumber	使用其他號碼
+nggram_login_VerificationFailed	Telegram 無法驗證這個應用程式。請試試 QR 碼登入，或以其他方式取得驗證碼。

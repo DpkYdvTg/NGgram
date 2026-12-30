@@ -1,0 +1,29 @@
+.DS_Store
+
+.gradle
+.kotlin
+.idea
+
+build
+.cxx
+.externalNativeBuild
+obj
+
+*.apk
+*.iml
+
+/builds
+
+/captures
+/local.properties
+
+libc++_shared.so
+
+# NGgram
+__pycache__/
+*.pyc
+# notes and plans kept locally
+/docs/nggram/
+# preview renders of the icon pack tools
+/tools/nggram/icon_packs/maps/_sheet_*
+/tools/nggram/icon_packs/batches/_preview_*

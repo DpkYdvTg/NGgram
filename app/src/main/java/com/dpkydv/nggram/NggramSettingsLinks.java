@@ -1,0 +1,86 @@
+/*
+ * This file is a part of NGgram, a fork of Telegram X
+ *
+ * This program is free software: you can redistribute it and/or modify
+ * it under the terms of the GNU General Public License as published by
+ * the Free Software Foundation, either version 3 of the License, or
+ * (at your option) any later version.
+ *
+ * You should have received a copy of the GNU General Public License
+ * along with this program. If not, see <https://www.gnu.org/licenses/>.
+ */
+package com.dpkydv.nggram;
+
+import androidx.annotation.Nullable;
+
+import com.dpkydv.nggram.compose.NggramSettingsPages;
+
+import org.thunderdog.challegram.R;
+import org.thunderdog.challegram.navigation.NavigationController;
+import org.thunderdog.challegram.navigation.ViewController;
+import org.thunderdog.challegram.ui.SettingsController;
+
+/**
+ * One Settings: rows that open a page from inside another one (Calls, Activity, Keyword alerts and Check In in Notifications, Filters and Saved
+ * history in Privacy, Translation in Language, Backup in Advanced, Media, links and camera and Stickers and emoji in Chats
+ * and messages), so the main page has one row per group.
+ */
+public final class NggramSettingsLinks {
+  private NggramSettingsLinks () { }
+
+  /** Opens the page of a link row; false when [id] isn't one. */
+  public static boolean open (ViewController<?> c, int id) {
+    int section;
+    if (id == R.id.btn_nggramSectionFilters) {
+      section = NggramSettingsController.SECTION_FILTERS;
+    } else if (id == R.id.btn_nggramSectionHistory) {
+      section = NggramSettingsController.SECTION_HISTORY;
+    } else if (id == R.id.btn_nggramSectionActivity) {
+      section = NggramSettingsController.SECTION_ACTIVITY;
+    } else if (id == R.id.btn_nggramSectionCheckIn) {
+      section = NggramSettingsController.SECTION_CHECK_IN;
+    } else if (id == R.id.btn_nggramSectionKeywords) {
+      section = NggramSettingsController.SECTION_KEYWORDS;
+    } else if (id == R.id.btn_nggramSectionTranslation) {
+      section = NggramSettingsController.SECTION_TRANSLATION;
+    } else if (id == R.id.btn_nggramSectionBackup) {
+      section = NggramSettingsController.SECTION_BACKUP;
+    } else if (id == R.id.btn_nggramLogsShare) {
+      // The privacy note first, then the file and the share sheet (nothing is uploaded by itself)
+      c.showOptions(org.thunderdog.challegram.core.Lang.getString(R.string.NggramLogsShareConfirmText),
+        new int[] {R.id.btn_nggramLogsShare, R.id.btn_cancel},
+        new String[] {org.thunderdog.challegram.core.Lang.getString(R.string.NggramLogsShareAction), org.thunderdog.challegram.core.Lang.getString(R.string.Cancel)},
+        null, new int[] {R.drawable.baseline_share_24, R.drawable.baseline_cancel_24}, (itemView, optionId) -> {
+          if (optionId == R.id.btn_nggramLogsShare) {
+            NggramLogs.share(c);
+          }
+          return true;
+        });
+      return true;
+    } else if (id == R.id.btn_nggramLinkCalls) {
+      c.tdlib().ui().openCallSettings(c);
+      return true;
+    } else if (id == R.id.btn_nggramLinkChatOptions) {
+      c.navigateTo(com.dpkydv.nggram.search.TgxSearchOpen.chatOptions(c.context(), c.tdlib()));
+      return true;
+    } else if (id == R.id.btn_nggramLinkStickers) {
+      c.navigateTo(com.dpkydv.nggram.search.TgxSearchOpen.stickers(c.context(), c.tdlib(), findSettings(c)));
+      return true;
+    } else {
+      return false;
+    }
+    c.navigateTo(NggramSettingsPages.open(c.context(), c.tdlib(), section));
+    return true;
+  }
+
+  /** The Settings page under [c] (Stickers and emoji gets its sticker sets from it), or null. */
+  @Nullable
+  public static SettingsController findSettings (ViewController<?> c) {
+    NavigationController navigation = c.context().navigation();
+    if (navigation == null) {
+      return null;
+    }
+    ViewController<?> found = navigation.getStack().findLastById(R.id.controller_settings);
+    return found instanceof SettingsController && !found.isDestroyed() ? (SettingsController) found : null;
+  }
+}

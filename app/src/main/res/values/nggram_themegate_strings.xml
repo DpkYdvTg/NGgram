@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <item type="id" name="btn_nggramThemeGateTurnOff" />
+  <item type="id" name="btn_nggramThemeGateApply" />
+  <string name="NggramThemeGateTitle">This theme is made for the classic design</string>
+  <string name="NggramThemeGateText">With Expressive design on, NGgram uses its own colors in most places, so this theme would only show here and there. Turn Expressive design off to see it everywhere. NGgram restarts.</string>
+  <string name="NggramThemeGateTurnOff">Turn off Expressive and apply</string>
+  <string name="NggramThemeGateApply">Apply anyway</string>
+</resources>

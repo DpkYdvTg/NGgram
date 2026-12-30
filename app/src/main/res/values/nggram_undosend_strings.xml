@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <!-- NGgram: Undo send (Messages > Message box), see com.dpkydv.nggram.chats.NggramUndoSend -->
+  <string name="NggramUndoSend">Undo send</string>
+  <string name="NggramUndoSendChoiceInfo">How long a message waits after you tap Send, so you can take it back.</string>
+  <string name="NggramUndoSendInfo">Text messages, documents and music wait a moment on this device before they go to Telegram, so you can take them back. Stickers, GIFs, photos, videos, polls and scheduled messages are sent right away, and so are voice and video messages unless you turn on the switch above. Waiting messages are sent at once when you leave the chat or the app.</string>
+
+  <!-- The bar above the message box -->
+  <string name="NggramUndoSendIn">Sending in %1$s</string>
+  <string name="NggramUndoSendSending">Sending…</string>
+  <string name="NggramUndoSendReplyTo">Reply to %1$s</string>
+  <string name="NggramUndoSendSilent">Silent</string>
+  <string name="NggramUndoSendParts">%1$d parts</string>
+  <string name="NggramUndoSendMoreWaiting">%1$d more waiting</string>
+  <string name="NggramUndoSendUndo">Undo</string>
+  <string name="NggramUndoSendNow">Send now</string>
+  <string name="NggramUndoSendA11y">Message waiting. Sending in %1$s</string>
+  <string name="NggramUndoSendA11yUndo">Undo send</string>
+
+  <!-- Failures and recovery -->
+  <string name="NggramUndoSendSlowMode">Slow mode: wait until your message is sent</string>
+  <string name="NggramUndoSendFailedDraft">Couldn\'t send to %1$s. Saved as a draft.</string>
+  <string name="NggramUndoSendSavedDraft">Saved as a draft in %1$s</string>
+  <string name="NggramUndoSendRestoredDraft">%1$d unsent message was saved as a draft</string>
+  <string name="NggramUndoSendRestoredDrafts">%1$d unsent messages were saved as drafts</string>
+  <string name="NggramUndoSendRestoredHint">A message you were sending wasn\'t sent. It\'s back in the message box.</string>
+
+  <!-- Settings search -->
+  <string name="NggramSearchKwUnsend">unsend, recall, take back, undo</string>
+  <string name="NggramSearchKwDelaySend">delay, cancel sending, gmail, imessage</string>
+
+  <!-- Per chat (the chat menu) -->
+  <string name="NggramUndoSendExclude">Send right away in this chat</string>
+  <string name="NggramUndoSendInclude">Delay sending in this chat</string>
+
+  <!-- Documents and music -->
+  <string name="NggramUndoSendFile">%1$d file</string>
+  <string name="NggramUndoSendFiles">%1$d files</string>
+  <string name="NggramUndoSendFilesNotSent">Files weren\'t sent: %1$s</string>
+
+  <!-- Voice and video messages -->
+  <string name="NggramUndoSendVoice">Delay voice and video messages</string>
+  <string name="NggramUndoSendVoiceSub">They can be discarded until they are sent</string>
+  <string name="NggramUndoSendOffReason">Turn on Undo send first</string>
+  <string name="NggramUndoSendDiscardVoice">Discard this voice message?</string>
+  <string name="NggramUndoSendDiscardVideo">Discard this video message?</string>
+  <string name="NggramUndoSendVoicePreview">Voice message, %1$s</string>
+  <string name="NggramUndoSendVideoPreview">Video message, %1$s</string>
+  <string name="NggramUndoSendNoteLost">A voice or video message you were sending wasn\'t sent</string>
+</resources>

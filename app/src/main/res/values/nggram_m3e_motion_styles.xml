@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <!-- NGgram: system AlertDialog window motion with Expressive design (NggramAppMotion.dialogWindow). -->
+  <style name="NggramDialogAnim">
+    <item name="android:windowEnterAnimation">@anim/nggram_dialog_in</item>
+    <item name="android:windowExitAnimation">@anim/nggram_dialog_out</item>
+  </style>
+
+  <!-- With Reduce motion: fades only. -->
+  <style name="NggramDialogFade">
+    <item name="android:windowEnterAnimation">@anim/nggram_dialog_fade_in</item>
+    <item name="android:windowExitAnimation">@anim/nggram_dialog_fade_out</item>
+  </style>
+</resources>

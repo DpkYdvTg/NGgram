@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <!-- NGgram M3E round 6, batch 5: NGgram's own pages (themes, icons, bookmarks, history) -->
+  <string name="NggramR6B5WallpaperColors">Wallpaper colors</string>
+  <string name="NggramR6B5WallpaperColorsInfo">In use with Expressive design</string>
+  <string name="NggramR6B5ThemesOff">These themes apply when Expressive design is off.</string>
+  <string name="NggramR6B5Packs">Packs</string>
+  <string name="NggramR6B5IconPackRestart">NGgram restarts now to use these icons. Icons a pack has no drawing for keep the classic look.</string>
+  <string name="NggramR6B5BookmarkRemoved">Bookmark removed</string>
+  <string name="NggramR6B5HistoryDeleted">Deleted</string>
+  <string name="NggramR6B5HistoryEdited">Edited %1$d×</string>
+  <string name="NggramR6B5HistoryCurrent">Current</string>
+  <string name="NggramR6B5HistoryNoText">No text</string>
+  <string name="NggramR6B5HistoryClearTitle">Clear this chat\'s history?</string>
+  <string name="NggramR6B5Clear">Clear</string>
+  <string name="NggramR6B5HistoryCleared">History cleared</string>
+  <string name="NggramR6B5SignupHint">This is how people see you in chats.</string>
+  <string name="NggramR6B5Downloading">Downloading</string>
+</resources>

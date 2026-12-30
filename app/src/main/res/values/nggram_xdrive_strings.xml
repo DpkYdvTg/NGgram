@@ -1,0 +1,298 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <!-- NGgram XDrive: Saved Messages as the user's drive (com.dpkydv.nggram.xdrive) -->
+
+  <!-- Ids -->
+  <item name="btn_nggramXDrive" type="id" />
+  <item name="btn_nggramXDrivePage" type="id" />
+  <item name="btn_nggramXDriveAutoSort" type="id" />
+  <item name="btn_nggramXDriveHideSecrets" type="id" />
+  <item name="btn_nggramXDriveNewFolder" type="id" />
+  <item name="btn_nggramXDriveSaveUnsorted" type="id" />
+  <item name="btn_nggramXDriveAddToFolder" type="id" />
+  <item name="menu_nggramXDrive" type="id" />
+  <item name="menu_nggramChatStyle" type="id" />
+  <item name="btn_nggramOpenXDrive" type="id" />
+  <item name="btn_nggramXDriveOpensChat" type="id" />
+
+  <!-- Settings: Chats and messages > XDrive -->
+  <string name="NggramXDrivePageSub">Saved Messages as a drive, with folders</string>
+  <string name="NggramXDriveUse">Use XDrive</string>
+  <string name="NggramXDriveUseSub">Saved Messages gets folders, search and a name of its own. Off: the usual Saved Messages.</string>
+  <string name="NggramXDriveAutoSortSub">Receipts, code, places and other clear topics go straight into their folder</string>
+  <string name="NggramXDriveHideSecrets">Hide passwords and logins</string>
+  <string name="NggramXDriveHideSecretsSub">Notes that look like a password or a login show no text in the list. Tap one to see it.</string>
+  <string name="NggramXDriveNeedsOn">Needs XDrive on</string>
+  <string name="NggramXDriveSettings">XDrive settings</string>
+  <string name="NggramSearchKwXDrive">saved messages|drive|cloud|folders|files|storage|organize</string>
+
+  <!-- On its way, or not sent (XDriveTransfers) -->
+  <string name="NggramXDriveUploadFailed">Couldn\'t upload “%1$s”</string>
+  <string name="NggramXDriveUploadWaiting">Waiting to upload</string>
+  <string name="NggramXDriveUploadOf">%1$s of %2$s</string>
+  <string name="NggramXDriveUploadStop">Stop the upload</string>
+  <string name="NggramXDriveUploadRemove">Remove</string>
+  <string name="NggramXDriveDownloadStop">Stop the download</string>
+
+  <!-- The message box at the bottom (XDrivePage) -->
+  <string name="NggramXDriveWrite">Write a note</string>
+  <string name="NggramXDriveWriteIn">Write to %1$s</string>
+  <string name="NggramXDriveSend">Save the note</string>
+
+  <!-- Copy and paste -->
+  <string name="NggramXDrivePastePhoto">Paste photo</string>
+  <string name="NggramXDrivePasteVideo">Paste video</string>
+  <string name="NggramXDrivePasteFile">Paste file</string>
+  <string name="NggramXDrivePasteText">Paste as a note</string>
+  <string name="NggramXDrivePasteFailed">Couldn\'t read what was copied. Copy it again and try once more.</string>
+  <string name="NggramXDriveCopied">Copied</string>
+  <string name="NggramXDriveCopyFailed">Couldn\'t copy that</string>
+
+  <!-- A note (XDriveNotePage) -->
+  <string name="NggramXDriveNote">Note</string>
+  <string name="NggramXDriveNoteEdit">Edit note</string>
+  <string name="NggramXDriveNoteLeave">Leave without saving?</string>
+  <string name="NggramXDriveNoteFailed">Couldn\'t save the note: %1$s</string>
+  <string name="NggramXDriveNoteGone">This note was deleted.</string>
+  <string name="NggramXDriveNoteLong">%1$s characters too long</string>
+  <string name="NggramXDriveHidden">Password or login</string>
+  <string name="NggramXDriveHiddenInfo">Tap to see it · %1$s</string>
+  <string name="NggramXDriveSaveToPhone">Save to phone</string>
+  <string name="NggramXDriveNothingToSave">Only photos, videos and files can be saved to the phone</string>
+
+  <!-- The list -->
+  <string name="NggramXDriveAudio">Audio</string>
+  <string name="NggramXDriveAllFolders">Show all %1$d folders</string>
+  <string name="NggramXDriveFewerFolders">Show fewer folders</string>
+  <string name="NggramXDriveOrganizeHint">Sort XDrive into folders with AI. Nothing moves until you say so.</string>
+  <string name="NggramXDriveLoadFailed">XDrive couldn\'t load. Check your connection.</string>
+  <string name="NggramXDriveRetry">Try again</string>
+  <string name="NggramXDriveMoreFailed">Couldn\'t load the rest.</string>
+  <string name="NggramXDriveStart">Your drive is empty</string>
+  <string name="NggramXDriveStartInfo">Write something below, or tap + for photos and files. Anything you save from a chat lands here too.</string>
+
+  <!-- Saved Messages, renamed -->
+  <string name="NggramXDrive">XDrive</string>
+  <string name="NggramXDriveShort">XDrive</string>
+  <string name="NggramXDriveSubtitle">Your drive</string>
+  <string name="NggramXDriveClear">Delete everything in XDrive</string>
+  <string name="NggramXDriveClearConfirm">Are you sure you want to clear all of **XDrive**? This action cannot be undone.</string>
+  <string name="NggramXDriveClearSecondaryConfirm">**No, seriously.**\n\nThis will delete **everything in XDrive**. There will be no way to restore it.</string>
+  <string name="NggramXDriveDeleteConfirm">Are you sure you want to delete all of **XDrive**? This action cannot be undone.</string>
+  <string name="NggramSaveToXDrive">Save to XDrive</string>
+  <string name="NggramSavedToXDrive">Saved to XDrive</string>
+  <string name="NggramXDriveFromChats">From chats</string>
+  <string name="NggramXDriveByChat">XDrive by chat</string>
+  <string name="NggramXDriveNavSub">Opens your drive</string>
+  <string name="NggramXDriveLaterNo">XDrive can\'t wait for a reply</string>
+
+  <!-- The drive -->
+  <string name="NggramXDriveFiles">Files</string>
+  <string name="NggramXDriveLinks">Links</string>
+  <string name="NggramXDriveNotes">Notes</string>
+  <string name="NggramXDriveNewFolder">New folder</string>
+  <string name="NggramXDriveFolderName">Folder name</string>
+  <string name="NggramXDriveCreate">Create</string>
+  <string name="NggramXDriveRename">Rename</string>
+  <string name="NggramXDriveDeleteFolder">Delete folder</string>
+  <string name="NggramXDriveDeleteFolderConfirm">Delete the folder “%1$s”? The messages in it stay in XDrive.</string>
+  <string name="NggramXDriveFolderExists">A folder named “%1$s” already exists.</string>
+  <string name="NggramXDriveAddToFolder">Add to folder</string>
+  <string name="NggramXDriveAddedTo">Added to “%1$s”</string>
+  <string name="NggramXDriveRemoveFromFolder">Remove from folder</string>
+  <string name="NggramXDriveShowInChat">Show in chat</string>
+  <string name="NggramXDriveChooseFolder">Choose a folder</string>
+  <string name="NggramXDriveInfo">XDrive is your Saved Messages, organized: nothing in it changes. Folders are kept in one small file in its chat (xdrive-folders.json), so they reach your other devices; other Telegram apps show it as a file.</string>
+  <string name="NggramXDriveIndexCaption">XDrive folders: NGgram keeps your folders in this file. Please keep it.</string>
+  <string name="NggramXDriveSearch">Search XDrive</string>
+  <string name="NggramXDriveNoResults">Nothing in XDrive matches.</string>
+  <string name="NggramXDriveSaveFailed">Couldn\'t save the folders: %1$s</string>
+
+  <!-- The drive's screen (compose/pages/XDrivePage.kt) -->
+  <string name="NggramXDriveAll">All</string>
+  <string name="NggramXDriveVoiceOne">Voice message</string>
+  <string name="NggramXDriveNew">New</string>
+  <string name="NggramXDriveNewNote">New note</string>
+  <string name="NggramXDriveNoteHint">Write a note</string>
+  <string name="NggramXDriveUploadFiles">Upload files</string>
+  <string name="NggramXDriveUploadMedia">Photos and videos</string>
+  <string name="NggramXDriveSelected">%1$s selected</string>
+  <string name="NggramXDriveEmpty">Nothing here yet.</string>
+  <string name="NggramXDriveSearchIn">Search in %1$s</string>
+  <string name="NggramXDriveOpenChat">Open as a chat</string>
+  <string name="NggramXDriveDownloading">Downloading…</string>
+  <string name="NggramXDriveDeleteOne">Delete this from XDrive for good?</string>
+  <string name="NggramXDriveDeleteMany">Delete %1$s from XDrive for good?</string>
+  <string name="NggramXDriveUploading">Uploading %1$s to XDrive…</string>
+
+  <!-- XDrive v3: tabs, drag and drop, Organize with AI -->
+  <string name="NggramXDriveMedia">Media</string>
+  <string name="NggramXDriveMovedTo">Moved to “%1$s”</string>
+  <string name="NggramXDriveTakenOut">Taken out of its folder</string>
+  <string name="NggramXDriveDropHere">Drop into a folder</string>
+  <string name="NggramXDriveOutOfFolder">Out of its folder</string>
+  <string name="NggramXDriveFolderEmoji">Folder emoji</string>
+  <string name="NggramXDriveFolderEmojiHint">One emoji</string>
+  <string name="NggramXDriveUndo">Undo</string>
+  <string name="NggramXDriveClose">Close</string>
+
+  <string name="NggramXDriveOrganize">Organize with AI</string>
+  <string name="NggramXDriveOrganizeStart">Start</string>
+  <string name="NggramXDriveOrganizeTitle">Sort XDrive into folders</string>
+  <string name="NggramXDriveOrganizeText">NGgram reads the words in XDrive (texts, captions, file names and links, never your photos) and suggests folders for what is in none yet.</string>
+  <string name="NggramXDriveEngineNano">On-device AI</string>
+  <string name="NggramXDriveEngineNanoReady">Gemini Nano on this phone. Private: nothing leaves it.</string>
+  <string name="NggramXDriveEngineNanoDownload">Gemini Nano. Android downloads it once (Wi-Fi is best), then it stays on the phone. Private: nothing leaves it.</string>
+  <string name="NggramXDriveEngineNanoNo">This phone doesn\'t have Gemini Nano.</string>
+  <string name="NggramXDriveEngineChecking">Checking this phone…</string>
+  <string name="NggramXDriveEngineRules">Quick rules</string>
+  <string name="NggramXDriveEngineRulesInfo">Instant: keywords, sites and file types. Also private.</string>
+  <string name="NggramXDriveNanoDownloading">Downloading Gemini Nano…</string>
+  <string name="NggramXDriveNanoDownloadingSize">Downloading Gemini Nano: %1$s of %2$s</string>
+  <string name="NggramXDriveNanoDownloadingInfo">On-device means Gemini Nano runs right here on the phone, so nothing from XDrive is sent anywhere. Android downloads the model itself once, then keeps it for every app. You can sort with quick rules now and use Gemini Nano next time.</string>
+  <string name="NggramXDriveNanoStarting">Starting Gemini Nano…</string>
+  <string name="NggramXDriveNanoUnavailable">Gemini Nano isn\'t ready on this phone yet, so the quick rules sorted XDrive.</string>
+  <string name="NggramXDriveNanoDownloadFailed">Gemini Nano couldn\'t download, so the quick rules sorted XDrive. Try again later, best on Wi-Fi.</string>
+  <string name="NggramXDriveNanoDownloadFailedWhy">Gemini Nano couldn\'t download (%1$s), so the quick rules sorted XDrive. Try again later, best on Wi-Fi.</string>
+  <string name="NggramXDriveUseRulesNow">Use quick rules now</string>
+  <string name="NggramXDriveSwitchingToRules">Switching to quick rules…</string>
+  <string name="NggramXDriveKeepsGoing">You can leave this page: it keeps going while NGgram is open.</string>
+  <string name="NggramXDriveReadyToReview">Your new folders are ready to look through.</string>
+  <string name="NggramXDriveReview">Review</string>
+  <string name="NggramXDriveOpenXDrive">XDrive</string>
+  <string name="NggramXDriveEngineNanoName">Gemini Nano</string>
+  <string name="NggramXDriveItemsOne">%1$s item</string>
+  <string name="NggramXDriveItemsMany">%1$s items</string>
+  <string name="NggramXDriveSelect">Select</string>
+  <string name="NggramXDriveDeselect">Deselect</string>
+  <string name="NggramXDriveSelectAll">Select all</string>
+  <string name="NggramXDriveClearSelection">Clear selection</string>
+  <string name="NggramXDriveMoveTo">Move to folder</string>
+  <string name="NggramXDriveMore">More options</string>
+  <string name="NggramXDriveBack">Back</string>
+  <string name="NggramXDriveFolderMenu">Options for %1$s</string>
+  <string name="NggramXDriveSort">Sort</string>
+  <string name="NggramXDriveSortDate">Newest first</string>
+  <string name="NggramXDriveSortName">Name</string>
+  <string name="NggramXDriveSortSize">Size</string>
+  <string name="NggramXDriveViewList">List view</string>
+  <string name="NggramXDriveViewGrid">Grid view</string>
+  <string name="NggramXDriveFolderEmpty">This folder is empty</string>
+  <string name="NggramXDriveFolderEmptyInfo">Upload something into it, or long-press items in XDrive and drag them onto it.</string>
+  <string name="NggramXDriveFolderDeleted">Folder “%1$s” deleted</string>
+  <string name="NggramXDriveOpenItem">Open</string>
+  <string name="NggramXDriveCloseMenu">Close menu</string>
+  <string name="NggramXDriveShowKey">Show key</string>
+  <string name="NggramXDriveHideKey">Hide key</string>
+  <string name="NggramXDriveKindPhoto">Photo</string>
+  <string name="NggramXDriveKindVideo">Video</string>
+  <string name="NggramXDriveKindGif">GIF</string>
+  <string name="NggramXDriveIconFolder">Folder</string>
+  <string name="NggramXDriveIconKey">Key</string>
+  <string name="NggramXDriveIconReceipt">Receipt</string>
+  <string name="NggramXDriveIconPayments">Money</string>
+  <string name="NggramXDriveIconShopping">Shopping</string>
+  <string name="NggramXDriveIconFlight">Travel</string>
+  <string name="NggramXDriveIconWork">Work</string>
+  <string name="NggramXDriveIconSchool">Study</string>
+  <string name="NggramXDriveIconCode">Code</string>
+  <string name="NggramXDriveIconTodo">To-do</string>
+  <string name="NggramXDriveIconIdea">Idea</string>
+  <string name="NggramXDriveIconArticle">Article</string>
+  <string name="NggramXDriveIconBook">Book</string>
+  <string name="NggramXDriveIconDocument">Document</string>
+  <string name="NggramXDriveIconMovie">Movie</string>
+  <string name="NggramXDriveIconMusic">Music</string>
+  <string name="NggramXDriveIconPhoto">Photo</string>
+  <string name="NggramXDriveIconFood">Food</string>
+  <string name="NggramXDriveIconFitness">Fitness</string>
+  <string name="NggramXDriveIconPlace">Place</string>
+  <string name="NggramXDriveIconContact">Contact</string>
+  <string name="NggramXDriveIconPeople">People</string>
+  <string name="NggramXDriveIconChat">Chat</string>
+  <string name="NggramXDriveIconLink">Link</string>
+  <string name="NggramXDriveIconWeb">Web</string>
+  <string name="NggramXDriveIconApps">Apps</string>
+  <string name="NggramXDriveIconArchive">Archive</string>
+  <string name="NggramXDriveIconHome">Home</string>
+  <string name="NggramXDriveIconCar">Car</string>
+  <string name="NggramXDriveIconGame">Games</string>
+  <string name="NggramXDriveIconStar">Star</string>
+  <string name="NggramXDriveIconHeart">Favorite</string>
+  <string name="NggramXDriveIconSecurity">Security</string>
+  <string name="NggramXDriveAiNaming">%1$s is reading a sample…</string>
+  <string name="NggramXDriveAiSorting">%1$s is sorting: %2$s of %3$s</string>
+  <string name="NggramXDriveAiFailed">%1$s stopped answering, so the quick rules sorted the rest.</string>
+  <string name="NggramXDriveAiFailedWhy">%1$s stopped answering (%2$s), so the quick rules sorted the rest.</string>
+  <string name="NggramXDriveEngineCloud">Cloud AI (your key)</string>
+  <string name="NggramXDriveEngineCloudInfo">Claude, Gemini or an OpenAI-compatible service, with your own API key. XDrive asks before sending anything.</string>
+  <string name="NggramXDriveEngineCloudSet">%1$s · %2$s. XDrive asks before sending anything.</string>
+  <string name="NggramXDriveCloudChange">Change</string>
+  <string name="NggramXDriveCloudTitle">Cloud AI</string>
+  <string name="NggramXDriveCloudClaude">Claude</string>
+  <string name="NggramXDriveCloudGemini">Gemini</string>
+  <string name="NggramXDriveCloudOpenAi">OpenAI-compatible</string>
+  <string name="NggramXDriveCloudClaudeHelp">Create a key at console.anthropic.com, under API keys.</string>
+  <string name="NggramXDriveCloudGeminiHelp">Create a free key at aistudio.google.com, under Get API key.</string>
+  <string name="NggramXDriveCloudOpenAiHelp">OpenAI, OpenRouter, Groq, DeepSeek or your own server: its base URL, your key and a model name.</string>
+  <string name="NggramXDriveCloudKey">API key</string>
+  <string name="NggramXDriveCloudModel">Model</string>
+  <string name="NggramXDriveCloudBaseUrl">Base URL</string>
+  <string name="NggramXDriveCloudKeyInfo">Your key stays on this phone, in NGgram\'s own storage. It is used only when you sort XDrive, and XDrive asks first every time.</string>
+  <string name="NggramXDriveCloudRemove">Remove key</string>
+  <string name="NggramXDriveCloudDeclined">%1$s declined to sort these items</string>
+  <string name="NggramXDriveCloudBadAnswer">an answer XDrive couldn\'t read</string>
+  <string name="NggramXDriveCloudBadUrl">the base URL isn\'t a web address it can call</string>
+  <string name="NggramXDriveCloudBadKey">the key has a character that can\'t be sent</string>
+  <string name="NggramXDriveCloudUrlInvalid">Write the whole address, like https://openrouter.ai/api/v1</string>
+  <string name="NggramXDriveCloudKeyInvalid">Keys have only plain letters, digits and symbols: copy it again</string>
+  <string name="NggramXDriveConsentTitle">Send to %1$s?</string>
+  <string name="NggramXDriveConsentText">XDrive will send short descriptions of %1$s to %2$s with your key: texts (their first 120 characters), captions, file names and link titles. Never files or photos. Numbers, e-mail addresses and codes are masked, and what the quick rules already sorted (like passwords) isn\'t sent.</string>
+  <string name="NggramXDriveConsentSample">What goes, for example</string>
+  <string name="NggramXDriveConsentSend">Send and sort</string>
+  <string name="NggramXDriveConsentRules">Use quick rules instead</string>
+  <string name="NggramXDriveConsentWaiting">Waiting for your OK to send to %1$s</string>
+  <string name="NggramXDriveOpensChat">Open Saved Messages as the chat</string>
+  <string name="NggramXDriveOpensChatInfo">The classic Saved Messages chat opens first; XDrive is the cloud button in its header</string>
+  <string name="NggramXDriveFolderIcon">Folder icon</string>
+  <string name="NggramXDriveUseEmoji">Use an emoji instead</string>
+  <string name="NggramXDriveReadingNow">Reading XDrive… %1$s</string>
+  <string name="NggramXDriveSortingNow">Sorting…</string>
+  <string name="NggramXDriveReviewTitle">%1$s for %2$s</string>
+  <string name="NggramXDriveReviewInfo">Tap a name to rename it, switch off what you don\'t want, open a folder to leave items out.</string>
+  <string name="NggramXDriveReviewLeft">%1$s stay where they are, outside the folders.</string>
+  <string name="NggramXDriveReviewExisting">Goes into your folder</string>
+  <string name="NggramXDriveReviewApply">Put %1$s in folders</string>
+  <string name="NggramXDriveNothingToSort">Nothing to sort: everything is in a folder already, or has no words to go by.</string>
+  <string name="NggramXDriveNothingFound">The quick rules found no folders to suggest this time.</string>
+  <string name="NggramXDriveStartOver">Start over</string>
+  <string name="NggramXDriveDoneTitle">XDrive is organized</string>
+  <string name="NggramXDriveDoneText">%1$s went into %2$s.</string>
+  <string name="NggramXDriveSeeFolders">See folders</string>
+  <string name="NggramXDriveShowItems">Show what goes in</string>
+  <string name="NggramXDriveHideItems">Hide</string>
+
+  <string name="NggramXDriveTopicAccounts">Passwords and logins</string>
+  <string name="NggramXDriveTopicReceipts">Receipts and bills</string>
+  <string name="NggramXDriveTopicTravel">Travel</string>
+  <string name="NggramXDriveTopicCode">Code</string>
+  <string name="NggramXDriveTopicTodo">Lists and to-dos</string>
+  <string name="NggramXDriveTopicContacts">Contacts</string>
+  <string name="NggramXDriveTopicPlaces">Places</string>
+  <string name="NggramXDriveTopicWatch">To watch</string>
+  <string name="NggramXDriveTopicSocial">Posts</string>
+  <string name="NggramXDriveTopicShopping">Shopping</string>
+  <string name="NggramXDriveTopicReading">To read</string>
+  <string name="NggramXDriveTopicDocuments">Documents</string>
+  <string name="NggramXDriveTopicApps">Apps</string>
+  <string name="NggramXDriveTopicArchives">Archives</string>
+  <!-- Save with XDrive on (XDriveSave): the folder in the same step -->
+  <string name="NggramXDriveSaveWhere">Save to which folder?</string>
+  <string name="NggramXDriveSaveUnsorted">No folder</string>
+  <string name="NggramXDriveSavedIn">Saved to XDrive, in “%1$s”</string>
+  <string name="NggramXDriveSaveFolder">Choose folder</string>
+  <string name="NggramXDriveSaveChange">Change</string>
+  <string name="NggramXDriveAutoSort">Sort new saves into folders</string>
+  <!-- The system share sheet's entry for XDrive -->
+  <string name="NggramXDriveShareTarget">XDrive</string>
+</resources>

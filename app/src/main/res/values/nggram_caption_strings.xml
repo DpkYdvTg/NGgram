@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- NGgram: the attach sheet's caption field (its emoji button) -->
+<resources>
+  <string name="NggramCaptionKeyboard">Keyboard</string>
+  <string name="NggramCaptionHideEmoji">Hide emoji</string>
+</resources>

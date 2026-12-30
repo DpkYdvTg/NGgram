@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <!-- App font (com.dpkydv.nggram.appearance.NggramFonts): the Font row and the classic popup's options -->
+  <item type="id" name="btn_nggramFont" />
+  <item type="id" name="btn_nggramFontFlex" />
+  <item type="id" name="btn_nggramFontRounded" />
+  <item type="id" name="btn_nggramFontSystem" />
+  <!-- App size (com.dpkydv.nggram.appearance.NggramAppSize) -->
+  <item type="id" name="btn_nggramAppSize" />
+</resources>

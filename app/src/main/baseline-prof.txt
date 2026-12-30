@@ -1,0 +1,5 @@
+HSPLcom/dpkydv/nggram/compose/**->**(**)**
+HSPLandroidx/compose/material3/**->**(**)**
+HSPLandroidx/graphics/shapes/**->**(**)**
+HSPLcom/dpkydv/nggram/appearance/mcu/**->**(**)**
+HSPLcom/dpkydv/nggram/appearance/NggramColorSource;->**(**)**

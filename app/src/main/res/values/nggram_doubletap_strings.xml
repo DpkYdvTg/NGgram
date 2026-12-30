@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- NGgram: Double tap to react (Messages > Gestures, NggramSettings.doubleTapReact; TGMessage.nggramDoubleTapReact) and
+     Double tap reaction under it (the account's default reaction, com.dpkydv.nggram.chats.NggramDoubleTapReaction) -->
+<resources>
+  <string name="NggramDoubleTapReact">Double tap to react</string>
+  <string name="NggramDoubleTapReactSub">Tap a message twice to react; one tap then opens the menu a moment later</string>
+  <!-- Double tap on a message: one action for received messages, one for your own (NggramSettings.doubleTapAction) -->
+  <string name="NggramDoubleTapReceived">Double tap a received message</string>
+  <string name="NggramDoubleTapOwn">Double tap your message</string>
+  <string name="NggramSearchKwDoubleTap">double tap, double-tap, tap twice, quick reaction, edit, double tap to edit, react, reaction, like, heart</string>
+
+  <!-- Double tap reaction: the row and its picker (Telegram X's reaction grid, one choice) -->
+  <string name="NggramDoubleTapReaction">Double tap reaction</string>
+  <!-- The row's value for an emoji reaction: the emoji, then its name (👍 Thumbs Up) -->
+  <string name="NggramDoubleTapReactionEmoji">%1$s %2$s</string>
+  <!-- The row's value for a custom emoji reaction: its emoji -->
+  <string name="NggramDoubleTapReactionCustom">%1$s, custom emoji</string>
+  <string name="NggramDoubleTapReactionCustomEmoji">Custom emoji</string>
+  <string name="NggramDoubleTapReactionInfo">A double tap on a message sends this reaction, and another double tap takes it back. It is your Telegram default reaction, so the official apps on your other devices use it too. Where a chat does not allow it, your quick reaction is sent instead.</string>
+  <string name="NggramSearchKwDefaultReaction">default reaction, double tap reaction, which reaction, choose reaction, pick reaction, change reaction, favorite reaction, emoji, heart, thumbs up, like</string>
+</resources>

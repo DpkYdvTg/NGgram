@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- NGgram: other storage apps in the attach menu's File tab, see NggramStorageFolders -->
+<resources>
+  <string name="NggramFilesUp">Back</string>
+  <string name="NggramFilesOtherApps">Other apps</string>
+  <string name="NggramFilesOtherAppsInfo">Drive, OneDrive, Dropbox, file managers…</string>
+  <string name="NggramFilesAddFolder">A folder from another app</string>
+  <string name="NggramFilesAddFolderInfo">From OneDrive, a file manager, and more</string>
+  <string name="NggramFilesPinned">Pinned folder</string>
+  <string name="NggramFilesUnpin">Remove from this list</string>
+  <string name="NggramFilesFolderUnavailable">This folder can\'t be opened now. Its app may be signed out or offline.</string>
+  <item name="btn_nggramAddStorageFolder" type="id"/>
+  <item name="btn_nggramAddStorageSftp" type="id"/>
+  <string name="NggramFilesAddStorage">Add storage</string>
+  <string name="NggramFilesAddStorageInfo">An SFTP server, or a folder from OneDrive, a file manager…</string>
+  <item name="btn_nggramFilesOtherApps" type="id"/>
+  <item name="btn_nggramFilesGoTo" type="id"/>
+  <item name="btn_nggramFilesArrange" type="id"/>
+  <string name="NggramFilesArrange">Arrange this list</string>
+  <string name="NggramArrangeUp">Move up</string>
+  <string name="NggramArrangeDown">Move down</string>
+  <string name="NggramArrangeReset">Reset</string>
+  <string name="NggramFilesConnecting">Connecting to %1$s…</string>
+  <string name="NggramFilesOpening">Opening %1$s…</string>
+  <string name="NggramFilesLoading">Loading…</string>
+</resources>

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <!-- NGgram: messages people send to a channel you run, one row per person (com.dpkydv.nggram.topics.NggramChannelInbox) -->
+  <item name="controller_nggramInbox" type="id" />
+  <item name="menu_nggramInbox" type="id" />
+  <item name="btn_nggramInboxItem" type="id" />
+  <item name="btn_nggramInboxMore" type="id" />
+  <item name="btn_nggramInboxProfile" type="id" />
+  <item name="btn_nggramInboxRead" type="id" />
+  <item name="btn_nggramInboxFree" type="id" />
+  <item name="btn_nggramInboxDelete" type="id" />
+  <item name="btn_nggramInboxMerged" type="id" />
+  <item name="btn_nggramInboxByPerson" type="id" />
+
+  <string name="NggramInboxSubtitle">Messages to your channel</string>
+  <string name="NggramInboxTo">to %1$s</string>
+  <string name="NggramInboxNew">%1$s new</string>
+  <string name="NggramInboxLoading">Loading…</string>
+  <string name="NggramInboxMore">Show more</string>
+  <string name="NggramInboxRetry">Couldn\'t load, try again</string>
+  <string name="NggramInboxEmpty">No messages yet</string>
+  <string name="NggramInboxEmptyHint">Everyone who writes to your channel gets a row here, with their messages in a chat of their own.</string>
+  <string name="NggramInboxFree">Let them write for free</string>
+  <string name="NggramInboxCharge">Charge for their messages</string>
+  <string name="NggramInboxDelete">Delete all messages</string>
+  <string name="NggramInboxDeleteConfirm">Delete all messages with %1$s? They are deleted for both sides.</string>
+
+  <!-- ⋮ in the list, and in the chat with everybody's messages -->
+  <string name="NggramInboxMerged">Show all in one chat</string>
+  <string name="NggramInboxByPerson">Show by person</string>
+</resources>

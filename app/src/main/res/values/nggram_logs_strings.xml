@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <!-- NGgram logs (com.dpkydv.nggram.NggramLogs): Share logs, Record detailed logs and the Testing Utilities note, on the version page (Settings, tap the version), in its menu and in Settings > NGgram > About -->
+  <string name="NggramLogsShare">Share logs</string>
+  <string name="NggramLogsShareInfo">Logs, crash reports and device details in one file</string>
+  <string name="NggramLogsShareConfirmTitle">Share logs?</string>
+  <string name="NggramLogsShareConfirmText">Logs can contain chat IDs and names. Send them privately, and only to NGgram admins.</string>
+  <string name="NggramLogsShareConfirmTdlib">This file also has NGgram\'s TDLib log, which contains the text of your messages and people\'s names and phone numbers.</string>
+  <string name="NggramLogsShareAction">Share</string>
+  <string name="NggramLogsSaveAction">Save to Downloads</string>
+  <string name="NggramLogsSavedTo">Saved to %1$s</string>
+  <item name="btn_nggramLogsSave" type="id"/>
+  <string name="NggramLogsPreparing">Preparing logs…</string>
+  <string name="NggramLogsShareFailed">Couldn\'t make the log file</string>
+  <string name="NggramLogsShareSubject">NGgram %1$s logs</string>
+  <string name="NggramLogsDetailed">Record detailed logs</string>
+  <string name="NggramLogsDetailedOff">For 24 hours. Also records the text of messages and people\'s names. May slow NGgram down</string>
+  <string name="NggramLogsDetailedUntil">On until %1$s</string>
+  <string name="NggramLogsDetailedUntilTomorrow">On until tomorrow, %1$s</string>
+  <string name="NggramLogsInfo">Nothing is sent by itself: Share logs only opens the share sheet. Detailed logs switch off by themselves after 24 hours.</string>
+  <string name="NggramLogsTestingJoin">Members of @NGgramTD get more testing utilities.</string>
+  <string name="NggramLogsTestingLogIn">Log in to open @%1$s.</string>
+  <!-- A message NGgram could not draw (TGMessage.valueOfError), in place of Telegram X's FailureMessageText -->
+  <string name="NggramFailureMessageText">This message couldn\'t be shown because of an error. Copy the details below and send them privately to an NGgram admin. Ask in Support in @NGgramTD who to send them to. Thank you!</string>
+  <!-- The Notifications page after an unknown system error (SettingsNotificationController), in place of Telegram X's NotificationsGuideError* and NotificationsGuideCategoryLimit*, which send people to Telegram X's own testers group. New keys: Telegram X's cloud language pack overrides its own -->
+  <string name="NggramNotificationsGuideError">**NGgram** was unable to display some notifications for this account due to an unknown system error.\n\nPlease make sure:\n• All system updates are installed\n• NGgram is up to date\n• There are no notification restrictions in system settings.\n\nIf this keeps happening, open Settings, tap the version, tap Share logs and send the file privately to an NGgram admin (ask in Support in @NGgramTD who to send it to).</string>
+  <string name="NggramNotificationsGuideErrorChat">**NGgram** was unable to display some notifications from %1$s due to an unknown system error.\n\nPlease make sure:\n• All system updates are installed\n• NGgram is up to date\n• There are no notification restrictions in system settings.\n\nIf this keeps happening, open Settings, tap the version, tap Share logs and send the file privately to an NGgram admin (ask in Support in @NGgramTD who to send it to).</string>
+  <string name="NggramNotificationsGuideCategoryLimit">**NGgram** was unable to display some notifications for this account due to notification categories system limit.\n\nPlease make sure:\n• All system updates are installed\n• NGgram is up to date\n• There are no notification restrictions in system settings.\n\nIf this keeps happening, open Settings, tap the version, tap Share logs and send the file privately to an NGgram admin (ask in Support in @NGgramTD who to send it to).</string>
+  <string name="NggramNotificationsGuideCategoryLimitErrorChat">**NGgram** was unable to display some notifications from %1$s due to notification categories system limit.\n\nPlease make sure:\n• All system updates are installed\n• NGgram is up to date\n• There are no notification restrictions in system settings.\n\nIf this keeps happening, open Settings, tap the version, tap Share logs and send the file privately to an NGgram admin (ask in Support in @NGgramTD who to send it to).</string>
+</resources>

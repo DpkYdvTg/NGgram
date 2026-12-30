@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <!-- NGgram: Select text, see com.dpkydv.nggram.chats.NggramTextSelection -->
+  <!-- The message menu's Select text -->
+  <item type="id" name="btn_nggramSelectText" />
+  <!-- Settings → NGgram → Messages: Long press on text selects it -->
+  <item type="id" name="btn_nggramTextSelectDrag" />
+  <!-- The toolbar over the selection -->
+  <item type="id" name="btn_nggramSelCopy" />
+  <item type="id" name="btn_nggramSelQuote" />
+  <item type="id" name="btn_nggramSelTranslate" />
+  <item type="id" name="btn_nggramSelShare" />
+  <item type="id" name="btn_nggramSelAll" />
+  <item type="id" name="btn_nggramSelForward" />
+  <item type="id" name="btn_nggramSelMore" />
+  <item type="id" name="btn_nggramSelBack" />
+</resources>

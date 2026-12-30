@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- NGgram: long press on a sender's avatar in a chat (com.dpkydv.nggram.chats.NggramAvatarMenu) -->
+<resources>
+  <string name="NggramAvatarSendMessage">Send Message</string>
+  <string name="NggramAvatarSearchMessages">Search Messages</string>
+</resources>

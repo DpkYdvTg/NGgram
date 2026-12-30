@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <!-- NGgram: Appearance > Loading shapes, the shapes the loading indicator and pull to refresh turn into -->
+  <item type="id" name="btn_nggramLoadingShapes" />
+  <string name="NggramLoadingShapes">Loading shapes</string>
+  <string name="NggramLoadingMaterial">Material</string>
+  <string name="NggramLoadingFlowers">Flowers</string>
+  <string name="NggramLoadingCookies">Cookies</string>
+  <string name="NggramLoadingHearts">Hearts</string>
+  <string name="NggramLoadingStars">Stars</string>
+  <string name="NggramLoadingGeometry">Geometry</string>
+  <string name="NggramLoadingGhosts">Ghosts</string>
+  <string name="NggramLoadingSurprise">Surprise</string>
+  <string name="NggramLoadingSquares">Squares</string>
+  <string name="NggramLoadingHexagons">Hexagons</string>
+  <string name="NggramLoadingBlossoms">Blossoms</string>
+  <string name="NggramLoadingPixels">Pixels</string>
+  <string name="NggramLoadingTwoCircles">Circles</string>
+  <string name="NggramLoadingOutlines">Outlines</string>
+  <string name="NggramSearchKwLoadingShapes">loading|spinner|refresh|pull to refresh|indicator|progress|shapes</string>
+</resources>

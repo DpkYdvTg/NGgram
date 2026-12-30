@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- NGgram: Appearance > Avatar shape, Material's shapes (NggramAvatarShapes) -->
+<resources>
+  <string name="NggramAvatarMixed">Each its own</string>
+  <!-- Under a small tile: one short word or two -->
+  <string name="NggramAvatarTileTheme">Theme\'s</string>
+  <string name="NggramAvatarTileSoft">Soft square</string>
+  <string name="NggramAvatarTileMixed">Mixed</string>
+  <string name="NggramAvatarCookie">Cookie</string>
+  <string name="NggramAvatarClover">Clover</string>
+  <string name="NggramAvatarFlower">Flower</string>
+  <string name="NggramAvatarSun">Sun</string>
+  <string name="NggramAvatarBurst">Burst</string>
+  <string name="NggramAvatarGem">Gem</string>
+  <string name="NggramAvatarArch">Arch</string>
+  <string name="NggramAvatarSlanted">Slanted</string>
+  <string name="NggramAvatarPentagon">Pentagon</string>
+  <string name="NggramAvatarGhost">Ghost</string>
+  <string name="NggramAvatarPixels">Pixels</string>
+  <string name="NggramAvatarHeart">Heart</string>
+  <string name="NggramAvatarSquircle">App icon</string>
+  <string name="NggramAvatarHexagon">Hexagon</string>
+  <string name="NggramAvatarBlossom">Blossom</string>
+  <string name="NggramAvatarTwoCircles">Two circles</string>
+  <string name="NggramAvatarRing">Ring</string>
+  <string name="NggramSearchKwAvatarShape">avatar|profile photo|profile picture|corners|round|square|cookie|clover|heart|shapes</string>
+</resources>

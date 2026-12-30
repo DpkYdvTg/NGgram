@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <!-- NGgram: someone's local time on their profile (com.dpkydv.nggram.chats.NggramLocalTime) -->
+  <item name="btn_nggramLocalTime" type="id" />
+  <item name="btn_nggramLocalTimeSet" type="id" />
+  <item name="btn_nggramLocalTimeOption" type="id" />
+  <item name="btn_nggramProfileLocalTime" type="id" />
+
+  <!-- The profile's row: "14:32 · 2 h ahead of you", over one of these -->
+  <string name="NggramLocalTime">Local time</string>
+  <string name="NggramLocalTimeFromPhone">Local time, going by their number</string>
+  <string name="NggramLocalTimePicked">Local time, set by you</string>
+  <string name="NggramLocalTimeSame">same time as you</string>
+  <string name="NggramLocalTimeAhead">%1$s ahead of you</string>
+  <string name="NggramLocalTimeBehind">%1$s behind you</string>
+  <string name="NggramLocalTimeHour">%1$d h</string>
+  <string name="NggramLocalTimeMin">%1$d min</string>
+  <string name="NggramLocalTimeHourMin">%1$d h %2$d min</string>
+
+  <!-- The profile's menu, and the page it opens -->
+  <string name="NggramLocalTimeSet">Set local time</string>
+  <string name="NggramLocalTimeFor">Shown on the profile of %1$s. Only you see it.</string>
+  <string name="NggramLocalTimeAutomatic">Automatic</string>
+  <string name="NggramLocalTimeUnknown">Can\'t tell: their number is hidden from you. Pick a time zone yourself.</string>
+  <string name="NggramLocalTimeUnknownCountry">Can\'t tell: their country has several time zones. Pick one yourself.</string>
+  <string name="NggramLocalTimeSearch">Search city or country</string>
+  <string name="NggramLocalTimeNoResults">Nothing found</string>
+  <string name="NggramLocalTimeHide">Don\'t show</string>
+  <string name="NggramLocalTimeInfo">Telegram shares the time zone only of businesses with opening hours. For others it\'s a guess from the country of their number, if you can see it or Telegram tells it.</string>
+
+  <!-- Chats and messages > Profiles -->
+  <string name="NggramProfileLocalTime">Local time in profiles</string>
+  <string name="NggramProfileLocalTimeSub">What time it is where someone is, when that\'s known or you set it</string>
+  <string name="NggramSearchKwLocalTime">time zone|timezone|clock|local time|profile</string>
+</resources>

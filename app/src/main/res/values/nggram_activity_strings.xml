@@ -1,0 +1,166 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <!-- NGgram Activity (com.dpkydv.nggram.activity): every mention, reply and reaction in one place. -->
+  <!-- Plain strings only: Telegram X makes plurals from strings.xml alone (GenerateLangFunctions), so counts use One / Many pairs. -->
+
+  <!-- Settings: Activity and reminders > Activity -->
+  <string name="NggramActivity">Activity</string>
+  <string name="NggramActivityShow">Show Activity</string>
+  <string name="NggramActivityShowInfo">Mentions, replies and reactions in one place</string>
+  <string name="NggramActivityIncludeReactions">Reactions</string>
+  <string name="NggramActivityIncludeReactionsInfo">Reactions to your messages, also in private chats</string>
+  <string name="NggramActivityIncludeMuted">Muted chats</string>
+  <string name="NggramActivityIncludeMutedInfo">Also from chats you muted. Mentions that still notify you always show.</string>
+  <string name="NggramActivityIncludeDiscussion">Channel comments</string>
+  <string name="NggramActivityIncludeDiscussionInfo">Replies to your comments under channel posts, and the Replies chat</string>
+  <string name="NggramActivityLookBack">Find earlier mentions</string>
+  <string name="NggramActivityLookBackInfo">Once, looks for the last month\'s mentions in your 30 most active groups, a few chats a minute</string>
+  <string name="NggramActivityBadge">Unread badge</string>
+  <string name="NggramActivityBadgeInfo">A count on Activity in the navigation, the side menu and the header</string>
+  <string name="NggramActivityHeader">In the chat list header</string>
+  <string name="NggramActivityHeaderInfo">A bell above the chat list when the navigation doesn\'t have Activity</string>
+  <!-- Where it is in the navigation: the classic bottom bar, or a tab of the floating toolbar (Expressive design) -->
+  <string name="NggramActivityBarOff">Off</string>
+  <string name="NggramActivityNavBar">In the navigation bar</string>
+  <string name="NggramActivityNavBarTab">A tab</string>
+  <string name="NggramActivityNavBarInfo">Turn its tab on with the others on the Navigation bar page; the navigation rail has Activity while the side menu does. The bell above the chat list is in Chat list › Header buttons.</string>
+  <string name="NggramActivityLocalNote">Activity is kept on this device only and isn\'t part of backups.</string>
+  <string name="NggramActivityNeedsOn">Turn on Activity first</string>
+  <!-- Activity and reminders › Where it shows, without the navigation bar (classic look) -->
+  <string name="NggramActivityWhereInfo">Turn its tab on with the others on the Navigation bar page. The bell above the chat list is in Chat list › Header buttons.</string>
+  <string name="NggramSearchKwActivity">activity|inbox|mentions|mention|replies|reply|reactions|reaction|notifications|@</string>
+
+  <!-- Screen and filters -->
+  <string name="NggramActivityNew">Activity, %1$d new</string>
+  <string name="NggramActivityAllTitle">All activity</string>
+  <string name="NggramActivityAll">All</string>
+  <string name="NggramActivityMentions">Mentions</string>
+  <string name="NggramActivityReplies">Replies</string>
+  <string name="NggramActivityReactions">Reactions</string>
+  <string name="NggramActivityUnread">Unread</string>
+  <string name="NggramActivityUnreadOnly">Unread only</string>
+  <string name="NggramActivityChipCount">%1$s %2$d</string>
+  <string name="NggramActivityThisWeek">This week</string>
+  <string name="NggramActivityEarlier">Earlier</string>
+
+  <!-- Rows -->
+  <string name="NggramActivityTwo">%1$s and %2$s</string>
+  <string name="NggramActivityOneAndOther">%1$s and %2$d other</string>
+  <string name="NggramActivityOneAndOthers">%1$s and %2$d others</string>
+  <string name="NggramActivityTwoAndOther">%1$s, %2$s and %3$d other</string>
+  <string name="NggramActivityTwoAndOthers">%1$s, %2$s and %3$d others</string>
+  <string name="NggramActivitySomeone">Someone</string>
+  <string name="NggramActivityInTopic">%1$s › %2$s</string>
+  <string name="NggramActivityMentioned">Mentioned you: %1$s</string>
+  <string name="NggramActivityReplied">Replied: %1$s</string>
+  <string name="NggramActivityReacted">Reacted %1$s to your message</string>
+  <string name="NggramActivityYou">You: %1$s</string>
+  <string name="NggramActivityDeleted">Deleted message</string>
+  <string name="NggramActivityMessageDeleted">This message was deleted</string>
+  <string name="NggramActivityOpenChat">Open chat</string>
+  <string name="NggramActivityChatUnavailable">Chat unavailable</string>
+  <string name="NggramActivityA11yRow">%1$s, %2$s, %3$s</string>
+  <string name="NggramActivityA11yUnread">%1$s, unread</string>
+
+  <!-- Status, empty and off -->
+  <string name="NggramActivityGhostNote">Ghost mode is on. Opening activity from here won\'t send read receipts.</string>
+  <string name="NggramActivityEmpty">No activity yet</string>
+  <string name="NggramActivityEmptyText">Mentions of you, replies to your messages and reactions to them show up here, from all your groups.</string>
+  <string name="NggramActivityEmptyMentions">No mentions</string>
+  <string name="NggramActivityEmptyReplies">No replies</string>
+  <string name="NggramActivityEmptyReactions">No reactions</string>
+  <string name="NggramActivityCaughtUp">You\'re all caught up</string>
+  <string name="NggramActivityOff">Activity is off</string>
+  <string name="NggramActivityTurnOn">Turn on</string>
+
+  <!-- Sync status -->
+  <string name="NggramActivityCatchingUp">Catching up · %1$d of %2$d chats</string>
+  <string name="NggramActivityPaused">Telegram asked to wait. Continues in %1$s.</string>
+  <string name="NggramActivityOffline">Waiting for network</string>
+  <string name="NggramActivityDebugFlood">Simulate Telegram wait (2 min)</string>
+  <string name="NggramActivityDebugThrow">Simulate collector errors</string>
+  <string name="NggramActivityDebugThrowInfo">Activity fails on every update. Chats should still update.</string>
+
+  <!-- Menus -->
+  <string name="NggramActivitySettings">Activity settings</string>
+  <string name="NggramActivityMarkAllRead">Mark all as read</string>
+  <string name="NggramActivityMarkAllMentions">Mark all mentions as read</string>
+  <string name="NggramActivityMarkAllReplies">Mark all replies as read</string>
+  <string name="NggramActivityMarkAllReactions">Mark all reactions as read</string>
+  <string name="NggramActivityClearRead">Clear read items</string>
+  <string name="NggramActivityHiddenChats">Excluded chats</string>
+  <string name="NggramActivityOpen">Open in chat</string>
+  <string name="NggramActivityMarkRead">Mark as read</string>
+  <string name="NggramActivityMarkUnread">Mark as unread</string>
+  <string name="NggramActivityHideChat">Hide activity from %1$s</string>
+  <string name="NggramActivityChatHidden">Activity from %1$s hidden</string>
+  <string name="NggramActivityChatShown">Activity from %1$s shows again</string>
+  <string name="NggramActivityClear">Clear</string>
+  <string name="NggramActivityCleared">Cleared</string>
+  <string name="NggramActivityClearedOne">1 cleared</string>
+  <string name="NggramActivityClearedMany">%1$d cleared</string>
+  <string name="NggramActivityNothingRead">No read items</string>
+  <string name="NggramActivityNewPillOne">↑ 1 new</string>
+  <string name="NggramActivityNewPillMany">↑ %1$d new</string>
+
+  <!-- Mark all as read -->
+  <string name="NggramActivityMarkAllConfirm">Mark all as read?</string>
+  <string name="NggramActivityMarkAllTextOne">Mentions, replies and reactions in 1 chat will be marked as read on all your devices.</string>
+  <string name="NggramActivityMarkAllTextMany">Mentions, replies and reactions in %1$d chats will be marked as read on all your devices.</string>
+  <string name="NggramActivityMarkAllTogether">Telegram marks mentions and replies as read together.</string>
+  <string name="NggramActivityMarkAllMixedOne">1 of them is in ghost mode and is marked read on this device only.</string>
+  <string name="NggramActivityMarkAllMixedMany">%1$d of them are in ghost mode and are marked read on this device only.</string>
+  <string name="NggramActivityMarkAllButton">Mark as read</string>
+  <string name="NggramActivityReadLocally">Read on this device only (ghost mode)</string>
+  <string name="NggramActivityMarking">Marking %1$d chats…</string>
+  <string name="NggramActivityMarked">Marked as read</string>
+  <string name="NggramActivityMarkPartialOne">Telegram asked to wait. 1 chat is still unread there.</string>
+  <string name="NggramActivityMarkPartialMany">Telegram asked to wait. %1$d chats are still unread there.</string>
+  <string name="NggramActivityMarkLeftOne">1 more chat is still unread. Tap again to mark it.</string>
+  <string name="NggramActivityMarkLeftMany">%1$d more chats are still unread. Tap again to mark them.</string>
+
+  <!-- Hidden chats and Clear Activity (settings) -->
+  <string name="NggramActivityHiddenCountOne">1 chat</string>
+  <string name="NggramActivityHiddenCountMany">%1$d chats</string>
+  <string name="NggramActivityHiddenEmpty">No excluded chats</string>
+  <string name="NggramActivityUnhide">Show activity again</string>
+  <string name="NggramActivityClearAll">Clear Activity</string>
+  <string name="NggramActivityClearAllInfo">Removes the list saved on this device. Messages stay in their chats.</string>
+  <string name="NggramActivityClearAllConfirm">Clear Activity?</string>
+  <string name="NggramActivityClearAllButton">Clear</string>
+  <string name="NggramActivityAllCleared">Activity cleared</string>
+
+  <!-- What's New -->
+  <!-- NGgram's other big features of Stable 0.29.1.1818 (their names are the features' own strings) -->
+
+  <!-- Ids -->
+  <item name="controller_nggramActivity" type="id"/>
+  <item name="btn_nggramActivity" type="id"/>
+  <item name="menu_nggramActivity" type="id"/>
+  <item name="menu_btn_nggramActivity" type="id"/>
+  <item name="btn_nggramActivityUnreadOnly" type="id"/>
+  <item name="btn_nggramActivitySettings" type="id"/>
+  <item name="btn_nggramActivityTurnOn" type="id"/>
+  <item name="btn_nggramActivityDebugFlood" type="id"/>
+  <item name="btn_nggramActivityDebugThrow" type="id"/>
+  <item name="menu_btn_nggramActivityMarkAll" type="id"/>
+  <item name="btn_nggramActivityMarkAllConfirm" type="id"/>
+  <item name="btn_nggramActivityClearRead" type="id"/>
+  <item name="btn_nggramActivityHidden" type="id"/>
+  <item name="btn_nggramActivityOpen" type="id"/>
+  <item name="btn_nggramActivityToggleRead" type="id"/>
+  <item name="btn_nggramActivityHideChat" type="id"/>
+  <item name="btn_nggramActivityClear" type="id"/>
+  <item name="btn_nggramActivityClearAll" type="id"/>
+  <item name="btn_nggramActivityClearAllConfirm" type="id"/>
+  <item name="btn_nggramActivityHiddenChat" type="id"/>
+  <item name="controller_nggramActivityHidden" type="id"/>
+  <item name="btn_nggramActivityShow" type="id"/>
+  <item name="btn_nggramActivityReactions" type="id"/>
+  <item name="btn_nggramActivityMuted" type="id"/>
+  <item name="btn_nggramActivityDiscussion" type="id"/>
+  <item name="btn_nggramActivityLookBack" type="id"/>
+  <item name="btn_nggramActivityBadge" type="id"/>
+  <item name="btn_nggramActivityHeader" type="id"/>
+  <item name="btn_nggramActivityNavBar" type="id"/>
+</resources>

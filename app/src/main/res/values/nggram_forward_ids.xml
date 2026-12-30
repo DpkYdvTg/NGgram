@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <!-- NGgram: forward without the sender, see com.dpkydv.nggram.chats.NggramForwardOptions -->
+  <!-- The message menu's Forward without sender -->
+  <item type="id" name="btn_nggramForwardNoSender" />
+  <!-- Settings → NGgram → Messages: Forwarding -->
+  <item type="id" name="btn_nggramForwardSender" />
+  <!-- Settings → Chats and messages: Share sheet options (com.dpkydv.nggram.chats.NggramShareOptionsController) -->
+  <item type="id" name="btn_nggramShareOptions" />
+  <item type="id" name="btn_nggramShareOption" />
+  <item type="id" name="controller_nggramShareOptions" />
+  <!-- Swipe on a message: Forward without sender -->
+  <item type="id" name="btn_nggramSwipeForwardNoSender" />
+</resources>
