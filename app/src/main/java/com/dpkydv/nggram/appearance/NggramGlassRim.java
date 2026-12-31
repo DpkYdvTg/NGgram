@@ -33,6 +33,10 @@ final class NggramGlassRim {
   private static LinearGradient gradient;
   private static float gradientTop = Float.NaN, gradientBottom = Float.NaN;
   private static int gradientTopColor;
+  private static final Paint sheen = new Paint(Paint.ANTI_ALIAS_FLAG);
+  private static LinearGradient sheenGradient;
+  private static float sheenTop = Float.NaN, sheenBottom = Float.NaN;
+  private static int sheenColor;
 
   static {
     rim.setStyle(Paint.Style.STROKE);
@@ -54,6 +58,20 @@ final class NggramGlassRim {
       gradientBottom = bounds.bottom;
       gradientTopColor = top;
     }
+    // A faint glow just under the rim, so the pane looks lit from above and not only outlined
+    final int glow = ((int) ((dark ? 0x14 : 0x30) * strength) << 24) | 0xffffff;
+    if (sheenGradient == null || sheenTop != bounds.top || sheenBottom != bounds.bottom || sheenColor != glow) {
+      final float end = Math.min(bounds.height(), Screen.dp(28f));
+      sheenGradient = new LinearGradient(0, bounds.top, 0, bounds.top + end, glow, 0x00ffffff, Shader.TileMode.CLAMP);
+      sheenTop = bounds.top;
+      sheenBottom = bounds.bottom;
+      sheenColor = glow;
+    }
+    sheen.setShader(sheenGradient);
+    c.save();
+    c.clipPath(shape);
+    c.drawRect(bounds, sheen);
+    c.restore();
     final float width = Math.max(1f, Screen.dp(1f));
     rim.setStrokeWidth(width * 2f); // half of it is cut away by the shape
     rim.setShader(gradient);
