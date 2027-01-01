@@ -48,15 +48,17 @@ final class NggramGlassRim {
       return;
     }
     final int top = ((int) ((dark ? 0x52 : 0x99) * strength) << 24) | 0xffffff;
-    if (gradient == null || gradientTop != bounds.top || gradientBottom != bounds.bottom || gradientTopColor != top) {
+    // A much fainter catch of light on the lower edge, like the thickness of the pane
+    final int bottomEdge = ((int) ((dark ? 0x1c : 0x38) * strength) << 24) | 0xffffff;
+    if (gradient == null || gradientTop != bounds.top || gradientBottom != bounds.bottom || gradientTopColor != top + bottomEdge) {
       final float mid = bounds.top + Math.min(bounds.height() * .5f, Screen.dp(18f));
       gradient = new LinearGradient(0, bounds.top, 0, bounds.bottom,
-        new int[] {top, top & 0x40ffffff, 0x00ffffff},
-        new float[] {0f, (mid - bounds.top) / bounds.height(), 1f},
+        new int[] {top, top & 0x40ffffff, 0x00ffffff, 0x00ffffff, bottomEdge},
+        new float[] {0f, (mid - bounds.top) / bounds.height(), .6f, .88f, 1f},
         Shader.TileMode.CLAMP);
       gradientTop = bounds.top;
       gradientBottom = bounds.bottom;
-      gradientTopColor = top;
+      gradientTopColor = top + bottomEdge;
     }
     // A faint glow just under the rim, so the pane looks lit from above and not only outlined
     final int glow = ((int) ((dark ? 0x14 : 0x30) * strength) << 24) | 0xffffff;
