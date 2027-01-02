@@ -61,9 +61,9 @@ final class NggramGlassRim {
       gradientTopColor = top + bottomEdge;
     }
     // A faint glow just under the rim, so the pane looks lit from above and not only outlined
-    final int glow = ((int) ((dark ? 0x14 : 0x30) * strength) << 24) | 0xffffff;
+    final int glow = ((int) ((dark ? 0x18 : 0x30) * strength) << 24) | 0xffffff;
     if (sheenGradient == null || sheenTop != bounds.top || sheenBottom != bounds.bottom || sheenColor != glow) {
-      final float end = Math.min(bounds.height(), Screen.dp(28f));
+      final float end = Math.min(bounds.height(), Screen.dp(36f));
       sheenGradient = new LinearGradient(0, bounds.top, 0, bounds.top + end, glow, 0x00ffffff, Shader.TileMode.CLAMP);
       sheenTop = bounds.top;
       sheenBottom = bounds.bottom;
